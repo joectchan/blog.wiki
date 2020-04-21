@@ -1,4 +1,4 @@
-# Backbround
+# Background
 This [page](https://docs.zephyrproject.org/latest/samples/subsys/usb/dfu/README.html) discribe a sample application showing how to use USB DFU to upgrade firmware.
 
 * Following
@@ -77,8 +77,7 @@ joseph@nuc:~/workspace/zephyrproject2$
 ```
 * Flash MCUBoot elf to target
 ```
-west flash -d build-mcuboot
-
+joseph@nuc:~/workspace/zephyrproject2$ west flash -d build-mcuboot
 -- west flash: rebuilding
 ninja: no work to do.
 -- west flash: using runner openocd
@@ -93,57 +92,42 @@ srst_only separate srst_nogate srst_open_drain connect_deassert_srst
 Info : clock speed 500 kHz
 Info : STLINK V2J36M26 (API v2) VID:PID 0483:374B
 Info : Target voltage: 3.219435
-Error: jtag status contains invalid mode value - communication failure
-Polling target stm32l4x.cpu failed, trying to reexamine
-Examination failed, GDB will be halted. Polling again in 100ms
-Info : Previous state query failed, trying to reconnect
-Error: jtag status contains invalid mode value - communication failure
-Polling target stm32l4x.cpu failed, trying to reexamine
-Examination failed, GDB will be halted. Polling again in 300ms
-Error: couldn't bind gdb to socket on port 3333: Address already in use
+Info : stm32l4x.cpu: hardware has 6 breakpoints, 4 watchpoints
+Info : Listening on port 3333 for gdb connections
     TargetName         Type       Endian TapName            State       
 --  ------------------ ---------- ------ ------------------ ------------
- 0* stm32l4x.cpu       hla_target little stm32l4x.cpu       unknown
+ 0* stm32l4x.cpu       hla_target little stm32l4x.cpu       running
 
 Info : Unable to match requested speed 500 kHz, using 480 kHz
 Info : Unable to match requested speed 500 kHz, using 480 kHz
-Error: mem2array: Read @ 0xe0042004, w=4, cnt=1, failed
-Error executing event examine-end on target stm32l4x.cpu:
-/home/joseph/zephyr-sdk-0.11.2/sysroots/x86_64-pokysdk-linux/usr/share/openocd/scripts/mem_helper.tcl:6: Error: 
-in procedure 'ocd_process_reset' 
-in procedure 'ocd_process_reset_inner' called at file "embedded:startup.tcl", line 230
-in procedure 'mmw' called at file "/home/joseph/zephyr-sdk-0.11.2/sysroots/x86_64-pokysdk-linux/usr/share/openocd/scripts/target/stm32l4x.cfg", line 91
-in procedure 'mrw' called at file "/home/joseph/zephyr-sdk-0.11.2/sysroots/x86_64-pokysdk-linux/usr/share/openocd/scripts/mem_helper.tcl", line 36
-at file "/home/joseph/zephyr-sdk-0.11.2/sysroots/x86_64-pokysdk-linux/usr/share/openocd/scripts/mem_helper.tcl", line 6
-Info : Previous state query failed, trying to reconnect
 target halted due to debug-request, current mode: Thread 
-xPSR: 0x01000000 pc: 0x0800319c msp: 0x2000b050
-Polling target stm32l4x.cpu failed, trying to reexamine
-Info : stm32l4x.cpu: hardware has 6 breakpoints, 4 watchpoints
+xPSR: 0x01000000 pc: 0x08000d4c msp: 0x20000648
 Info : device idcode = 0x10076415 (STM32L47/L48xx - Rev: 4)
 Info : flash size = 1024kbytes
 Info : flash mode : dual-bank
-Warn : Adding extra erase range, 0x0800ba70 .. 0x0800bfff
+Warn : Adding extra erase range, 0x0800bbd0 .. 0x0800bfff
 auto erase enabled
-wrote 47728 bytes from file /home/joseph/workspace/zephyrproject2/build-mcuboot/zephyr/zephyr.hex in 2.253314s (20.685 KiB/s)
+wrote 48080 bytes from file /home/joseph/workspace/zephyrproject2/build-mcuboot/zephyr/zephyr.hex in 2.275331s (20.636 KiB/s)
 
 Info : Unable to match requested speed 500 kHz, using 480 kHz
 Info : Unable to match requested speed 500 kHz, using 480 kHz
 target halted due to debug-request, current mode: Thread 
-xPSR: 0x01000000 pc: 0x08002f54 msp: 0x200057e8
-verified 47728 bytes in 1.444849s (32.259 KiB/s)
+xPSR: 0x01000000 pc: 0x08002f24 msp: 0x200063e8
+verified 48080 bytes in 1.460684s (32.145 KiB/s)
 
 Info : Unable to match requested speed 500 kHz, using 480 kHz
 Info : Unable to match requested speed 500 kHz, using 480 kHz
 shutdown command invoked
+joseph@nuc:~/workspace/zephyrproject2$ 
 ```
-
-* Serial port message shows error
-*** Booting Zephyr OS build zephyr-v2.2.0-1076-g9162e7d81298  ***
+Screenshot of my PuTTY serial console
+```
+*** Booting Zephyr OS build zephyr-v2.2.0-1791-g8d984b336ed4  ***
 [00:00:00.005,000] <inf> mcuboot: Starting bootloader
-[00:00:00.006,000] <wrn> mcuboot: Failed reading sectors; BOOT_MAX_IMG_SECTORS=128 - too small?
-[00:00:00.006,000] <err> mcuboot: Image in the primary slot is not valid!
-[00:00:00.006,000] <err> mcuboot: Unable to find bootable image
-
-
-
+[00:00:00.007,000] <inf> mcuboot: Primary image: magic=unset, swap_type=0x1, copy_done=0x3, image_ok=0x3
+[00:00:00.007,000] <inf> mcuboot: Scratch: magic=unset, swap_type=0x1, copy_done=0x3, image_ok=0x3
+[00:00:00.007,000] <inf> mcuboot: Boot source: primary slot
+[00:00:00.015,000] <inf> mcuboot: Swap type: none
+*** Booting Zephyr OS build zephyr-v2.2.0-1076-g9162e7d81298  ***
+[00:00:00.062,000] <inf> main: This device supports USB DFU class.
+```
