@@ -1,6 +1,10 @@
+# Backbround
+This [page](https://docs.zephyrproject.org/latest/samples/subsys/usb/dfu/README.html) discribe a sample application showing how to use USB DFU to upgrade firmware.
+
 * Following
 ```
 https://hub.mender.io/t/updating-device-firmware-using-dfu-in-zephyr-project-on-a-frdm-k64f-board/1618/1
+https://www.methodpark.de/blog/a-setup-for-firmware-updates-over-the-air-part-3-wireless-sensor-nodes-mcuboot/
 ```
 
 * Adapting to this STM dev board:
@@ -21,16 +25,20 @@ source zephyr-env.sh
 cd ..
 ```
 
-* Try this if it successfully build for you:
+* Try this. It should build for you:
 ```
 west build -p auto -s bootloader/mcuboot/boot/zephyr -d build-mcuboot -b disco_l475_iot1 
 ```
-Otherwise, try this once and then use the previous command for subsequent build.
+But for me, I had tried a few things successfully and unsuccessfully. I need to use `-p always` to let the build system forget my previous status and just build again from beginning.
 ```
 west build -p always -s bootloader/mcuboot/boot/zephyr -d build-mcuboot -b disco_l475_iot1 
 ```
+This is a screenshot of what I typed and my result.
 ```
 joseph@nuc:~/workspace/zephyrproject2$ west build -p auto -s bootloader/mcuboot/boot/zephyr -d build-mcuboot -b disco_l475_iot1 
+ninja: no work to do.
+joseph@nuc:~/workspace/zephyrproject2$ west build -p always -s bootloader/mcuboot/boot/zephyr -d build-mcuboot -b disco_l475_iot1 
+-- west build: making build dir /home/joseph/workspace/zephyrproject2/build-mcuboot pristine
 -- west build: generating a build system
 -- Application: /home/joseph/workspace/zephyrproject2/bootloader/mcuboot/boot/zephyr
 -- Zephyr version: 2.2.99 (/home/joseph/workspace/zephyrproject2/zephyr)
@@ -65,6 +73,7 @@ Memory region         Used Size  Region Size  %age Used
             SRAM:       29596 B        96 KB     30.11%
         IDT_LIST:         168 B         2 KB      8.20%
 [239/239] Linking C executable zephyr/zephyr.elf
+joseph@nuc:~/workspace/zephyrproject2$ 
 ```
 * Flash MCUBoot elf to target
 ```
