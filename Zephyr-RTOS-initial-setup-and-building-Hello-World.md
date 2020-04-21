@@ -102,7 +102,7 @@ Attach USB cable from my NUC pc to the ST LINK micro USB port near the corner of
 
 My Ubuntu detects the USB device and asks for my password before it allows anything to attach. Just type my login password to grant permission.
 
-If Ubuntu does not ask you, you may want to double check Setup Step 6 to configure and activate a udev rule.
+If Ubuntu does not detect anything, you should double check [Setup](https://github.com/joectchan/blog/wiki/Zephyr-RTOS-initial-setup-and-building-Hello-World#setup) Step 6 to configure and activate a udev rule.
 
 My NUC pc sees a serial port. I attach a Putty serial console (or minicom if you want). It uses the common serial port settings 115200,8,n,1
 ```
