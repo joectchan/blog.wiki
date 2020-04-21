@@ -5,11 +5,12 @@ Zephyr is an RTOS with good support for many development boards, including [mine
 
 I use a NUC pc, running Ubuntu, as my development host.
 
-# Instructions
+# Setup
 I follow steps 1 to 6 from this [page](https://docs.zephyrproject.org/latest/getting_started/index.html#select-and-update-os) to install Zephyr build system, Zephyr source code and development toolchain. It is possible to use other toolchain, but let's take the easy path and focus our energy on the learning itself.
 
-Step 7 starts to build Zephyr RTOS + application. The instruction on that page is generic for all baords, but I already chose a specific board. I do not follow step 7. I go back to the page about my board, follow the steps under the Flashing section. Please read those instruction, but return here for what I actually used.
+Step 7 starts to build Zephyr RTOS + application. The instruction on that page is generic for all boards, but I already chose a specific board. I do not follow step 7. I go back to the page about my board, follow the steps under the Flashing section. Please read the instruction in that section to understand what should happen, but return here for the exact instructions that I used.
 
+# Build
 I changed a few parameters when I actually build my Zephyr + Hello world binary. `west help build` shows the help screen of the build command.
 ```
 joseph@nuc:~/workspace/zephyrproject2$ west help build
@@ -52,12 +53,13 @@ optional arguments:
                         than once to append multiple values.
   -f, --force           Ignore any errors and try to proceed
 ```
-I use these parameters.
+I use these parameters:
 * `-p auto` The first time I build any binary would not need this parameter. Subsequent builds may need it. I will change to `-p always` once if I get really stuck. I have not (yet) needed `-f` to force build so far.
 * `-s zephyr/samples/hello_world` Specify my source directory. (I found a hidden option. 🥇 )
 * `-d build-hello-world` Specify my build/destination directory. 
 * `-b disco_l475_iot1` Specify my build/destination directory. 
 (Note that my zephyr directory is at ~/workspace/zephyrproject2. Yes, it took me a few times before I get all things straighten out.)
+This is the screenshot of what I typed and my result.
 ```
 joseph@nuc:~/workspace/zephyrproject2$ west build -p auto -s zephyr/samples/hello_world -d build-hello-world -b disco_l475_iot1 
 -- west build: generating a build system
@@ -95,7 +97,22 @@ Memory region         Used Size  Region Size  %age Used
 [129/129] Linking C executable zephyr/zephyr.elf
 joseph@nuc:~/workspace/zephyrproject2$ 
 ```
+# Flashing Zephyr + Hello world
+Attach USB cable from my NUC pc to the ST LINK micro USB port near the corner of the target board. (There are two ports. The corner port has label STLINK. The center port has USBOTG. You want the ST LINK port near the corner.)
 
+My Ubuntu detects the USB device and asks for my password before it allows anything to attach. Just type my login password to grant permission.
+
+If Ubuntu does not ask you, you may want to double check Setup Step 6 to configure and activate a udev rule.
+
+My NUC pc sees a serial port. I attach a Putty serial console (or minicom if you want). It uses the common serial port settings 115200,8,n,1
+```
+joseph@nuc:~/workspace/zephyrproject2$ ls /dev/ttyA*
+/dev/ttyACM0
+```
+
+I built Zephyr + Hello World elf file in build-hello-world/ directory, so I added `-d build-hello-world` to `west flash` command. After I issue this command, it will download and execute the RTOS and the application. You will see a Hello World message on Putty/minicom.
+
+This is the screenshot of what I typed and my result.
 ```
 joseph@nuc:~/workspace/zephyrproject2$ west flash -d build-hello-world
 -- west flash: rebuilding
@@ -141,7 +158,7 @@ Info : Unable to match requested speed 500 kHz, using 480 kHz
 shutdown command invoked
 joseph@nuc:~/workspace/zephyrproject2$ 
 ```
-Serial port shows the expected message
+Hello World message appears on my Putty.
 ```
 *** Booting Zephyr OS build zephyr-v2.2.0-1791-g8d984b336ed4  ***
 Hello World! disco_l475_iot1
