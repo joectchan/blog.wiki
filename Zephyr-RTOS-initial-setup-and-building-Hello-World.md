@@ -104,13 +104,13 @@ My Ubuntu detects the USB device and asks for my password before it allows anyth
 
 If Ubuntu does not detect anything, you should double check [Setup](https://github.com/joectchan/blog/wiki/Zephyr-RTOS-initial-setup-and-building-Hello-World#setup) Step 6 to configure and activate a udev rule.
 
-My NUC pc sees a serial port. I attach a Putty serial console (or minicom if you want). It uses the common serial port settings 115200,8,n,1
+My NUC pc sees a serial port. I attach a PuTTY serial console (or minicom if you want). It uses the common serial port settings 115200,8,n,1
 ```
 joseph@nuc:~/workspace/zephyrproject2$ ls /dev/ttyA*
 /dev/ttyACM0
 ```
 
-I built Zephyr + Hello World elf file in build-hello-world/ directory, so I added `-d build-hello-world` to `west flash` command. After I issue this command, it will download and execute the RTOS and the application. You will see a Hello World message on Putty/minicom.
+I built Zephyr + Hello World elf file in build-hello-world/ directory, so I added `-d build-hello-world` to `west flash` command. After I issue this command, it will download and execute the RTOS and the application. You will see a Hello World message on PuTTY/minicom.
 
 This is the screenshot of what I typed and my result.
 ```
@@ -158,7 +158,7 @@ Info : Unable to match requested speed 500 kHz, using 480 kHz
 shutdown command invoked
 joseph@nuc:~/workspace/zephyrproject2$ 
 ```
-Hello World message appears on my Putty.
+Hello World message appears on my PuTTY.
 ```
 *** Booting Zephyr OS build zephyr-v2.2.0-1791-g8d984b336ed4  ***
 Hello World! disco_l475_iot1
