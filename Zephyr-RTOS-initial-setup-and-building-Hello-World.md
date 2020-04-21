@@ -1,7 +1,7 @@
 # Background
 I learn STM32 development using ST Disco L475 IOT01 (B-L475E-IOT01A). It has many on-board peripherals. That saves me a lot of time. It is well worth the money to start learning with this board.
 
-Zephyr is an RTOS with good support for many development boards, including [mine](https://docs.zephyrproject.org/latest/boards/arm/disco_l475_iot1/doc/index.html). This page describes the board in good details, and Zephyr's support of the board.
+Zephyr is an RTOS with good support for many development boards, including mine. This [page](https://docs.zephyrproject.org/latest/boards/arm/disco_l475_iot1/doc/index.html) describes my board, and Zephyr's support of the board. It is a good reference page. I come back from time to time for info of the microcontroller and peripherals onboard.
 
 I use a NUC pc, running Ubuntu, as my development host.
 
