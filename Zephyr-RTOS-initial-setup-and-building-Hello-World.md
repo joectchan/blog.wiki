@@ -55,7 +55,7 @@ optional arguments:
 ```
 I use these parameters:
 * `-p auto` The first time I build any binary would not need this parameter. Subsequent builds may need it. I will change to `-p always` once if I get really stuck. I have not (yet) needed `-f` to force build so far.
-* `-s zephyr/samples/hello_world` Specify my source directory. (I found a hidden option. 🥇 )
+* `-s zephyr/samples/hello_world` Specify my source directory.
 * `-d build-hello-world` Specify my build/destination directory. 
 * `-b disco_l475_iot1` Specify my build/destination directory. 
 (Note that my zephyr directory is at ~/workspace/zephyrproject2. Yes, it took me a few times before I get all things straighten out.)
