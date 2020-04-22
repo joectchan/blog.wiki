@@ -75,7 +75,7 @@ Memory region         Used Size  Region Size  %age Used
 [239/239] Linking C executable zephyr/zephyr.elf
 joseph@nuc:~/workspace/zephyrproject2$ 
 ```
-* Flash MCUBoot elf to target
+# Flash MCUBoot elf to target
 ```
 joseph@nuc:~/workspace/zephyrproject2$ west flash -d build-mcuboot
 -- west flash: rebuilding
@@ -128,10 +128,9 @@ Screenshot of my PuTTY serial console
 [00:00:00.007,000] <inf> mcuboot: Scratch: magic=unset, swap_type=0x1, copy_done=0x3, image_ok=0x3
 [00:00:00.007,000] <inf> mcuboot: Boot source: primary slot
 [00:00:00.015,000] <inf> mcuboot: Swap type: none
-*** Booting Zephyr OS build zephyr-v2.2.0-1076-g9162e7d81298  ***
-[00:00:00.062,000] <inf> main: This device supports USB DFU class.
 ```
-Build USB DFU sample application. I do not follow the manual editing to make the sample application reboot.
+# Build USB DFU sample application
+I do not follow the manual editing to make the sample application reboot.
 
 This is a screenshot of what I typed and my result.
 ```
@@ -216,6 +215,125 @@ joseph@nuc:~/workspace/zephyrproject2$ cat ./zephyr/boards/arm/disco_l475_iot1/d
 ...
 ```
 Notice the two lines:
-                        reg = <0x00020000 0x0006C000>;
-                        reg = <0x0008C000 0x0006C000>;
+
+reg = <0x00020000 0x0006C000>;
+
+reg = <0x0008C000 0x0006C000>;
+
 The first number is the address of the partition. Second is the size. This tells me I need to use `--slot-size 0x6C000`
+
+# Flash signed binary using pyOCD to slot 0
+The previous step created a signed binary. I need to flash it into `slot0_partition: partition@20000`.
+```
+joseph@nuc:~/workspace/zephyrproject2$ ls
+bootloader  build-dfu  build-hello-world  build-mcuboot  modules  signed-dfu-app.bin  tools  zephyr
+```
+Zephyr toolchain already has pyOCD installed. It can connect to st-link and show the starting address of the flash on my board. First, use the list command to show the st-link probe and the target board type.
+```
+joseph@nuc:~/workspace/zephyrproject2$ pyocd list
+  #   Probe                               Unique ID                 
+--------------------------------------------------------------------
+  0   DISCO-L475VG-IOT01A [stm32l475xg]   0670FF323535474B43132338  
+```
+Note that the board type is stm32l475xg. Then, connect using `pyocd cmd` and then display memmory map.
+```
+joseph@nuc:~/workspace/zephyrproject2$ pyocd cmd
+Connected to STM32L475xG [Sleeping]: 0670FF323535474B43132338
+>>> show map
+ Region  Start       End         Size        Access  Sector      Page       
+ flash   0x08000000  0x080fffff  0x00100000  rx      0x00000800  0x00000400 
+ sram2   0x10000000  0x10007fff  0x00008000  rwx     -           -          
+ sram1   0x20000000  0x20017fff  0x00018000  rwx     -           -          
+>>> 
+```
+Quit pyocd with Ctrl-D.
+
+Starting address of slot 0 is at offset 0x20000 of the flash, which is located at 0x08000000.
+
+i.e. 0x08000000 + 0x20000  = 0x08020000
+
+Use pyocd to flash the signed binary. The above steps give me the value for these parameters `-a 0x08020000` and `-t stm32l475xg`
+```
+joseph@nuc:~/workspace/zephyrproject2$ pyocd flash -e sector -a 0x08020000 -t stm32l475xg signed-dfu-app.bin
+[====================] 100%
+0003908:INFO:loader:Erased 47104 bytes (23 sectors), programmed 47104 bytes (46 pages), skipped 0 bytes (0 pages) at 14.46 kB/s
+joseph@nuc:~/workspace/zephyrproject2$ 
+```
+# Observe bootloader booting signed application in slot 0
+Screenshot of PuTTY. Note the first 6 lines are printed by the bootloader. The last two lines come from the signed application.
+```
+*** Booting Zephyr OS build zephyr-v2.2.0-1791-g8d984b336ed4  ***
+[00:00:00.005,000] <inf> mcuboot: Starting bootloader
+[00:00:00.007,000] <inf> mcuboot: Primary image: magic=unset, swap_type=0x1, copy_done=0x3, image_ok=0x3
+[00:00:00.007,000] <inf> mcuboot: Scratch: magic=unset, swap_type=0x1, copy_done=0x3, image_ok=0x3
+[00:00:00.007,000] <inf> mcuboot: Boot source: primary slot
+[00:00:00.015,000] <inf> mcuboot: Swap type: none
+*** Booting Zephyr OS build zephyr-v2.2.0-1791-g8d984b336ed4  ***
+[00:00:00.062,000] <inf> main: This device supports USB DFU class.
+```
+# Build Blinky sample application, and enable DFU
+
+```
+joseph@nuc:~/workspace/zephyrproject2$ west build -p auto -s zephyr/samples/basic/blinky -d build-blinky -b disco_l475_iot1 -- -DCONFIG_BOOTLOADER_MCUBOOT=y
+-- west build: generating a build system
+Including boilerplate (Zephyr base (cached)): /home/joseph/workspace/zephyrproject2/zephyr/cmake/app/boilerplate.cmake
+-- Application: /home/joseph/workspace/zephyrproject2/zephyr/samples/basic/blinky
+-- Zephyr version: 2.2.99 (/home/joseph/workspace/zephyrproject2/zephyr)
+-- Board: disco_l475_iot1
+-- Found west: /home/joseph/.local/bin/west (found suitable version "0.7.2", minimum required is "0.7.1")
+-- Found toolchain: zephyr (/home/joseph/zephyr-sdk-0.11.2)
+-- Found BOARD.dts: /home/joseph/workspace/zephyrproject2/zephyr/boards/arm/disco_l475_iot1/disco_l475_iot1.dts
+-- Generated zephyr.dts: /home/joseph/workspace/zephyrproject2/build-blinky/zephyr/zephyr.dts
+-- Generated devicetree_unfixed.h: /home/joseph/workspace/zephyrproject2/build-blinky/zephyr/include/generated/devicetree_unfixed.h
+Parsing /home/joseph/workspace/zephyrproject2/zephyr/Kconfig
+Loaded configuration '/home/joseph/workspace/zephyrproject2/zephyr/boards/arm/disco_l475_iot1/disco_l475_iot1_defconfig'
+Merged configuration '/home/joseph/workspace/zephyrproject2/zephyr/samples/basic/blinky/prj.conf'
+Merged configuration '/home/joseph/workspace/zephyrproject2/build-blinky/zephyr/misc/generated/extra_kconfig_options.conf'
+Configuration saved to '/home/joseph/workspace/zephyrproject2/build-blinky/zephyr/.config'
+Kconfig header saved to '/home/joseph/workspace/zephyrproject2/build-blinky/zephyr/include/generated/autoconf.h'
+-- Cache files will be written to: /home/joseph/.cache/zephyr
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /home/joseph/workspace/zephyrproject2/build-blinky
+-- west build: building application
+[119/124] Linking C executable zephyr/zephyr_prebuilt.elf
+Memory region         Used Size  Region Size  %age Used
+           FLASH:       14640 B       432 KB      3.31%
+            SRAM:        4312 B        96 KB      4.39%
+        IDT_LIST:         168 B         2 KB      8.20%
+[124/124] Linking C executable zephyr/zephyr.elf
+joseph@nuc:~/workspace/zephyrproject2$ 
+```
+
+# Sign Blinky using West sign
+This is actually the best way to sign an application for DFU. The above steps I used to sign the USB DFU sample application are the work done behind the scene by west.
+
+```
+joseph@nuc:~/workspace/zephyrproject2$ west sign -t imgtool -p bootloader/mcuboot/scripts/imgtool.py \
+>     -d build-blinky \
+>     -- --key bootloader/mcuboot/root-rsa-2048.pem
+=== image configuration:
+partition offset: 131072 (0x20000)
+partition size: 442368 (0x6c000)
+text section offset: 512 (0x200)
+=== signed binaries:
+bin: /home/joseph/workspace/zephyrproject2/build-blinky/zephyr/zephyr.signed.bin
+hex: /home/joseph/workspace/zephyrproject2/build-blinky/zephyr/zephyr.signed.hex
+```
+Note that west put the signed binary at this location, build-blinky/zephyr/zephyr.signed.bin
+
+# Install dfu-util for Ubuntu (if you have not done so)
+
+```
+joseph@nuc:~/workspace/zephyrproject2$ apt-cache search dfu-util
+dfu-util - Device firmware update (DFU) USB programmer
+
+joseph@nuc:~/workspace/zephyrproject2$ sudo apt-get install dfu-util
+Reading package lists... Done
+Building dependency tree       
+Reading state information... Done
+dfu-util is already the newest version (0.9-1).
+0 upgraded, 0 newly installed, 0 to remove and 4 not upgraded.
+joseph@nuc:~/workspace/zephyrproject2$ 
+```
+
