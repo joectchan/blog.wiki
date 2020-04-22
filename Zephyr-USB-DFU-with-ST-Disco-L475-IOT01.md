@@ -390,8 +390,28 @@ Screenshot of PuTTY
 *** Booting Zephyr OS build zephyr-v2.2.0-1791-g8d984b336ed4  ***
 ```
 Note that the 6 lines from bootloader is the same. There is only one line after them this time. Look at my board and there is a flashing LED.
-
+# Reset target and observe the application is reverted back to USB DFU application
+Reset the target with pyocd and watch the target board reboot. Our blinky app does not have additional code to tell the bootloader this new image is good. Bottloader will revert to the previous image, which is USB DRU app.
+```
+joseph@nuc:~/workspace/zephyrproject2$ pyocd cmd
+Connected to STM32L475xG [Sleeping]: 0670FF323535474B43132338
+>>> reset
+Resetting target
+>>> 
+```
+Screenshot of PuTTY. Look at the board. LED does not blink.
+```
+*** Booting Zephyr OS build zephyr-v2.2.0-1791-g8d984b336ed4  ***
+[00:00:00.005,000] <inf> mcuboot: Starting bootloader
+[00:00:00.007,000] <inf> mcuboot: Primary image: magic=good, swap_type=0x2, copy_done=0x1, image_ok=0x3
+[00:00:00.007,000] <inf> mcuboot: Scratch: magic=unset, swap_type=0x1, copy_done=0x3, image_ok=0x3
+[00:00:00.007,000] <inf> mcuboot: Boot source: none
+[00:00:00.007,000] <inf> mcuboot: Swap type: revert
+*** Booting Zephyr OS build zephyr-v2.2.0-1791-g8d984b336ed4  ***
+[00:00:00.062,000] <inf> main: This device supports USB DFU class.
+```
 # Build threads sample application for DFU
+We are now comfortable with building DFU enabled sample app and signing it using west commands. Let repeat that on yet another sample app, threads.
 ```
 joseph@nuc:~/workspace/zephyrproject2$ west build -p auto -s zephyr/samples/basic/threads -d build-threads -b disco_l475_iot1 -- -DCONFIG_BOOTLOADER_MCUBOOT=y
 -- west build: generating a build system
