@@ -468,5 +468,36 @@ bin: /home/joseph/workspace/zephyrproject2/build-threads/zephyr/zephyr.signed.bi
 hex: /home/joseph/workspace/zephyrproject2/build-threads/zephyr/zephyr.signed.hex
 joseph@nuc:~/workspace/zephyrproject2$ 
 ```
+# Use dfu-util to download signed threds app to slot1
+```
+joseph@nuc:~/workspace/zephyrproject2$ sudo dfu-util --alt 1 --download build-threads/zephyr/zephyr.signed.bin
+dfu-util 0.9
 
+Copyright 2005-2009 Weston Schmidt, Harald Welte and OpenMoko Inc.
+Copyright 2010-2016 Tormod Volden and Stefan Schmidt
+This program is Free Software and has ABSOLUTELY NO WARRANTY
+Please report bugs to http://sourceforge.net/p/dfu-util/tickets/
 
+dfu-util: Invalid DFU suffix signature
+dfu-util: A valid DFU suffix will be required in a future dfu-util release!!!
+Opening DFU capable USB device...
+ID 2fe3:0005
+Run-time device DFU version 0110
+Claiming USB DFU Runtime Interface...
+Determining device status: state = appIDLE, status = 0
+Device really in Runtime Mode, send DFU detach request...
+Resetting USB...
+Opening DFU USB Device...
+Claiming USB DFU Interface...
+Setting Alternate Setting #1 ...
+Determining device status: state = dfuIDLE, status = 0
+dfuIDLE, continuing
+DFU mode device DFU version 0110
+Device returned transfer size 128
+Copying data from PC to DFU device
+Download	[=========================] 100%        26896 bytes
+Download done.
+state(2) = dfuIDLE, status(0) = No error condition is present
+Done!
+joseph@nuc:~/workspace/zephyrproject2$ 
+```
