@@ -370,3 +370,83 @@ state(2) = dfuIDLE, status(0) = No error condition is present
 Done!
 joseph@nuc:~/workspace/zephyrproject2$ 
 ```
+# Reset target
+Use pyocd to reset target manually, since we used dfu-util to download.
+```
+oseph@nuc:~/workspace/zephyrproject2$ pyocd cmd
+Connected to STM32L475xG [Sleeping]: 0670FF323535474B43132338
+>>> reset
+Resetting target
+>>> 
+```
+Screenshot of PuTTY
+```
+*** Booting Zephyr OS build zephyr-v2.2.0-1791-g8d984b336ed4  ***
+[00:00:00.005,000] <inf> mcuboot: Starting bootloader
+[00:00:00.007,000] <inf> mcuboot: Primary image: magic=unset, swap_type=0x1, copy_done=0x3, image_ok=0x3
+[00:00:00.007,000] <inf> mcuboot: Scratch: magic=unset, swap_type=0x1, copy_done=0x3, image_ok=0x3
+[00:00:00.007,000] <inf> mcuboot: Boot source: primary slot
+[00:00:00.015,000] <inf> mcuboot: Swap type: test
+*** Booting Zephyr OS build zephyr-v2.2.0-1791-g8d984b336ed4  ***
+```
+Note that the 6 lines from bootloader is the same. There is only one line after them this time. Look at my board and there is a flashing LED.
+
+# Build threads sample application for DFU
+```
+joseph@nuc:~/workspace/zephyrproject2$ west build -p auto -s zephyr/samples/basic/threads -d build-threads -b disco_l475_iot1 -- -DCONFIG_BOOTLOADER_MCUBOOT=y
+-- west build: generating a build system
+Including boilerplate (Zephyr base): /home/joseph/workspace/zephyrproject2/zephyr/cmake/app/boilerplate.cmake
+-- Application: /home/joseph/workspace/zephyrproject2/zephyr/samples/basic/threads
+-- Zephyr version: 2.2.99 (/home/joseph/workspace/zephyrproject2/zephyr)
+-- Found Python3: /usr/bin/python3.7 (found suitable exact version "3.7.5") found components:  Interpreter 
+-- Board: disco_l475_iot1
+-- Found west: /home/joseph/.local/bin/west (found suitable version "0.7.2", minimum required is "0.7.1")
+-- Found toolchain: zephyr (/home/joseph/zephyr-sdk-0.11.2)
+-- Found BOARD.dts: /home/joseph/workspace/zephyrproject2/zephyr/boards/arm/disco_l475_iot1/disco_l475_iot1.dts
+-- Generated zephyr.dts: /home/joseph/workspace/zephyrproject2/build-threads/zephyr/zephyr.dts
+-- Generated devicetree_unfixed.h: /home/joseph/workspace/zephyrproject2/build-threads/zephyr/include/generated/devicetree_unfixed.h
+Parsing /home/joseph/workspace/zephyrproject2/zephyr/Kconfig
+Loaded configuration '/home/joseph/workspace/zephyrproject2/zephyr/boards/arm/disco_l475_iot1/disco_l475_iot1_defconfig'
+Merged configuration '/home/joseph/workspace/zephyrproject2/zephyr/samples/basic/threads/prj.conf'
+Merged configuration '/home/joseph/workspace/zephyrproject2/build-threads/zephyr/misc/generated/extra_kconfig_options.conf'
+Configuration saved to '/home/joseph/workspace/zephyrproject2/build-threads/zephyr/.config'
+Kconfig header saved to '/home/joseph/workspace/zephyrproject2/build-threads/zephyr/include/generated/autoconf.h'
+-- The C compiler identification is GNU 9.2.0
+-- The CXX compiler identification is GNU 9.2.0
+-- The ASM compiler identification is GNU
+-- Found assembler: /home/joseph/zephyr-sdk-0.11.2/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc
+-- Cache files will be written to: /home/joseph/.cache/zephyr
+CMake Warning at ../../../CMakeLists.txt:1368 (message):
+  __ASSERT() statements are globally ENABLED
+
+
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /home/joseph/workspace/zephyrproject2/build-threads
+-- west build: building application
+[1/130] Preparing syscall dependency handling
+
+[125/130] Linking C executable zephyr/zephyr_prebuilt.elf
+Memory region         Used Size  Region Size  %age Used
+           FLASH:       26560 B       432 KB      6.00%
+            SRAM:        8320 B        96 KB      8.46%
+        IDT_LIST:         168 B         2 KB      8.20%
+[130/130] Linking C executable zephyr/zephyr.elf
+joseph@nuc:~/workspace/zephyrproject2$ 
+```
+# Sign threads application
+```
+joseph@nuc:~/workspace/zephyrproject2$ west sign -t imgtool -p bootloader/mcuboot/scripts/imgtool.py \
+>     -d build-threads \
+>     -- --key bootloader/mcuboot/root-rsa-2048.pem
+=== image configuration:
+partition offset: 131072 (0x20000)
+partition size: 442368 (0x6c000)
+text section offset: 512 (0x200)
+=== signed binaries:
+bin: /home/joseph/workspace/zephyrproject2/build-threads/zephyr/zephyr.signed.bin
+hex: /home/joseph/workspace/zephyrproject2/build-threads/zephyr/zephyr.signed.hex
+joseph@nuc:~/workspace/zephyrproject2$ 
+```
+
+
