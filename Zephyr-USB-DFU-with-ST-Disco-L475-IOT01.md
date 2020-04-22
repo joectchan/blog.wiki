@@ -135,8 +135,7 @@ Build USB DFU sample application. I do not follow the manual editing to make the
 
 This is a screenshot of what I typed and my result.
 ```
-joseph@nuc:~/workspace/zephyrproject2$ west build -p auto -s zephyr/samples/subsys/usb/dfu -d build-mcuboot -b disco_l475_iot1
--- west build: making build dir /home/joseph/workspace/zephyrproject2/build-mcuboot pristine
+joseph@nuc:~/workspace/zephyrproject2$ west build -p auto -s zephyr/samples/subsys/usb/dfu -d build-dfu -b disco_l475_iot1
 -- west build: generating a build system
 Including boilerplate (Zephyr base): /home/joseph/workspace/zephyrproject2/zephyr/cmake/app/boilerplate.cmake
 -- Application: /home/joseph/workspace/zephyrproject2/zephyr/samples/subsys/usb/dfu
@@ -146,13 +145,13 @@ Including boilerplate (Zephyr base): /home/joseph/workspace/zephyrproject2/zephy
 -- Found west: /home/joseph/.local/bin/west (found suitable version "0.7.2", minimum required is "0.7.1")
 -- Found toolchain: zephyr (/home/joseph/zephyr-sdk-0.11.2)
 -- Found BOARD.dts: /home/joseph/workspace/zephyrproject2/zephyr/boards/arm/disco_l475_iot1/disco_l475_iot1.dts
--- Generated zephyr.dts: /home/joseph/workspace/zephyrproject2/build-mcuboot/zephyr/zephyr.dts
--- Generated devicetree_unfixed.h: /home/joseph/workspace/zephyrproject2/build-mcuboot/zephyr/include/generated/devicetree_unfixed.h
+-- Generated zephyr.dts: /home/joseph/workspace/zephyrproject2/build-dfu/zephyr/zephyr.dts
+-- Generated devicetree_unfixed.h: /home/joseph/workspace/zephyrproject2/build-dfu/zephyr/include/generated/devicetree_unfixed.h
 Parsing /home/joseph/workspace/zephyrproject2/zephyr/samples/subsys/usb/dfu/Kconfig
 Loaded configuration '/home/joseph/workspace/zephyrproject2/zephyr/boards/arm/disco_l475_iot1/disco_l475_iot1_defconfig'
 Merged configuration '/home/joseph/workspace/zephyrproject2/zephyr/samples/subsys/usb/dfu/prj.conf'
-Configuration saved to '/home/joseph/workspace/zephyrproject2/build-mcuboot/zephyr/.config'
-Kconfig header saved to '/home/joseph/workspace/zephyrproject2/build-mcuboot/zephyr/include/generated/autoconf.h'
+Configuration saved to '/home/joseph/workspace/zephyrproject2/build-dfu/zephyr/.config'
+Kconfig header saved to '/home/joseph/workspace/zephyrproject2/build-dfu/zephyr/include/generated/autoconf.h'
 -- The C compiler identification is GNU 9.2.0
 -- The CXX compiler identification is GNU 9.2.0
 -- The ASM compiler identification is GNU
@@ -166,7 +165,7 @@ CMake Warning at ../../../../subsys/usb/CMakeLists.txt:28 (message):
 
 -- Configuring done
 -- Generating done
--- Build files have been written to: /home/joseph/workspace/zephyrproject2/build-mcuboot
+-- Build files have been written to: /home/joseph/workspace/zephyrproject2/build-dfu
 -- west build: building application
 [1/153] Preparing syscall dependency handling
 
@@ -178,3 +177,45 @@ Memory region         Used Size  Region Size  %age Used
 [153/153] Linking C executable zephyr/zephyr.elf
 joseph@nuc:~/workspace/zephyrproject2$ 
 ```
+Sign this sample application.
+```
+joseph@nuc:~/workspace/zephyrproject2$ bootloader/mcuboot/scripts/imgtool.py sign \
+>     --key bootloader/mcuboot/root-rsa-2048.pem \
+>     --header-size 0x200 \
+>     --align 8 \
+>     --version 1.2 \
+>     --slot-size 0x6C000 \
+>     build-dfu/zephyr/zephyr.bin \
+>     signed-dfu-app.bin
+joseph@nuc:~/workspace/zephyrproject2$ 
+```
+I have to change my slot-size parameter to work for my board. All examples I read on the web shows slot-size of 0x60000. That did not work for my board. I need to search for the dts file of my board and read its flash layout definition.
+```
+joseph@nuc:~/workspace/zephyrproject2$ find . -name disco_l475_iot1.dts
+./zephyr/boards/arm/disco_l475_iot1/disco_l475_iot1.dts
+joseph@nuc:~/workspace/zephyrproject2$ cat ./zephyr/boards/arm/disco_l475_iot1/disco_l475_iot1.dts
+
+...
+                /*
+                 * The flash starting at offset 0x10000 and ending at
+                 * offset 0x1ffff is reserved for use by the application.
+                 */
+
+                slot0_partition: partition@20000 {
+                        label = "image-0";
+                        reg = <0x00020000 0x0006C000>;
+                };
+                slot1_partition: partition@8c000 {
+                        label = "image-1";
+                        reg = <0x0008C000 0x0006C000>;
+                };
+                scratch_partition: partition@f8000 {
+                        label = "image-scratch";
+                        reg = <0x000F8000 0x00006000>;
+                };
+...
+```
+Notice the two lines:
+                        reg = <0x00020000 0x0006C000>;
+                        reg = <0x0008C000 0x0006C000>;
+The first number is the address of the partition. Second is the size. This tells me I need to use `--slot-size 0x6C000`
