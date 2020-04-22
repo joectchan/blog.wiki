@@ -131,3 +131,50 @@ Screenshot of my PuTTY serial console
 *** Booting Zephyr OS build zephyr-v2.2.0-1076-g9162e7d81298  ***
 [00:00:00.062,000] <inf> main: This device supports USB DFU class.
 ```
+Build USB DFU sample application. I do not follow the manual editing to make the sample application reboot.
+
+This is a screenshot of what I typed and my result.
+```
+joseph@nuc:~/workspace/zephyrproject2$ west build -p auto -s zephyr/samples/subsys/usb/dfu -d build-mcuboot -b disco_l475_iot1
+-- west build: making build dir /home/joseph/workspace/zephyrproject2/build-mcuboot pristine
+-- west build: generating a build system
+Including boilerplate (Zephyr base): /home/joseph/workspace/zephyrproject2/zephyr/cmake/app/boilerplate.cmake
+-- Application: /home/joseph/workspace/zephyrproject2/zephyr/samples/subsys/usb/dfu
+-- Zephyr version: 2.2.99 (/home/joseph/workspace/zephyrproject2/zephyr)
+-- Found Python3: /usr/bin/python3.7 (found suitable exact version "3.7.5") found components:  Interpreter 
+-- Board: disco_l475_iot1
+-- Found west: /home/joseph/.local/bin/west (found suitable version "0.7.2", minimum required is "0.7.1")
+-- Found toolchain: zephyr (/home/joseph/zephyr-sdk-0.11.2)
+-- Found BOARD.dts: /home/joseph/workspace/zephyrproject2/zephyr/boards/arm/disco_l475_iot1/disco_l475_iot1.dts
+-- Generated zephyr.dts: /home/joseph/workspace/zephyrproject2/build-mcuboot/zephyr/zephyr.dts
+-- Generated devicetree_unfixed.h: /home/joseph/workspace/zephyrproject2/build-mcuboot/zephyr/include/generated/devicetree_unfixed.h
+Parsing /home/joseph/workspace/zephyrproject2/zephyr/samples/subsys/usb/dfu/Kconfig
+Loaded configuration '/home/joseph/workspace/zephyrproject2/zephyr/boards/arm/disco_l475_iot1/disco_l475_iot1_defconfig'
+Merged configuration '/home/joseph/workspace/zephyrproject2/zephyr/samples/subsys/usb/dfu/prj.conf'
+Configuration saved to '/home/joseph/workspace/zephyrproject2/build-mcuboot/zephyr/.config'
+Kconfig header saved to '/home/joseph/workspace/zephyrproject2/build-mcuboot/zephyr/include/generated/autoconf.h'
+-- The C compiler identification is GNU 9.2.0
+-- The CXX compiler identification is GNU 9.2.0
+-- The ASM compiler identification is GNU
+-- Found assembler: /home/joseph/zephyr-sdk-0.11.2/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc
+-- Cache files will be written to: /home/joseph/.cache/zephyr
+CMake Warning at ../../../../subsys/usb/CMakeLists.txt:28 (message):
+  CONFIG_USB_DEVICE_VID has default value 0x2FE3.
+
+  This value is only for testing and MUST be configured for USB products.
+
+
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /home/joseph/workspace/zephyrproject2/build-mcuboot
+-- west build: building application
+[1/153] Preparing syscall dependency handling
+
+[148/153] Linking C executable zephyr/zephyr_prebuilt.elf
+Memory region         Used Size  Region Size  %age Used
+           FLASH:       45440 B       432 KB     10.27%
+            SRAM:       11380 B        96 KB     11.58%
+        IDT_LIST:         184 B         2 KB      8.98%
+[153/153] Linking C executable zephyr/zephyr.elf
+joseph@nuc:~/workspace/zephyrproject2$ 
+```
