@@ -501,3 +501,72 @@ state(2) = dfuIDLE, status(0) = No error condition is present
 Done!
 joseph@nuc:~/workspace/zephyrproject2$ 
 ```
+# Reset, observe threads app output, reset, revert
+```
+joseph@nuc:~/workspace/zephyrproject2$ pyocd cmd
+Connected to STM32L475xG [Sleeping]: 0670FF323535474B43132338
+>>> reset
+Resetting target
+
+... watch for about 10 secs ...
+
+>>> reset
+Resetting target
+>>> 
+```
+Screenshot of PuTTY
+
+Note the line `Swap type: test` after the first reset changed to `Swap type: revert` after second reset.
+```
+*** Booting Zephyr OS build zephyr-v2.2.0-1791-g8d984b336ed4  ***
+[00:00:00.005,000] <inf> mcuboot: Starting bootloader
+[00:00:00.007,000] <inf> mcuboot: Primary image: magic=good, swap_type=0x4, copy_done=0x1, image_ok=0x1
+[00:00:00.007,000] <inf> mcuboot: Scratch: magic=unset, swap_type=0x1, copy_done=0x3, image_ok=0x3
+[00:00:00.007,000] <inf> mcuboot: Boot source: none
+[00:00:00.007,000] <inf> mcuboot: Swap type: test
+*** Booting Zephyr OS build zephyr-v2.2.0-1791-g8d984b336ed4  ***
+Toggle USR0 LED: Counter = 0
+Toggle USR1 LED: Counter = 0
+Toggle USR0 LED: Counter = 1
+Toggle USR0 LED: Counter = 2
+Toggle USR0 LED: Counter = 3
+Toggle USR0 LED: Counter = 4
+Toggle USR0 LED: Counter = 5
+Toggle USR0 LED: Counter = 6
+Toggle USR0 LED: Counter = 7
+Toggle USR0 LED: Counter = 8
+Toggle USR0 LED: Counter = 9
+Toggle USR1 LED: Counter = 1
+Toggle USR0 LED: Counter = 10
+Toggle USR0 LED: Counter = 11
+Toggle USR0 LED: Counter = 12
+Toggle USR0 LED: Counter = 13
+Toggle USR0 LED: Counter = 14
+Toggle USR0 LED: Counter = 15
+Toggle USR0 LED: Counter = 16
+Toggle USR0 LED: Counter = 17
+Toggle USR0 LED: Counter = 18
+Toggle USR0 LED: Counter = 19
+Toggle USR1 LED: Counter = 2
+Toggle USR0 LED: Counter = 20
+Toggle USR0 LED: Counter = 21
+
+... waited 10 secs ...
+
+Toggle USR0 LED: Counter = 88
+Toggle USR0 LED: Counter = 89
+Toggle USR1 LED: Counter = 9
+Toggle USR0 LED: Counter = 90
+Toggle USR0 LED: Counter = 91
+Toggle USR0 LED: Counter = 92
+Toggle USR0 LED: Counter = 93
+Toggle USR0 LED: Counter = 94
+*** Booting Zephyr OS build zephyr-v2.2.0-1791-g8d984b336ed4  ***
+[00:00:00.005,000] <inf> mcuboot: Starting bootloader
+[00:00:00.007,000] <inf> mcuboot: Primary image: magic=good, swap_type=0x2, copy_done=0x1, image_ok=0x3
+[00:00:00.007,000] <inf> mcuboot: Scratch: magic=unset, swap_type=0x1, copy_done=0x3, image_ok=0x3
+[00:00:00.007,000] <inf> mcuboot: Boot source: none
+[00:00:00.007,000] <inf> mcuboot: Swap type: revert
+*** Booting Zephyr OS build zephyr-v2.2.0-1791-g8d984b336ed4  ***
+[00:00:00.062,000] <inf> main: This device supports USB DFU class.
+```
