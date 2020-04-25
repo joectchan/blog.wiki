@@ -26,13 +26,18 @@ sudo systemctl status xrdp
 ip addr show
 ```
 The last command shows ip address of my NUC. Over on my Windows laptop, I use the built-in rdp client and enter the IP address of my NUC.
-## gnome-tweaks
+### Gnome Extensions and Gnome Tweaks
+Open Terminal and type the following.
 ```
-sudo apt install gnome-tweaks
+sudo apt install gnome-shell-extensions gnome-tweaks
+```
+Logout and login. Open Terminal and type the following.
+```
 gnome-tweaks
 ```
-### Extensions
-Ubuntu dock
+Under General, I turn off animation because I use xrdp to remote access. I need to cut down eye candy.
+Under Externsions, I recommend to use `Workspace Indicator`.
 
+Personally, I download an additional extension called `Workspaces to dock`. Multiple workspaces are very useful to me. I want a good tool to manage them.
 # Game
 
