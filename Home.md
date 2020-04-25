@@ -6,6 +6,14 @@
 Attended a class taught by [Dan Bikle](https://github.com/danbikle) four years ago. [website](http://tsds4.herokuapp.com/)
 # Ubuntu PC
 I have one monitor attached to my Windows laptop. My development are all done on a NUC x86 running Ubuntu. I keep it headless and use RDP from Windows to access Gnome desktop.
+## grub
+I need to enable grub menu on boot because I have Ubuntu 19.10 and 20.04 on my NUC
+
+Use `sudo vi /etc/default/grub` to add non-zero timeout.
+```
+GRUB_TIMEOUT=30
+```
+Use `sudo update-grub` after finished editing.
 ## xrdp
 Make my Ubuntu boots in text mode. Otherwise, my Gnome desktop will be display on the non-existing monitor and xrdp will not be able to show me a desktop remotely.
 ```
