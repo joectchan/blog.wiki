@@ -5,5 +5,26 @@
 # Time Series Data Science Class at Santa Clara Adult Education
 Attended a class taught by [Dan Bikle](https://github.com/danbikle) four years ago. [website](http://tsds4.herokuapp.com/)
 # Ubuntu PC
+I have one monitor attached to my Windows laptop. My development are all done on a NUC x86 running Ubuntu. I keep it headless and use RDP from Windows to access Gnome desktop.
+## xrdp
+Make my Ubuntu boots in text mode. Otherwise, my Gnome desktop will be display on the non-existing monitor and xrdp will not be able to show me a desktop remotely.
+```
+systemctl set-default multi-user.target
+```
+Reboot to confirm Ubuntu boots into text mode. Then install and confirm xrdp runs.
+```
+sudo apt install xrdp
+sudo systemctl status xrdp
+ip addr show
+```
+The last command shows ip address of my NUC. Over on my Windows laptop, I use the built-in rdp client and enter the IP address of my NUC.
+## gnome-tweaks
+```
+sudo apt install gnome-tweaks
+gnome-tweaks
+```
+### Extensions
+Ubuntu dock
+
 # Game
 
