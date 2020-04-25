@@ -14,6 +14,61 @@ Use `sudo vi /etc/default/grub` to add non-zero timeout.
 GRUB_TIMEOUT=30
 ```
 Use `sudo update-grub` after finished editing.
+## clamav and rkhunter
+Install with `sudo apt install clamav rkhunter`
+
+Use `sudo vi /etc/default/rkhunter` to change these.
+```
+CRON_DAILY_RUN="true"
+CRON_DB_UPDATE="true"
+APT_AUTOGEN="true"
+```
+Use `sudo vi /etc/rkhunter.conf` to change these.
+```
+UPDATE_MIRRORS=1
+MIRRORS_MODE=0
+WEB_CMD=""
+```
+Use `sudo vi /etc/rkhunter.conf.local` to add these for specific config for ubuntu and apps that I use, because rkhunter warned against them.
+```
+PKGMGR=DPKG
+ALLOWDEVFILE="/dev/shm/pulse-shm-*"
+ALLOWHIDDENDIR=/etc/.java
+ALLOWIPCPROC=/usr/bin/gnome-software
+ALLOWIPCPROC=/usr/bin/nautilus-desktop
+ALLOWIPCPROC=/usr/bin/nautilus
+ALLOWIPCPROC=/usr/bin/evince
+ALLOWIPCPROC=/usr/lib/firefox/firefox
+```
+This is how I started my first scan with rkhunter
+```
+sudo rkhunter --update
+sudo rkhunter --propupd
+sudo rkhunter --versioncheck
+
+sudo rkhunter --check -sk
+```
+Besides the warnings that I ended up supressing with rkhunter.conf.local, it gave me a real warning about my poor config of ssd. I need to fix by
+```
+/etc/ssh/sshd_config
+
+PermitRootLogin=no
+```
+I nevet need to config clamav. I just run it by `clamscan -r -i`
+
+I setup cron job to run clamav and rkhunter daily. `sudo crontab -e`
+```
+0 0 * * * /usr/sbin/rkhunter -c 2>&1 | mail -s "Report of My Laptop: rkhunter" <your email>
+3 0 * * * /usr/bin/clamscan -r -i /root 2>&1 | mail -s "Report of My Laptop: clamscan /root" <your email>
+6 0 * * * /usr/bin/clamscan -r -i /home 2>&1 | mail -s "Report of My Laptop: clamscan /home" <your email>
+```
+I know rkhunter scan is pretty fast. I don't use root account for anything so clamscan /root should be fast. I estimate they take 3 minutes each. Scan /home takes a long time...
+## arandr
+I have two monitors at work. I use arandr to config their rotation and placement setting. This is very useful when I am not setting up a headless Ubuntu.
+```
+sudo apt install arandr
+arandr
+```
 ## xrdp
 Make my Ubuntu boots in text mode. Otherwise, my Gnome desktop will be display on the non-existing monitor and xrdp will not be able to show me a desktop remotely.
 ```
