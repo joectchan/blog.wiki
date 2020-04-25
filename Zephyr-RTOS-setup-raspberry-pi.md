@@ -1,4 +1,6 @@
 # Zephyr RTOS setup on Raspberry Pi
+* This does NOT work at this moment. The installation procedure installs toolchain for Ubuntu on x86. Raspberry Pi is ARM. I need to learn how to configure `west` to use a different toolchain.
+
 Following the steps on the official [page](https://docs.zephyrproject.org/latest/getting_started/index.html#select-and-update-os)
 ## Step 1 
 Update my Ubuntu on raspberry pi. Straight forward.
@@ -115,3 +117,35 @@ I find no ${ZEPHYR_SDK_INSTALL_DIR}/sysroots/x86_64-pokysdk-linux directory inst
 
 I am not certain the toolchain installed by this step will work 100% on Raspberry Pi. I will copy the 60-openocd.rules file from my x86 to Raspberry Pi with scp.
 ## Step 7
+I run into failure. The toolchain installed is indeed intended for Ubuntu on x86 cross-compiling for ARM. Raspberry Pi is already an ARM system. Need to figure out how to make `west` run with a different toolchain. 
+```
+ubuntu@ubuntu:~/workspace/zephyrproject$ west build -p auto -s zephyr/samples/hello_world -d build-hello-world -b disco_l475_iot1 
+-- west build: generating a build system
+Including boilerplate (Zephyr base): /home/ubuntu/workspace/zephyrproject/zephyr/cmake/app/boilerplate.cmake
+-- Application: /home/ubuntu/workspace/zephyrproject/zephyr/samples/hello_world
+-- Zephyr version: 2.2.99 (/home/ubuntu/workspace/zephyrproject/zephyr)
+-- Found Python3: /usr/bin/python3.7 (found suitable exact version "3.7.5") found components:  Interpreter 
+-- Board: disco_l475_iot1
+-- Found west: /home/ubuntu/.local/bin/west (found suitable version "0.7.2", minimum required is "0.7.1")
+-- Found toolchain: zephyr (/home/ubuntu/zephyr-sdk-0.11.2)
+CMake Error at /home/ubuntu/workspace/zephyrproject/zephyr/cmake/compiler/gcc/generic.cmake:24 (message):
+  Executing the below command failed.  Are permissions set correctly?
+
+  
+  '/home/ubuntu/zephyr-sdk-0.11.2/aarch64-zephyr-elf/bin/aarch64-zephyr-elf-gcc
+  --version'
+
+Call Stack (most recent call first):
+  /home/ubuntu/workspace/zephyrproject/zephyr/cmake/generic_toolchain.cmake:70 (include)
+  /home/ubuntu/workspace/zephyrproject/zephyr/cmake/app/boilerplate.cmake:502 (include)
+  /home/ubuntu/workspace/zephyrproject/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:24 (include)
+  /home/ubuntu/workspace/zephyrproject/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:35 (include_boilerplate)
+  CMakeLists.txt:5 (find_package)
+
+
+-- Configuring incomplete, errors occurred!
+FATAL ERROR: command exited with status 1: /usr/bin/cmake -B/home/ubuntu/workspace/zephyrproject/build-hello-world -S/home/ubuntu/workspace/zephyrproject/zephyr/samples/hello_world -GNinja -DBOARD=disco_l475_iot1
+ubuntu@ubuntu:~/workspace/zephyrproject$ /home/ubuntu/zephyr-sdk-0.11.2/aarch64-zephyr-elf/bin/aarch64-zephyr-elf-gcc
+-bash: /home/ubuntu/zephyr-sdk-0.11.2/aarch64-zephyr-elf/bin/aarch64-zephyr-elf-gcc: cannot execute binary file: Exec format error
+ubuntu@ubuntu:~/workspace/zephyrproject$ exit
+```
