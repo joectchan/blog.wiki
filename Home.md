@@ -58,7 +58,7 @@ I nevet need to config clamav. I just run it by `clamscan -r -i`
 
 I setup cron job to run clamav and rkhunter daily. `sudo crontab -e`
 ```
-0 0 * * * /usr/sbin/rkhunter -c 2>&1 | mail -s "Report of My Laptop: rkhunter" <your email>
+0 0 * * * /usr/bin/rkhunter -c 2>&1 | mail -s "Report of My Laptop: rkhunter" <your email>
 3 0 * * * /usr/bin/clamscan -r -i /root 2>&1 | mail -s "Report of My Laptop: clamscan /root" <your email>
 6 0 * * * /usr/bin/clamscan -r -i /home 2>&1 | mail -s "Report of My Laptop: clamscan /home" <your email>
 ```
