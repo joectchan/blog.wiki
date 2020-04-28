@@ -6,6 +6,8 @@
 Attended a class taught by [Dan Bikle](https://github.com/danbikle) four years ago. [website](http://tsds4.herokuapp.com/)
 # Ubuntu PC
 I have one monitor attached to my Windows laptop. My development are all done on a NUC x86 running Ubuntu. I keep it headless and use RDP from Windows to access Gnome desktop.
+
+This [link](https://www.linuxtechi.com/things-to-do-after-installing-ubuntu-20-04-lts/) talks about a lot of customizations I like. I add a few more for my own environment.
 ## grub
 I need to enable grub menu on boot because I have Ubuntu 19.10 and 20.04 on my NUC
 
