@@ -36,7 +36,7 @@ MIRRORS_MODE=0
 MAIL-ON-WARNING=your username on your ubuntu
 WEB_CMD="curl"
 ```
-Use `sudo vi /etc/rkhunter.conf.local` to add these for specific config for ubuntu and apps that I use, because rkhunter warned against them.
+Use `sudo vi /etc/rkhunter.conf.local` to add these for specific config for ubuntu and apps that I use, because rkhunter warns against them. I prefer to  keep overrides in a separate file, instead of modifying /etc/rkhunter.conf.
 ```
 PKGMGR=DPKG
 ALLOWDEVFILE="/dev/shm/pulse-shm-*"
