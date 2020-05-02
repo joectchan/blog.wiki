@@ -33,7 +33,8 @@ Use `sudo vi /etc/rkhunter.conf` to change these.
 ```
 UPDATE_MIRRORS=1
 MIRRORS_MODE=0
-WEB_CMD=""
+MAIL-ON-WARNING=your username on your ubuntu
+WEB_CMD="curl"
 ```
 Use `sudo vi /etc/rkhunter.conf.local` to add these for specific config for ubuntu and apps that I use, because rkhunter warned against them.
 ```
