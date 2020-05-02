@@ -13,6 +13,7 @@ I need to enable grub menu on boot because I have Ubuntu 19.10 and 20.04 on my N
 
 Use `sudo vi /etc/default/grub` to add non-zero timeout.
 ```
+GRUB_TIMEOUT_STYLE=menu
 GRUB_TIMEOUT=30
 ```
 Use `sudo update-grub` after finished editing.
