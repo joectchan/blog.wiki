@@ -96,5 +96,8 @@ Under General, I turn off animation because I use xrdp to remote access. I need 
 Under Externsions, I recommend to use `Workspace Indicator`.
 
 Personally, I download an additional extension called `Workspaces to dock`. Multiple workspaces are very useful to me. I want a good tool to manage them.
-# Game
+# OpenGPG
+I come across these pages showing to setup OpenPGP keys on windows. I will try to do that on Ubuntu instead in the future.
+[Generate OpenPGP keys ](https://blogs.itemis.com/en/openpgp-on-the-job-part-4-generating-keys)
+[SSH with OpenPGP and YubiKey](https://blogs.itemis.com/en/openpgp-on-the-job-part-8-ssh-with-openpgp-and-yubikey)
 
