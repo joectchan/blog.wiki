@@ -26,6 +26,7 @@ CRON_DAILY_RUN="true"
 CRON_DB_UPDATE="true"
 APT_AUTOGEN="true"
 ```
+
 Use `sudo vi /etc/rkhunter.conf` to change these.
 ```
 UPDATE_MIRRORS=1
