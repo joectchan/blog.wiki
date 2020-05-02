@@ -24,7 +24,9 @@ Use `sudo vi /etc/default/rkhunter` to change these.
 ```
 CRON_DAILY_RUN="true"
 CRON_DB_UPDATE="true"
+REPORT_EMAIL="your username on your ubuntu"
 APT_AUTOGEN="true"
+NICE="19"
 ```
 
 Use `sudo vi /etc/rkhunter.conf` to change these.
