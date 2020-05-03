@@ -7,7 +7,7 @@ Attended a class taught by [Dan Bikle](https://github.com/danbikle) four years a
 # Ubuntu PC
 I have one monitor attached to my Windows laptop. My development are all done on a NUC x86 running Ubuntu. I keep it headless and use RDP from Windows to access Gnome desktop.
 
-This [link](https://www.linuxtechi.com/things-to-do-after-installing-ubuntu-20-04-lts/) talks about a lot of customizations I like. I add a few more for my own environment.
+This [[Top 14 Things to do After Installing Ubuntu 20.04 LTS]] [link](https://www.linuxtechi.com/things-to-do-after-installing-ubuntu-20-04-lts/) talks about a lot of customizations I like. I add a few more for my own environment.
 ## grub
 I need to enable grub menu on boot because I have Ubuntu 19.10 and 20.04 on my NUC
 
@@ -111,6 +111,7 @@ Michael Larabel's [Photonix](https://www.phoronix.com/scan.php?page=home)
 Mattias Geniar's [Cron Weekly](https://ma.ttias.be/cronweekly/)
 
 ## Article
+[Top 14 Things to do After Installing Ubuntu 20.04 LTS](https://www.linuxtechi.com/things-to-do-after-installing-ubuntu-20-04-lts/)
 [Differential Equations as a Neural Network Layers](https://towardsdatascience.com/differential-equations-as-a-neural-network-layer-ac3092632255)
 [We tried to build an end-to-end ML platform. Here’s why it failed](https://towardsdatascience.com/we-tried-to-build-an-end-to-end-ml-platform-heres-why-it-failed-190c0f503536)
 [Python Pitfall: Mutable Default Arguments](https://towardsdatascience.com/python-pitfall-mutable-default-arguments-9385e8265422)
