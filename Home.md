@@ -105,4 +105,11 @@ Personally, I download an additional extension called `Workspaces to dock`. Mult
 I come across these pages showing to setup OpenPGP keys on windows. I will try to do that on Ubuntu instead in the future.
 [Generate OpenPGP keys ](https://blogs.itemis.com/en/openpgp-on-the-job-part-4-generating-keys)
 [SSH with OpenPGP and YubiKey](https://blogs.itemis.com/en/openpgp-on-the-job-part-8-ssh-with-openpgp-and-yubikey)
+# Online games
+`https://meet.jit.si` WebRTC base video conference. Just use browser on computer. No download no account is needed. (Android and iOS needs to download mobile app, however.
+
+`https://netgames.io/` Card games. Just use browser on mobile phone. No download no account is needed.
+
+`https://maque.games/` 4 player mahjong. Need to register for a free account.
+
 
