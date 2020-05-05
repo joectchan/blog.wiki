@@ -145,6 +145,7 @@ I come across these pages showing to setup OpenPGP keys on windows. I will try t
 * [Differential Equations as a Neural Network Layers](https://towardsdatascience.com/differential-equations-as-a-neural-network-layer-ac3092632255)
 * [We tried to build an end-to-end ML platform. Here’s why it failed](https://towardsdatascience.com/we-tried-to-build-an-end-to-end-ml-platform-heres-why-it-failed-190c0f503536)
 * [Python Pitfall: Mutable Default Arguments](https://towardsdatascience.com/python-pitfall-mutable-default-arguments-9385e8265422)
+* [Understanding CRC](http://www.sunshine2k.de/articles/coding/crc/understanding_crc.html)
 
 ## Financial Articles
 * Credit freeze; Opt out credit increase offer; Annual credit report [Link](https://krebsonsecurity.com/2018/09/credit-freezes-are-free-let-the-ice-age-begin/)
