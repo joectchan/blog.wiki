@@ -22,7 +22,7 @@ Use `sudo update-grub` after finished editing.
 ## ssh
 Configure ssh server [link](https://linuxconfig.org/enable-ssh-on-ubuntu-20-04-focal-fossa-linux)
 
-Do NOT allow ssh login as root!!
+Do NOT follow their optional step of allowing ssh login as root!!
 
 ## clamav and rkhunter
 Install with `sudo apt install clamav rkhunter`
