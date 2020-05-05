@@ -85,9 +85,11 @@ Reboot to confirm Ubuntu boots into text mode. Then install and confirm xrdp run
 ```
 sudo apt install xrdp
 sudo systemctl status xrdp
-ip addr show
 ```
-The last command shows ip address of my NUC. Over on my Windows laptop, I use the built-in rdp client and enter the IP address of my NUC.
+`ip addr show` shows ip address of my NUC. Over on my Windows laptop, I use the built-in rdp client and enter the IP address of my NUC.
+
+`hostnamectl status` shows the hostname of my NUC. (which is nuc in my case.) I can do a `ping nuc.local` on my Windows laptop to find the ip address of my NUC, thanks to avahi-daemon. [link](https://fedoramagazine.org/find-systems-easily-lan-mdns/)
+
 ### Gnome Extensions and Gnome Tweaks
 Open Terminal and type the following.
 ```
