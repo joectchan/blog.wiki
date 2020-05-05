@@ -5,7 +5,7 @@
 # Time Series Data Science Class at Santa Clara Adult Education
 Attended a class taught by [Dan Bikle](https://github.com/danbikle) four years ago. [website](http://tsds4.herokuapp.com/)
 # Ubuntu PC
-I have one monitor attached to my Windows laptop. My development are all done on a NUC x86 running Ubuntu. I keep it headless and use RDP from Windows to access Gnome desktop.
+I have one monitor attached to my Windows laptop. My development are all done on a NUC x86 running Ubuntu. I keep it headless and use RDP from Windows to access Gnome desktop. I also setup VNC access to this Gnome desktop, so that I can choose either RDP or VNC.
 
 This [link](https://www.linuxtechi.com/things-to-do-after-installing-ubuntu-20-04-lts/) talks about a lot of customizations I like. I add a few more for my own environment.
 ## grub
@@ -77,6 +77,8 @@ sudo apt install arandr
 arandr
 ```
 ## xrdp
+I setup my headless NUC for RDP to use the built-in rdp client on Windows 10. 
+
 Make my Ubuntu boots in text mode. Otherwise, my Gnome desktop will be display on the non-existing monitor and xrdp will not be able to show me a desktop remotely.
 ```
 systemctl set-default multi-user.target
@@ -90,6 +92,19 @@ sudo systemctl status xrdp
 
 `hostnamectl status` shows the hostname of my NUC. (which is nuc in my case.) I can do a `ping nuc.local` on my Windows laptop to find the ip address of my NUC, thanks to avahi-daemon. [link](https://fedoramagazine.org/find-systems-easily-lan-mdns/)
 
+### VNC
+VNC server is built-in to Ubuntu GUI desktop. If you keep the default graphical.target with systemctl, you can open Settings..Sharing. Enable sharing with the sliding button. Click Screen Sharing. Enable screen share with another sliding button.
+
+Check this setup with command `avahi-browse -a` at the shell. You will see. 
+```
++   wlo1 IPv6 joseph's remote desktop on nuc                VNC Remote Access    local
++   wlo1 IPv4 joseph's remote desktop on nuc                VNC Remote Access    local
+```
+When I use another Ubuntu in my LAN to access my NUC machine, I can open Remmina and type nuc.local into the address bar of Remmina and press Enter. The avahi-browse command has already confirmed VNC server is advertising its service in my LAN. Hence, Remmina on another Ubuntu will be able to see that service in the same LAN.
+
+The quality of graphics is poor by default because the VNC connection is using 8 bit color. I will quit and properly add a connection to my NUC. Edit color depth to High color and quality to Medium.
+
+Remmina also support SFTP and SSH protocols. I like to add an sftp connection to NUC to facilitate file transfer between linux machines on my LAN. 
 ### Gnome Extensions and Gnome Tweaks
 Open Terminal and type the following.
 ```
