@@ -98,17 +98,15 @@ Logout and login. Open Terminal and type the following.
 gnome-tweaks
 ```
 Under General, I turn off animation because I use xrdp to remote access. I need to cut down eye candy.
-Under Externsions, I recommend to use `Workspace Indicator`.
-
-Personally, I download an additional extension called `Workspaces to dock`. Multiple workspaces are very useful to me. I want a good tool to manage them.
+Under Extensions, I recommend to use `Workspace Indicator`. Alternatively, I also like an extension called `Workspaces to dock`. [link](https://extensions.gnome.org/extension/427/workspaces-to-dock/)
 # OpenGPG
 I come across these pages showing to setup OpenPGP keys on windows. I will try to do that on Ubuntu instead in the future.
 [Generate OpenPGP keys ](https://blogs.itemis.com/en/openpgp-on-the-job-part-4-generating-keys)
 [SSH with OpenPGP and YubiKey](https://blogs.itemis.com/en/openpgp-on-the-job-part-8-ssh-with-openpgp-and-yubikey)
 # Tech links
 ## Periodic
-Michael Larabel's [Photonix](https://www.phoronix.com/scan.php?page=home)
-Mattias Geniar's [Cron Weekly](https://ma.ttias.be/cronweekly/)
+* Michael Larabel's [Photonix](https://www.phoronix.com/scan.php?page=home)
+* Mattias Geniar's [Cron Weekly](https://ma.ttias.be/cronweekly/)
 
 ## Article
 * [Top 14 Things to do After Installing Ubuntu 20.04 LTS](https://www.linuxtechi.com/things-to-do-after-installing-ubuntu-20-04-lts/)
