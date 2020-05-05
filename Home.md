@@ -8,6 +8,7 @@ Attended a class taught by [Dan Bikle](https://github.com/danbikle) four years a
 I have one monitor attached to my Windows laptop. My development are all done on a NUC x86 running Ubuntu. I keep it headless and use RDP from Windows to access Gnome desktop. I also setup VNC access to this Gnome desktop, so that I can choose either RDP or VNC.
 
 This [link](https://www.linuxtechi.com/things-to-do-after-installing-ubuntu-20-04-lts/) talks about a lot of customizations I like. I add a few more for my own environment.
+
 ## grub
 I need to enable grub menu on boot because I have Ubuntu 19.10 and 20.04 on my NUC
 
@@ -17,6 +18,12 @@ GRUB_TIMEOUT_STYLE=menu
 GRUB_TIMEOUT=30
 ```
 Use `sudo update-grub` after finished editing.
+
+## ssh
+Configure ssh server [link](https://linuxconfig.org/enable-ssh-on-ubuntu-20-04-focal-fossa-linux)
+
+Do NOT allow ssh login as root!!
+
 ## clamav and rkhunter
 Install with `sudo apt install clamav rkhunter`
 
@@ -117,6 +124,12 @@ gnome-tweaks
 Under General, I turn off animation because I use xrdp to remote access. I need to cut down eye candy.
 Under Extensions, I recommend to use `Workspace Indicator`. Alternatively, I also like an extension called `Workspaces to dock`. [link](https://extensions.gnome.org/extension/427/workspaces-to-dock/)
 
+### UFW
+Allow ssh, rdp and vnc connection within my LAN.
+```
+sudo ufw allow proto tcp from 192.168.1.0/24 port 22,3389,5900
+sudo ufw enable
+```
 # OpenGPG
 I come across these pages showing to setup OpenPGP keys on windows. I will try to do that on Ubuntu instead in the future.
 [Generate OpenPGP keys ](https://blogs.itemis.com/en/openpgp-on-the-job-part-4-generating-keys)
