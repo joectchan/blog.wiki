@@ -116,6 +116,7 @@ gnome-tweaks
 ```
 Under General, I turn off animation because I use xrdp to remote access. I need to cut down eye candy.
 Under Extensions, I recommend to use `Workspace Indicator`. Alternatively, I also like an extension called `Workspaces to dock`. [link](https://extensions.gnome.org/extension/427/workspaces-to-dock/)
+
 # OpenGPG
 I come across these pages showing to setup OpenPGP keys on windows. I will try to do that on Ubuntu instead in the future.
 [Generate OpenPGP keys ](https://blogs.itemis.com/en/openpgp-on-the-job-part-4-generating-keys)
@@ -131,7 +132,13 @@ I come across these pages showing to setup OpenPGP keys on windows. I will try t
 * [We tried to build an end-to-end ML platform. Here’s why it failed](https://towardsdatascience.com/we-tried-to-build-an-end-to-end-ml-platform-heres-why-it-failed-190c0f503536)
 * [Python Pitfall: Mutable Default Arguments](https://towardsdatascience.com/python-pitfall-mutable-default-arguments-9385e8265422)
 
-
+# Resources for building website with Jekyll
+* Free or paid themes [Jekyll Themes](http://jekyllthemes.org)
+* Free videos and pictures for building website. [Pexels](https://www.pexels.com/)
+* Build browser based presentation (https://github.com/hakimel/reveal.js)
+* Nice clean theme with text [Ed](https://elotroalex.github.io/ed/)
+* Pictures and backgorund video theme [Bef](http://jekyllthemes.org/themes/bef)
+* Clone of Medium [Memoirs](http://jekyllthemes.org/themes/memoirs-jekyll-theme/)
 
 # Online games
 * [Jitsi](https://meet.jit.si) WebRTC base video conference. Just use browser on computer. No download no account is needed. (Android and iOS needs to download mobile app, however.
