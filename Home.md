@@ -125,10 +125,11 @@ Under General, I turn off animation because I use xrdp to remote access. I need 
 Under Extensions, I recommend to use `Workspace Indicator`. Alternatively, I also like an extension called `Workspaces to dock`. [link](https://extensions.gnome.org/extension/427/workspaces-to-dock/)
 
 ### UFW
-Allow ssh, rdp and vnc connection within my LAN.
+Allow ssh, rdp and vnc connection within my LAN 192.168.1.X.
 ```
-sudo ufw allow proto tcp from 192.168.1.0/24 port 22,3389,5900
+sudo ufw allow proto tcp from 192.168.1.0/24 to any port 22,3389,5900
 sudo ufw enable
+sudo ufw status numbered
 ```
 # OpenGPG
 I come across these pages showing to setup OpenPGP keys on windows. I will try to do that on Ubuntu instead in the future.
