@@ -140,11 +140,14 @@ I come across these pages showing to setup OpenPGP keys on windows. I will try t
 * Michael Larabel's [Photonix](https://www.phoronix.com/scan.php?page=home)
 * Mattias Geniar's [Cron Weekly](https://ma.ttias.be/cronweekly/)
 
-## Article
+## Tech Articles
 * [Top 14 Things to do After Installing Ubuntu 20.04 LTS](https://www.linuxtechi.com/things-to-do-after-installing-ubuntu-20-04-lts/)
 * [Differential Equations as a Neural Network Layers](https://towardsdatascience.com/differential-equations-as-a-neural-network-layer-ac3092632255)
 * [We tried to build an end-to-end ML platform. Here’s why it failed](https://towardsdatascience.com/we-tried-to-build-an-end-to-end-ml-platform-heres-why-it-failed-190c0f503536)
 * [Python Pitfall: Mutable Default Arguments](https://towardsdatascience.com/python-pitfall-mutable-default-arguments-9385e8265422)
+
+## Financial Articles
+* Credit freeze; Opt out credit increase offer; Annual credit report [Link](https://krebsonsecurity.com/2018/09/credit-freezes-are-free-let-the-ice-age-begin/)
 
 # Resources for building website with Jekyll
 * Free or paid themes [Jekyll Themes](http://jekyllthemes.org)
