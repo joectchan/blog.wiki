@@ -147,16 +147,24 @@ I come across these pages showing to setup OpenPGP keys on windows. I will try t
 * [Python Pitfall: Mutable Default Arguments](https://towardsdatascience.com/python-pitfall-mutable-default-arguments-9385e8265422)
 * [Understanding CRC](http://www.sunshine2k.de/articles/coding/crc/understanding_crc.html)
 
-## Financial Articles
+## Zephyr links
+* [Zephyr firmware for the nRF52832 PineTime smartwatch ](https://github.com/endian-albin/pinetime-hypnos)
+
+# Other links
 * Credit freeze; Opt out credit increase offer; Annual credit report [Link](https://krebsonsecurity.com/2018/09/credit-freezes-are-free-let-the-ice-age-begin/)
 
-# Resources for building website with Jekyll
+
+## Resources for building website with Jekyll
+* Online md editor with preview [Dillinger](https://dillinger.io)
 * Free or paid themes [Jekyll Themes](http://jekyllthemes.org)
 * Free videos and pictures for building website. [Pexels](https://www.pexels.com/)
 * Build browser based presentation (https://github.com/hakimel/reveal.js)
 * Nice clean theme with text [Ed](https://elotroalex.github.io/ed/)
-* Pictures and backgorund video theme [Bef](http://jekyllthemes.org/themes/bef)
+* Pictures and background video theme [Bef](http://jekyllthemes.org/themes/bef)
 * Clone of Medium [Memoirs](http://jekyllthemes.org/themes/memoirs-jekyll-theme/)
+* Dev oriented theme [Anon Developer](https://willianjusten.github.io/cards-jekyll-template)
+* Moddernized with html5 theme [Forty](https://andrewbanchich.gitlab.io/forty-jekyll-theme)
+
 
 # Online games
 * [Jitsi](https://meet.jit.si) WebRTC base video conference. Just use browser on computer. No download no account is needed. (Android and iOS needs to download mobile app, however.
