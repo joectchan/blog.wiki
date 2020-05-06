@@ -163,8 +163,8 @@ I come across these pages showing to setup OpenPGP keys on windows. I will try t
 * Pictures and background video theme [Bef](http://jekyllthemes.org/themes/bef)
 * Clone of Medium [Memoirs](http://jekyllthemes.org/themes/memoirs-jekyll-theme/)
 * Dev oriented theme [Anon Developer](https://willianjusten.github.io/cards-jekyll-template)
-* Moddernized with html5 theme [Forty](https://andrewbanchich.gitlab.io/forty-jekyll-theme)
-
+* Modernized with html5 theme [Forty](https://andrewbanchich.gitlab.io/forty-jekyll-theme)
+* Feature rich theme [Feeling Responsive](https://github.com/Phlow/feeling-responsive)
 
 # Online games
 * [Jitsi](https://meet.jit.si) WebRTC base video conference. Just use browser on computer. No download no account is needed. (Android and iOS needs to download mobile app, however.
