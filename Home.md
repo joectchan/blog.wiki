@@ -134,12 +134,25 @@ sudo ufw status numbered
 
 ## Raspberry pi wifi scan
 I installed KDE on ubuntu on a rpi. It bugs me for root password to do wifi scan all the time. That is because NetworkManager permission is not configured properly.
-`nmcli general permissions`
+`sudo nmcli general permissions`
 ```
 PERMISSION                                                        VALUE   
 org.freedesktop.NetworkManager.wifi.scan                          unknown
 ```
-I fix that by add a rule in `/etc/polkit-1/localauthority/50-local.d/`. I create a new file `46-allow.wifi.scan.pkla` there with these lines.
+This command shows the detail of this polkit policy `sudo pkaction --action-id org.freedesktop.NetworkManager.wifi.scan --verbose`
+```
+org.freedesktop.NetworkManager.wifi.scan:
+  description:       Allow control of Wi-Fi scans
+  message:           System policy prevents Wi-Fi scans
+  vendor:            NetworkManager
+  vendor_url:        http://www.gnome.org/projects/NetworkManager
+  icon:              nm-icon
+  implicit any:      auth_admin
+  implicit inactive: yes
+  implicit active:   yes
+```
+
+I create a new file `46-allow.wifi.scan.pkla` in `/etc/polkit-1/localauthority/50-local.d/` to get rid of the permission issue.
 ```
 [Allow WiFi scan all Users]
 Identity=unix-user:*
