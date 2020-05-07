@@ -161,6 +161,22 @@ ResultAny=yes
 ResultInactive=yes
 ResultActive=yes
 ```
+
+## Gnome shell extensions
+They are installed by default in `~/.local/share/gnome-shell/extensions/`
+
+```
+ls ~/.local/share/gnome-shell/extensions/
+
+workspaces-to-dock@passingthru67.gmail.com
+
+```
+Enable an extension via command line by
+
+`gnome-shell-extension-tool -e workspaces-to-dock@passingthru67.gmail.com`
+
+This is useful to know for shell scripting some installation.
+
 ## OpenGPG
 I come across these pages showing to setup OpenPGP keys on windows. I will try to do that on Ubuntu instead in the future.
 [Generate OpenPGP keys ](https://blogs.itemis.com/en/openpgp-on-the-job-part-4-generating-keys)
