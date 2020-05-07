@@ -153,6 +153,10 @@ I come across these pages showing to setup OpenPGP keys on windows. I will try t
 # Other links
 * Credit freeze; Opt out credit increase offer; Annual credit report [Link](https://krebsonsecurity.com/2018/09/credit-freezes-are-free-let-the-ice-age-begin/)
 
+## Build github pages
+I spent an entire day trying out many themes. I ended up using [Minimal Mistakes](https://mmistakes.github.io/minimal-mistakes/) Other themes gave me too many problems.
+
+I deleted my `https://github.com/joectchan/joectchan.github.io` repo to start from scratch. I used [this](https://github.com/mmistakes/mm-github-pages-starter/generate) to clone mmistakes to be my new `https://github.com/joectchan/joectchan.github.io` repo. Then, I ignored the entire GETTING STARTED section and plunged into CUSTOMIZATION. 
 
 ## Resources for building website with Jekyll
 * Online md editor with preview [Dillinger](https://dillinger.io)
