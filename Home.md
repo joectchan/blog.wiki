@@ -131,10 +131,28 @@ sudo ufw allow proto tcp from 192.168.1.0/24 to any port 22,3389,5900
 sudo ufw enable
 sudo ufw status numbered
 ```
-# OpenGPG
+
+## Raspberry pi wifi scan
+I installed KDE on ubuntu on a rpi. It bugs me for root password to do wifi scan all the time. That is because NetworkManager permission is not configured properly.
+`nmcli general permissions`
+```
+PERMISSION                                                        VALUE   
+org.freedesktop.NetworkManager.wifi.scan                          unknown
+```
+I fix that by add a rule in `/etc/polkit-1/localauthority/50-local.d/`. I create a new file `46-allow.wifi.scan.pkla` there with these lines.
+```
+[Allow WiFi scan all Users]
+Identity=unix-user:*
+Action=org.freedesktop.NetworkManager.wifi.scan
+ResultAny=yes
+ResultInactive=yes
+ResultActive=yes
+```
+## OpenGPG
 I come across these pages showing to setup OpenPGP keys on windows. I will try to do that on Ubuntu instead in the future.
 [Generate OpenPGP keys ](https://blogs.itemis.com/en/openpgp-on-the-job-part-4-generating-keys)
 [SSH with OpenPGP and YubiKey](https://blogs.itemis.com/en/openpgp-on-the-job-part-8-ssh-with-openpgp-and-yubikey)
+
 # Tech links
 ## Periodic
 * Michael Larabel's [Photonix](https://www.phoronix.com/scan.php?page=home)
