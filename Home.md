@@ -156,9 +156,9 @@ I come across these pages showing to setup OpenPGP keys on windows. I will try t
 ## Build github pages
 I spent an entire day trying out many themes. I ended up using [Minimal Mistakes](https://mmistakes.github.io/minimal-mistakes/) Other themes gave me too many problems. I had to delete my `https://github.com/joectchan/joectchan.github.io` repo to start from scratch.
 
-**Used** [this](https://github.com/mmistakes/mm-github-pages-starter/generate) to clone mmistakes to be my new `https://github.com/joectchan/joectchan.github.io` repo.
+**Use** [this](https://github.com/mmistakes/mm-github-pages-starter/generate) to clone mmistakes as my new `https://github.com/joectchan/joectchan.github.io` repo. Use [this](https://favicon.io/) to create a favicon.ico and save it at the root of my repo because mmistakes does NOT provide a favicon.ico.
 
-Then, I ignored the entire GETTING STARTED section and plunged into CUSTOMIZATION. 
+I ignored the entire GETTING STARTED section and plunged into CUSTOMIZATION. 
 
 ## Resources for building website with Jekyll
 * Online md editor with preview [Dillinger](https://dillinger.io)
