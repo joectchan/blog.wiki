@@ -200,7 +200,13 @@ I come across these pages showing to setup OpenPGP keys on windows. I will try t
 # Other links
 * Credit freeze; Opt out credit increase offer; Annual credit report [Link](https://krebsonsecurity.com/2018/09/credit-freezes-are-free-let-the-ice-age-begin/)
 
-## Build github pages
+## Build Github pages with Gatsby
+- [How to Deploy a GatsbyJS Blog on GitHub Pages as a User Site](https://jarednielsen.com/deploy-gatsbyjs-github-pages-user/)
+- [How Gatsby Works with GitHub Pages](https://www.gatsbyjs.org/docs/how-gatsby-works-with-github-pages/)
+- [Markdown Blog Starter](https://jamstackthemes.dev/theme/gatsby-markdown-blog-starter/)
+- [Gatsby Pocket] (https://jamstackthemes.dev/theme/gatsby-theme-pocket/)
+
+## Build Github pages with Jekyll
 I spent an entire day trying out many themes. I ended up using [Minimal Mistakes](https://mmistakes.github.io/minimal-mistakes/) Other themes gave me too many problems. I had to delete my `https://github.com/joectchan/joectchan.github.io` repo to start from scratch.
 
 **Use** [this](https://github.com/mmistakes/mm-github-pages-starter/generate) to clone mmistakes as my new `https://github.com/joectchan/joectchan.github.io` repo. Use [this](https://favicon.io/) to create a favicon.ico and save it at the root of my repo because mmistakes does NOT provide a favicon.ico.
