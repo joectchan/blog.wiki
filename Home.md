@@ -208,6 +208,10 @@ I come across these pages showing to setup OpenPGP keys on windows. I will try t
 
 ## Math
 * [Online graphing calculator and math tutorials](https://www.geogebra.org)
+
+## Books
+* [Download All Free Textbooks from Springer using Python](https://towardsdatascience.com/download-all-free-textbooks-from-springer-using-python-bd0b10e0ccc)
+
 ## Build Github pages with Gatsby
 - [How to Deploy a GatsbyJS Blog on GitHub Pages as a User Site](https://jarednielsen.com/deploy-gatsbyjs-github-pages-user/)
 - [How Gatsby Works with GitHub Pages](https://www.gatsbyjs.org/docs/how-gatsby-works-with-github-pages/)
