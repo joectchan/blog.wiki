@@ -15,6 +15,7 @@ docker stop my_z_ci
 * [stm32f4 i2c bug fixes for 1.14 #23663](https://github.com/zephyrproject-rtos/zephyr/pull/23663/files)
 * [boards: stm32: Use dt API for serial peripheral configuration](https://github.com/zephyrproject-rtos/zephyr/commit/81f27c226566dd0ad42a95264736bd0172d00310)
 * [stm32: dma: enable dma with peripheral #23396](https://github.com/zephyrproject-rtos/zephyr/pull/23396/files)
+* [spi: stm32: Enable DMA client #23157](https://github.com/zephyrproject-rtos/zephyr/pull/23157/files)
 
 ## Code repo
 * [Customizing zephyr project](https://gitlab.com/zmkproject/zmk/-/commits/master/)
