@@ -18,6 +18,8 @@ docker stop my_z_ci
 * [spi: stm32: Enable DMA client #23157](https://github.com/zephyrproject-rtos/zephyr/pull/23157/files)
 * [boards: arm: stm32_min_dev: Add ADC 1 #24466](https://github.com/zephyrproject-rtos/zephyr/pull/24466/files)
 * [doc: write documentation about DT-based device init #24920](https://github.com/zephyrproject-rtos/zephyr/pull/24920/files)
+* [devicetree: Add DT_FOR_EACH_CHILD macro #24848](https://github.com/zephyrproject-rtos/zephyr/pull/24848)
+* [Additional DT sample cleanups #24949](https://github.com/zephyrproject-rtos/zephyr/pull/24949/files)
 
 ## Code repo
 * [Customizing zephyr project](https://gitlab.com/zmkproject/zmk/-/commits/master/)
