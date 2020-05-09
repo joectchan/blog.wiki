@@ -15,9 +15,10 @@ docker stop my_z_ci
 * [stm32f4 i2c bug fixes for 1.14](https://github.com/zephyrproject-rtos/zephyr/pull/23663/files)
 * [boards: stm32: Use dt API for serial peripheral configuration](https://github.com/zephyrproject-rtos/zephyr/commit/81f27c226566dd0ad42a95264736bd0172d00310)
 
-## Other
+## Code repo
 * [Customizing zephyr project](https://gitlab.com/zmkproject/zmk/-/commits/master/)
 * [Zephyer STM32F4 async ADC driver with DMA transfer](https://github.com/StefJar/zephyr_stm32_adc1_dma_driver#stm32f4-async-adc-driver-with-dma-transfer)
+* [disco_l475_iot1](https://github.com/zephyrproject-rtos/zephyr/tree/master/boards/arm/disco_l475_iot1)
 
 ## Issue
 * [Add VREF, TEMPSENSOR, VBAT internal channels to the stm32 adc driver](https://github.com/zephyrproject-rtos/zephyr/issues/17375)
