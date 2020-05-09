@@ -17,6 +17,7 @@ docker stop my_z_ci
 * [stm32: dma: enable dma with peripheral #23396](https://github.com/zephyrproject-rtos/zephyr/pull/23396/files)
 * [spi: stm32: Enable DMA client #23157](https://github.com/zephyrproject-rtos/zephyr/pull/23157/files)
 * [boards: arm: stm32_min_dev: Add ADC 1 #24466](https://github.com/zephyrproject-rtos/zephyr/pull/24466/files)
+* [doc: write documentation about DT-based device init #24920](https://github.com/zephyrproject-rtos/zephyr/pull/24920/files)
 
 ## Code repo
 * [Customizing zephyr project](https://gitlab.com/zmkproject/zmk/-/commits/master/)
