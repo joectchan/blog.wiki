@@ -197,6 +197,7 @@ I come across these pages showing to setup OpenPGP keys on windows. I will try t
 ## C links
 * [Zephyr firmware for the nRF52832 PineTime smartwatch ](https://github.com/endian-albin/pinetime-hypnos)
 * [c macro for each](https://codecraft.co/2014/11/25/variadic-macros-tricks/)
+* [Another c macro trick](http://jhnet.co.uk/articles/cpp_magic)
 
 # Other links
 * Credit freeze; Opt out credit increase offer; Annual credit report [Link](https://krebsonsecurity.com/2018/09/credit-freezes-are-free-let-the-ice-age-begin/)
