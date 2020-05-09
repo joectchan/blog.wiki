@@ -15,6 +15,9 @@ docker stop my_z_ci
 ## Other
 * [Customizing zephyr project](https://gitlab.com/zmkproject/zmk/-/commits/master/)
 
+# OpenOCD script for STM32
+* [link] (https://github.com/erwango/openocd-stm32)
+
 # TockOS
 * [TockOS STM32 board](https://www.tockos.org/hardware/#stm32-discovery)
 * [TockOS STM32 github](https://github.com/tock/tock/tree/master/boards/stm32f3discovery)
