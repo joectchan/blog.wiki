@@ -1,0 +1,8 @@
+# Zephyer
+## PR
+* [Enable USB for stm32wb. #24958](https://github.com/zephyrproject-rtos/zephyr/pull/24958)
+
+# TockOS
+* [TockOS STM32 board](https://www.tockos.org/hardware/#stm32-discovery)
+* [TockOS STM32 github](https://github.com/tock/tock/tree/master/boards/stm32f3discovery)
+* [OpenSK](https://security.googleblog.com/2020/01/say-hello-to-opensk-fully-open-source.html)
