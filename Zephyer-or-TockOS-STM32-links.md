@@ -15,6 +15,9 @@ docker stop my_z_ci
 ## Other
 * [Customizing zephyr project](https://gitlab.com/zmkproject/zmk/-/commits/master/)
 
+## Issue
+* [Add VREF, TEMPSENSOR, VBAT internal channels to the stm32 adc driver](https://github.com/zephyrproject-rtos/zephyr/issues/17375)
+
 # OpenOCD script for STM32
 * [link] (https://github.com/erwango/openocd-stm32)
 
