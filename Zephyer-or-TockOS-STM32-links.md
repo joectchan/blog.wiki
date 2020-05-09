@@ -12,6 +12,7 @@ docker stop my_z_ci
 ## PR
 * [Enable USB for stm32wb. #24958](https://github.com/zephyrproject-rtos/zephyr/pull/24958)
 * [Convert STM32 CAN driver to DT macros usage](https://github.com/zephyrproject-rtos/zephyr/pull/24396/files)
+* [stm32f4 i2c bug fixes for 1.14](https://github.com/zephyrproject-rtos/zephyr/pull/23663/files)
 
 ## Other
 * [Customizing zephyr project](https://gitlab.com/zmkproject/zmk/-/commits/master/)
