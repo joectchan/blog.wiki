@@ -1,6 +1,8 @@
 # Zephyer
 ## PR
 * [Enable USB for stm32wb. #24958](https://github.com/zephyrproject-rtos/zephyr/pull/24958)
+## Other
+* [Customizing zephyr project](https://gitlab.com/zmkproject/zmk/-/commits/master/)
 
 # TockOS
 * [TockOS STM32 board](https://www.tockos.org/hardware/#stm32-discovery)
