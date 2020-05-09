@@ -237,6 +237,9 @@ I ignored the entire GETTING STARTED section and plunged into CUSTOMIZATION.
 
 * [Netgames](https://netgames.io) Love letter, Avalon, Secret Hitler, ... Just use browser on mobile phone. No download no account is needed.
 
-* [Maque](https://maque.games) 4 player mahjong. Need to register for a free account.
+* [Maque](https://maque.games) 4 player mahjong. Can either play as guest or register for a free account.
 
+* [Free or paid boardgames online](https://en.boardgamearena.com/account)
+
+* [Paid Dominion cardgame online](https://dominion.games/)
 
