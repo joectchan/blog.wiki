@@ -4,6 +4,7 @@
 
 ## PR
 * [Enable USB for stm32wb. #24958](https://github.com/zephyrproject-rtos/zephyr/pull/24958)
+* [Convert STM32 CAN driver to DT macros usage](https://github.com/zephyrproject-rtos/zephyr/pull/24396/files)
 ## Other
 * [Customizing zephyr project](https://gitlab.com/zmkproject/zmk/-/commits/master/)
 
