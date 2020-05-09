@@ -3,7 +3,7 @@ This [page](https://docs.zephyrproject.org/latest/samples/subsys/usb/dfu/README.
 
 * Following
 ```
-https://hub.mender.io/t/updating-device-firmware-using-dfu-in-zephyr-project-on-a-frdm-k64f-board/1618/1
+https://hub.mender.io/t/updating-device-firmware-using-dfu-in-zephyr-project-on-a-frdm-k64f-board/1618
 https://www.methodpark.de/blog/a-setup-for-firmware-updates-over-the-air-part-3-wireless-sensor-nodes-mcuboot/
 ```
 
