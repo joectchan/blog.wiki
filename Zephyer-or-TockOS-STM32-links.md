@@ -20,6 +20,7 @@ docker stop my_z_ci
 * [doc: write documentation about DT-based device init #24920](https://github.com/zephyrproject-rtos/zephyr/pull/24920/files)
 * [devicetree: Add DT_FOR_EACH_CHILD macro #24848](https://github.com/zephyrproject-rtos/zephyr/pull/24848)
 * [Additional DT sample cleanups #24949](https://github.com/zephyrproject-rtos/zephyr/pull/24949/files)
+* [boards: arm: Add I2C node and alias for SAM0 Xplained Pro boards #24957](https://github.com/zephyrproject-rtos/zephyr/pull/24957/files)
 
 ## Code repo
 * [Customizing zephyr project](https://gitlab.com/zmkproject/zmk/-/commits/master/)
