@@ -200,6 +200,7 @@ I come across these pages showing to setup OpenPGP keys on windows. I will try t
 * [Another c macro trick](http://jhnet.co.uk/articles/cpp_magic)
 * [Mentioned in the previous link](https://github.com/pfultz2/Cloak/wiki/C-Preprocessor-tricks,-tips,-and-idioms)
 * [Read this as well](https://github.com/pfultz2/Cloak/wiki/Is-the-C-preprocessor-Turing-complete%3F)
+* [c wrapper over an API that use JSMN for client-server communcation](https://github.com/18sg/uSHET/blob/master/doc/ezshet_tutorial.md)
 
 # Other links
 * Credit freeze; Opt out credit increase offer; Annual credit report [Link](https://krebsonsecurity.com/2018/09/credit-freezes-are-free-let-the-ice-age-begin/)
