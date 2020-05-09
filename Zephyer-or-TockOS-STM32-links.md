@@ -1,6 +1,13 @@
 # Zephyer
 ## Docker file
 * [Zephyr CircleCI Example](https://gist.github.com/gmarull/8a2681d1ed926590db4da365d60509c3)
+```
+mkdir zephyer_ci; cd zephyer_ci
+(download and extract three files from that link)
+docker build -t "zephyer_ci:Dockerfile" .
+docker run --publish 222222:22 --detach --name my_z_ci zephyer_ci:Dockerfile
+docker stop my_z_ci
+```
 
 ## PR
 * [Enable USB for stm32wb. #24958](https://github.com/zephyrproject-rtos/zephyr/pull/24958)
