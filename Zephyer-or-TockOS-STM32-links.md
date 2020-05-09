@@ -12,8 +12,10 @@ docker stop my_z_ci
 ## PR
 * [Enable USB for stm32wb. #24958](https://github.com/zephyrproject-rtos/zephyr/pull/24958)
 * [Convert STM32 CAN driver to DT macros usage](https://github.com/zephyrproject-rtos/zephyr/pull/24396/files)
+
 ## Other
 * [Customizing zephyr project](https://gitlab.com/zmkproject/zmk/-/commits/master/)
+* [Zephyer STM32F4 async ADC driver with DMA transfer](https://github.com/StefJar/zephyr_stm32_adc1_dma_driver#stm32f4-async-adc-driver-with-dma-transfer)
 
 ## Issue
 * [Add VREF, TEMPSENSOR, VBAT internal channels to the stm32 adc driver](https://github.com/zephyrproject-rtos/zephyr/issues/17375)
