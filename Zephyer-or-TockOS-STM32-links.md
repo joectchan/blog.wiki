@@ -24,6 +24,9 @@ docker stop my_z_ci
 * [Add VREF, TEMPSENSOR, VBAT internal channels to the stm32 adc driver](https://github.com/zephyrproject-rtos/zephyr/issues/17375)
 * [RFC: API change: Add I2C bus recovery API](https://github.com/zephyrproject-rtos/zephyr/issues/23441)
 
+## People
+* [Erwan Gouriou](https://www.gitmemory.com/erwango)
+
 # OpenOCD script for STM32
 * [link] (https://github.com/erwango/openocd-stm32)
 
