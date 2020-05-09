@@ -11,9 +11,10 @@ docker stop my_z_ci
 
 ## PR
 * [Enable USB for stm32wb. #24958](https://github.com/zephyrproject-rtos/zephyr/pull/24958)
-* [Convert STM32 CAN driver to DT macros usage](https://github.com/zephyrproject-rtos/zephyr/pull/24396/files)
-* [stm32f4 i2c bug fixes for 1.14](https://github.com/zephyrproject-rtos/zephyr/pull/23663/files)
+* [Convert STM32 CAN driver to DT macros usage #24396](https://github.com/zephyrproject-rtos/zephyr/pull/24396/files)
+* [stm32f4 i2c bug fixes for 1.14 #23663](https://github.com/zephyrproject-rtos/zephyr/pull/23663/files)
 * [boards: stm32: Use dt API for serial peripheral configuration](https://github.com/zephyrproject-rtos/zephyr/commit/81f27c226566dd0ad42a95264736bd0172d00310)
+* [stm32: dma: enable dma with peripheral #23396](https://github.com/zephyrproject-rtos/zephyr/pull/23396/files)
 
 ## Code repo
 * [Customizing zephyr project](https://gitlab.com/zmkproject/zmk/-/commits/master/)
