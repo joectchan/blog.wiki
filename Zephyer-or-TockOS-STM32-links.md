@@ -25,6 +25,7 @@ docker stop my_z_ci
 * [Additional DT sample cleanups #24949](https://github.com/zephyrproject-rtos/zephyr/pull/24949/files)
 * [boards: arm: Add I2C node and alias for SAM0 Xplained Pro boards #24957](https://github.com/zephyrproject-rtos/zephyr/pull/24957/files)
 * [drivers: flash: Add driver for AT45 compatible SPI flash chips #23399](https://github.com/zephyrproject-rtos/zephyr/pull/23399/files)
+* [Add support for the RNG on STM32L0 #25135](https://github.com/zephyrproject-rtos/zephyr/pull/25135/files)
 
 ## Code repo
 * [Customizing zephyr project](https://gitlab.com/zmkproject/zmk/-/commits/master/)
