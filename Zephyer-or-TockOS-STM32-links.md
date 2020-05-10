@@ -34,6 +34,7 @@ docker stop my_z_ci
 * [RFC: API change: Add I2C bus recovery API](https://github.com/zephyrproject-rtos/zephyr/issues/23441)
 * [Bluetooth: bt_recv deadlock on supervision timeout with pending GATT Write Commands #23364](https://github.com/zephyrproject-rtos/zephyr/issues/23364)
 * [Mitigation in case system [created] threads hang/non-responsive #23423](https://github.com/zephyrproject-rtos/zephyr/issues/23423)
+* [RFC: minimal build container for zephyr #30](https://github.com/zephyrproject-rtos/docker-image/issues/30)
 
 ## People
 * [Erwan Gouriou](https://www.gitmemory.com/erwango)
