@@ -235,6 +235,7 @@ I come across these pages showing to setup OpenPGP keys on windows. I will try t
 
 ## Asciidoc
 * [Its homepage](http://asciidoc.org/) Go to the "Try AsciiDoc on the Web" section of the homepage for online tools to try (AsciiDocBox and DocGist)
+* An [opinion](https://mister-gold.pro/posts/en/asciidoc-vs-markdown/) why use AsciiDoc
 
 ## Wiki comparison
 * [www.wikimatrix](https://www.wikimatrix.org/)
