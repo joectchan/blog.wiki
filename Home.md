@@ -233,6 +233,10 @@ I come across these pages showing to setup OpenPGP keys on windows. I will try t
 ## Books
 * [Download All Free Textbooks from Springer using Python](https://towardsdatascience.com/download-all-free-textbooks-from-springer-using-python-bd0b10e0ccc)
 
+## Restructured Text
+* [Wikipedia explanation](https://en.wikipedia.org/wiki/ReStructuredText) It says since 2016 Linux uses rst for documatation.
+* [Restructured Text and Sphinx CheatSheet](https://thomas-cokelaer.info/tutorials/sphinx/rest_syntax.html)
+
 ## Asciidoc
 * [Its homepage](http://asciidoc.org/) Go to the "Try AsciiDoc on the Web" section of the homepage for online tools to try (AsciiDocBox and DocGist)
 * An [opinion](https://mister-gold.pro/posts/en/asciidoc-vs-markdown/) why use AsciiDoc
