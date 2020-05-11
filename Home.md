@@ -84,9 +84,13 @@ sudo apt install arandr
 arandr
 ```
 ## xrdp
-I setup my headless NUC for RDP to use the built-in rdp client on Windows 10. 
+I setup my headless NUC for RDP to use the built-in rdp client on Windows 10.
+- Wifi connection drop will not hurt. Just reconnect.
+- RDP desktop size depends on RDP client size when making connection. VNC desktop size does not change. 
 
 Make my Ubuntu boots in text mode. Otherwise, my Gnome desktop will be display on the non-existing monitor and xrdp will not be able to show me a desktop remotely.
+
+I will visit `https://c-nergy.be` and search for their xrdp-installer script. Version 1.2 is made for ubuntu 20.04. It is much better than the following steps, which just gets xrdp up but without useful configurations done by that script.
 ```
 systemctl set-default multi-user.target
 ```
@@ -192,7 +196,11 @@ I come across these pages showing to setup OpenPGP keys on windows. I will try t
 * [Differential Equations as a Neural Network Layers](https://towardsdatascience.com/differential-equations-as-a-neural-network-layer-ac3092632255)
 * [We tried to build an end-to-end ML platform. Here’s why it failed](https://towardsdatascience.com/we-tried-to-build-an-end-to-end-ml-platform-heres-why-it-failed-190c0f503536)
 * [Python Pitfall: Mutable Default Arguments](https://towardsdatascience.com/python-pitfall-mutable-default-arguments-9385e8265422)
+
+## Data structure and Algorithm
 * [Understanding CRC](http://www.sunshine2k.de/articles/coding/crc/understanding_crc.html)
+* [Pdf of a paper on CRC Polynomial Selection For Embedded Networks](http://users.ece.cmu.edu/~koopman/roses/dsn04/koopman04_crc_poly_embedded.pdf)
+* [Interval tree](https://en.wikipedia.org/wiki/Interval_tree)
 
 ## C links
 * [Zephyr firmware for the nRF52832 PineTime smartwatch ](https://github.com/endian-albin/pinetime-hypnos)
@@ -201,6 +209,19 @@ I come across these pages showing to setup OpenPGP keys on windows. I will try t
 * [Mentioned in the previous link](https://github.com/pfultz2/Cloak/wiki/C-Preprocessor-tricks,-tips,-and-idioms)
 * [Read this as well](https://github.com/pfultz2/Cloak/wiki/Is-the-C-preprocessor-Turing-complete%3F)
 * [c wrapper over an API that use JSMN for client-server communcation](https://github.com/18sg/uSHET/blob/master/doc/ezshet_tutorial.md)
+* [printf %jd %ju](https://en.cppreference.com/w/cpp/io/c/fprintf)
+* [awesome-cpp](https://github.com/fffaraz/awesome-cpp)
+
+## Python links
+* [Python in a container](https://code.visualstudio.com/docs/containers/quickstart-python)
+* [Data Science in Visual Studio Code](https://code.visualstudio.com/docs/python/data-science-tutorial)
+
+## Linux links
+* [LTTng, Mini Core Dump, Common Trace Format](https://diamon.org)
+
+## AI links
+* [AICamp](https://learn.xnextcon.com/) has some free AI webinars
+* [Kaggle](https://www.kaggle.com/)
 
 # Other links
 ## Financial
