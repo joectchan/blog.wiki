@@ -211,6 +211,8 @@ I come across these pages showing to setup OpenPGP keys on windows. I will try t
 * [c wrapper over an API that use JSMN for client-server communcation](https://github.com/18sg/uSHET/blob/master/doc/ezshet_tutorial.md)
 * [printf %jd %ju](https://en.cppreference.com/w/cpp/io/c/fprintf)
 * [awesome-cpp](https://github.com/fffaraz/awesome-cpp)
+* [order c preprocessor library](https://github.com/rofl0r/order-pp)
+* [chaos c preprocessor library](https://github.com/rofl0r/chaos-pp)
 
 ## Python links
 * [Python in a container](https://code.visualstudio.com/docs/containers/quickstart-python)
