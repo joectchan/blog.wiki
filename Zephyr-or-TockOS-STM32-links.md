@@ -44,6 +44,8 @@ docker stop my_z_ci
 ## People
 * [Erwan Gouriou](https://www.gitmemory.com/erwango)
 
+## Blog post
+* [LittleFs file support for QSPI flash in Zephyr](https://medium.com/home-wireless/implement-littlefs-for-qspi-flash-in-zephyr-37e591f86b48)
 
 # OpenOCD script for STM32
 * [link] (https://github.com/erwango/openocd-stm32)
