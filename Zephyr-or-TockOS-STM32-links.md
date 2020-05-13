@@ -1,14 +1,14 @@
-# Zephyer
-## Docker image for Zephyer
+# Zephyr
+## Docker image for Zephyr
 * [This](https://github.com/zephyrproject-rtos/docker-image) seems to be better than the next link.
 
 ## Docker file
 * [Zephyr CircleCI Example](https://gist.github.com/gmarull/8a2681d1ed926590db4da365d60509c3)
 ```
-mkdir zephyer_ci; cd zephyer_ci
+mkdir zephyr_ci; cd zephyr_ci
 (download and extract three files from that link)
-docker build -t "zephyer_ci:Dockerfile" .
-docker run --publish 222222:22 --detach --name my_z_ci zephyer_ci:Dockerfile
+docker build -t "zephyr_ci:Dockerfile" .
+docker run --publish 222222:22 --detach --name my_z_ci zephyr_ci:Dockerfile
 docker stop my_z_ci
 ```
 
@@ -26,10 +26,11 @@ docker stop my_z_ci
 * [boards: arm: Add I2C node and alias for SAM0 Xplained Pro boards #24957](https://github.com/zephyrproject-rtos/zephyr/pull/24957/files)
 * [drivers: flash: Add driver for AT45 compatible SPI flash chips #23399](https://github.com/zephyrproject-rtos/zephyr/pull/23399/files)
 * [Add support for the RNG on STM32L0 #25135](https://github.com/zephyrproject-rtos/zephyr/pull/25135/files)
+* [[RFC] spi: Add API support for DDR, Dual, Quad and Octal modes #20564](https://github.com/zephyrproject-rtos/zephyr/pull/20564)
 
 ## Code repo
 * [Customizing zephyr project](https://gitlab.com/zmkproject/zmk/-/commits/master/)
-* [Zephyer STM32F4 async ADC driver with DMA transfer](https://github.com/StefJar/zephyr_stm32_adc1_dma_driver#stm32f4-async-adc-driver-with-dma-transfer)
+* [Zephyr STM32F4 async ADC driver with DMA transfer](https://github.com/StefJar/zephyr_stm32_adc1_dma_driver#stm32f4-async-adc-driver-with-dma-transfer)
 * [disco_l475_iot1](https://github.com/zephyrproject-rtos/zephyr/tree/master/boards/arm/disco_l475_iot1)
 * [Zephyr firmware for the nRF52832 PineTime smartwatch ](https://github.com/endian-albin/pinetime-hypnos)
 
