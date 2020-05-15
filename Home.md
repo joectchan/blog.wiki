@@ -236,6 +236,9 @@ I come across these pages showing to setup OpenPGP keys on windows. I will try t
 * [Kaggle](https://www.kaggle.com/)
 * [NanoEdge AI](https://blog.st.com/nanoedge-ai-studio/)runs unsupervised learning and inferences on one MCU.
 
+## Hardware links
+* [Backblaze Hard Drive Stats Q1 2020](https://www.backblaze.com/blog/backblaze-hard-drive-stats-q1-2020/)
+
 # Other links
 ## Financial
 * Credit freeze; Opt out credit increase offer; Annual credit report [Link](https://krebsonsecurity.com/2018/09/credit-freezes-are-free-let-the-ice-age-begin/)
