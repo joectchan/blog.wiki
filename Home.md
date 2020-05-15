@@ -214,6 +214,13 @@ I come across these pages showing to setup OpenPGP keys on windows. I will try t
 * [order c preprocessor library](https://github.com/rofl0r/order-pp)
 * [chaos c preprocessor library](https://github.com/rofl0r/chaos-pp)
 
+## Debug tool/library links
+* [Summary of Debugging Tools for Parallel Applications] (http://pramodkumbhar.com/2018/06/summary-of-debugging-tools/)
+
+## Performance tool/library links
+* [AwesomePerfCpp](https://github.com/fenbf/AwesomePerfCpp)
+* [Summary of Profiling Tools for Parallel Applications](http://pramodkumbhar.com/2017/04/summary-of-profiling-tools/)
+
 ## Python links
 * [Python in a container](https://code.visualstudio.com/docs/containers/quickstart-python)
 * [Data Science in Visual Studio Code](https://code.visualstudio.com/docs/python/data-science-tutorial)
