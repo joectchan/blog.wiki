@@ -222,6 +222,7 @@ I come across these pages showing to setup OpenPGP keys on windows. I will try t
 * [AwesomePerfCpp](https://github.com/fenbf/AwesomePerfCpp)
 * [Summary of Profiling Tools for Parallel Applications](http://pramodkumbhar.com/2017/04/summary-of-profiling-tools/)
 * [Timing + Memory + Hardware Counter Utilities for C / C++ / CUDA / Python](https://pypi.org/project/timemory/)
+*  Performance Application Programming Interface [PAPI](https://bitbucket.org/icl/papi/wiki/Home) provides tool designers and application engineers with a consistent interface and methodology for the use of low-level performance counter hardware found across the entire compute system (i.e. CPUs, GPUs, on/off-chip memory, interconnects, I/O system, energy/power, etc.). PAPI enables users to see, in near real time, the relations between software performance and hardware events across the entire computer system.
 
 ## Python links
 * [Python in a container](https://code.visualstudio.com/docs/containers/quickstart-python)
