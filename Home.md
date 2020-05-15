@@ -230,6 +230,8 @@ I come across these pages showing to setup OpenPGP keys on windows. I will try t
 
 ## Linux links
 * [LTTng, Mini Core Dump, Common Trace Format](https://diamon.org)
+* [Lynis](https://opensource.com/article/20/5/linux-security-lynis) security auditing tool
+* [Start using systemd as a troubleshooting tool](https://opensource.com/article/20/5/systemd-troubleshooting-tool)
 
 ## AI links
 * [AICamp](https://learn.xnextcon.com/) has some free AI webinars
