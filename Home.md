@@ -234,6 +234,7 @@ I come across these pages showing to setup OpenPGP keys on windows. I will try t
 ## AI links
 * [AICamp](https://learn.xnextcon.com/) has some free AI webinars
 * [Kaggle](https://www.kaggle.com/)
+* [NanoEdge AI](https://blog.st.com/nanoedge-ai-studio/)runs unsupervised learning and inferences on one MCU.
 
 # Other links
 ## Financial
