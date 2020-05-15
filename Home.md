@@ -221,6 +221,7 @@ I come across these pages showing to setup OpenPGP keys on windows. I will try t
 ## Performance tool/library links
 * [AwesomePerfCpp](https://github.com/fenbf/AwesomePerfCpp)
 * [Summary of Profiling Tools for Parallel Applications](http://pramodkumbhar.com/2017/04/summary-of-profiling-tools/)
+* [Timing + Memory + Hardware Counter Utilities for C / C++ / CUDA / Python](https://pypi.org/project/timemory/)
 
 ## Python links
 * [Python in a container](https://code.visualstudio.com/docs/containers/quickstart-python)
