@@ -216,6 +216,7 @@ I come across these pages showing to setup OpenPGP keys on windows. I will try t
 
 ## Debug tool/library links
 * [Summary of Debugging Tools for Parallel Applications] (http://pramodkumbhar.com/2018/06/summary-of-debugging-tools/)
+* [Gotcha](https://github.com/LLNL/GOTCHA) is a library that wraps functions. Tools can use gotcha to install hooks into other libraries, for example putting a wrapper function around libc's malloc.
 
 ## Performance tool/library links
 * [AwesomePerfCpp](https://github.com/fenbf/AwesomePerfCpp)
