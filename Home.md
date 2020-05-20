@@ -196,6 +196,8 @@ I come across these pages showing to setup OpenPGP keys on windows. I will try t
 * [Differential Equations as a Neural Network Layers](https://towardsdatascience.com/differential-equations-as-a-neural-network-layer-ac3092632255)
 * [We tried to build an end-to-end ML platform. Here’s why it failed](https://towardsdatascience.com/we-tried-to-build-an-end-to-end-ml-platform-heres-why-it-failed-190c0f503536)
 * [Python Pitfall: Mutable Default Arguments](https://towardsdatascience.com/python-pitfall-mutable-default-arguments-9385e8265422)
+* [Firmware Update over Bluetooth Low Energy on PineTime Smart Watch](https://lupyuen.github.io/pinetime-rust-mynewt/articles/dfu)
+* [Configure Mynewt for SPI Flash on PineTime Smart Watch](https://medium.com/@ly.lee/configure-mynewt-for-spi-flash-on-pinetime-smart-watch-nrf52-99e4dd7a29f8)
 
 ## Data structure and Algorithm
 * [Understanding CRC](http://www.sunshine2k.de/articles/coding/crc/understanding_crc.html)
@@ -252,7 +254,7 @@ I come across these pages showing to setup OpenPGP keys on windows. I will try t
 * [Download All Free Textbooks from Springer using Python](https://towardsdatascience.com/download-all-free-textbooks-from-springer-using-python-bd0b10e0ccc)
 
 ## Restructured Text
-* [Wikipedia explanation](https://en.wikipedia.org/wiki/ReStructuredText) It says since 2016 Linux uses rst for documatation.
+* [Wikipedia explanation](https://en.wikipedia.org/wiki/ReStructuredText) It says since 2016 Linux uses rst for documentation.
 * [Restructured Text and Sphinx CheatSheet](https://thomas-cokelaer.info/tutorials/sphinx/rest_syntax.html)
 
 ## Asciidoc
