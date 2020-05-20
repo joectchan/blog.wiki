@@ -198,6 +198,8 @@ I come across these pages showing to setup OpenPGP keys on windows. I will try t
 * [Python Pitfall: Mutable Default Arguments](https://towardsdatascience.com/python-pitfall-mutable-default-arguments-9385e8265422)
 * [Firmware Update over Bluetooth Low Energy on PineTime Smart Watch](https://lupyuen.github.io/pinetime-rust-mynewt/articles/dfu)
 * [Configure Mynewt for SPI Flash on PineTime Smart Watch](https://medium.com/@ly.lee/configure-mynewt-for-spi-flash-on-pinetime-smart-watch-nrf52-99e4dd7a29f8)
+* [MCUBoot Bootloader for PineTime Smart Watch](https://medium.com/@ly.lee/mcuboot-bootloader-for-pinetime-smart-watch-nrf52-3339220fb10a)
+
 
 ## Data structure and Algorithm
 * [Understanding CRC](http://www.sunshine2k.de/articles/coding/crc/understanding_crc.html)
@@ -225,8 +227,11 @@ I come across these pages showing to setup OpenPGP keys on windows. I will try t
 * [Summary of Profiling Tools for Parallel Applications](http://pramodkumbhar.com/2017/04/summary-of-profiling-tools/)
 * [Timing + Memory + Hardware Counter Utilities for C / C++ / CUDA / Python](https://pypi.org/project/timemory/)
 *  Performance Application Programming Interface [PAPI](https://bitbucket.org/icl/papi/wiki/Home) provides tool designers and application engineers with a consistent interface and methodology for the use of low-level performance counter hardware found across the entire compute system (i.e. CPUs, GPUs, on/off-chip memory, interconnects, I/O system, energy/power, etc.). PAPI enables users to see, in near real time, the relations between software performance and hardware events across the entire computer system.
+
+## C/C++ programming tool/library links
 * [CBOR](https://cbor.io/)
 * [USB documentation for software engineer](https://doc.micrium.com/display/DOC/uC-USB-Device+User+Manual)
+* [C++ and Embedded Systems](https://medium.com/@rir_87464/c-and-embedded-systems-part-1-etl-vs-stl-algorithms-3dd761dca6f9)
 
 ## Python links
 * [Python in a container](https://code.visualstudio.com/docs/containers/quickstart-python)
