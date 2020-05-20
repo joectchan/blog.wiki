@@ -233,6 +233,10 @@ I come across these pages showing to setup OpenPGP keys on windows. I will try t
 * [USB documentation for software engineer](https://doc.micrium.com/display/DOC/uC-USB-Device+User+Manual)
 * [C++ and Embedded Systems](https://medium.com/@rir_87464/c-and-embedded-systems-part-1-etl-vs-stl-algorithms-3dd761dca6f9)
 
+## Rust links
+* [Tock OS](https://www.tockos.org)
+* [Visual Embedded Rust Programming with Visual Studio Code](https://blog.usejournal.com/visual-embedded-rust-programming-with-visual-studio-code-1bc1262e398c)
+
 ## Python links
 * [Python in a container](https://code.visualstudio.com/docs/containers/quickstart-python)
 * [Data Science in Visual Studio Code](https://code.visualstudio.com/docs/python/data-science-tutorial)
