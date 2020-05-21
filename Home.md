@@ -229,10 +229,17 @@ I come across these pages showing to setup OpenPGP keys on windows. I will try t
 * [Timing + Memory + Hardware Counter Utilities for C / C++ / CUDA / Python](https://pypi.org/project/timemory/)
 *  Performance Application Programming Interface [PAPI](https://bitbucket.org/icl/papi/wiki/Home) provides tool designers and application engineers with a consistent interface and methodology for the use of low-level performance counter hardware found across the entire compute system (i.e. CPUs, GPUs, on/off-chip memory, interconnects, I/O system, energy/power, etc.). PAPI enables users to see, in near real time, the relations between software performance and hardware events across the entire computer system.
 
-## USB
+## Buses links
+### USB
 * [USB documentation for software engineer](https://doc.micrium.com/display/DOC/uC-USB-Device+User+Manual)
 * [USB CDC-ECM example for STM32F072 microcontroller](https://github.com/majbthrd/stm32ecm)
 * [TinyUSB](https://github.com/hathach/tinyusb)
+
+### I3C
+* [I3C FAQ](https://www.mipi.org/resources/I3C-frequently-asked-questions)
+
+### IO-Link
+* [IO-Link](https://www.io-link.com/en/)
 
 ## C/C++ programming tool/library links
 * [CBOR](https://cbor.io/)
