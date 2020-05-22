@@ -258,6 +258,23 @@ I come across these pages showing to setup OpenPGP keys on windows. I will try t
 * [Lynis](https://opensource.com/article/20/5/linux-security-lynis) security auditing tool
 * [Start using systemd as a troubleshooting tool](https://opensource.com/article/20/5/systemd-troubleshooting-tool)
 
+## RTOS links
+* [µOS++](http://micro-os-plus.github.io/)
+
+## STM32 links
+* [Docker image. Cmake STM32 project](https://github.com/mariobarbareschi/stm32-compiler-docker)
+* [Cmake STM32 project](https://github.com/ObKo/stm32-cmake)
+* [STM32 Build server](https://blog.jumper.io/stm32-build-server/)
+* [Build and Test environment based on ubuntu 14.04](https://github.com/istarc/stm32)
+* [STM32F4 – In-circuit Debugging Revisited](https://istarc.wordpress.com/2014/11/03/stm32f4-in-circuit-debugging-revisited/)
+* [STM32F4 – Deploy FreeRTOS Embedded OS in under 10 seconds](https://istarc.wordpress.com/2014/07/10/stm32f4-deploy-freertos-in-under-10-seconds/)
+* [STM32F4 – Template Project with Generic Makefile](https://istarc.wordpress.com/2014/07/02/stm32f4-template-project-with-generic-makefile/)
+* [STM32F4 – mbed Your Code: Zero Switching Costs When Changing ARM Platforms](https://istarc.wordpress.com/2014/07/28/stm32f4-mbed-your-code/)
+* [Shell script to generate STM32 project for mbed-RTOS FreeRTOS and SafeRTOS](https://istarc.wordpress.com/2014/08/04/stm32f4-behold-the-project-wizard/)
+* [STM32F4 – Object-oriented Programming with Embedded Systems](https://istarc.wordpress.com/2014/07/18/stm32f4-oop-with-embedded-systems/)
+
+
+
 ## AI links
 * [AICamp](https://learn.xnextcon.com/) has some free AI webinars
 * [Kaggle](https://www.kaggle.com/)
