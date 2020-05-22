@@ -260,6 +260,7 @@ I come across these pages showing to setup OpenPGP keys on windows. I will try t
 
 ## RTOS links
 * [µOS++](http://micro-os-plus.github.io/)
+* [micropython](https://github.com/micropython)
 
 ## STM32 links
 * [Docker image. Cmake STM32 project](https://github.com/mariobarbareschi/stm32-compiler-docker)
@@ -272,8 +273,6 @@ I come across these pages showing to setup OpenPGP keys on windows. I will try t
 * [STM32F4 – mbed Your Code: Zero Switching Costs When Changing ARM Platforms](https://istarc.wordpress.com/2014/07/28/stm32f4-mbed-your-code/)
 * [Shell script to generate STM32 project for mbed-RTOS FreeRTOS and SafeRTOS](https://istarc.wordpress.com/2014/08/04/stm32f4-behold-the-project-wizard/)
 * [STM32F4 – Object-oriented Programming with Embedded Systems](https://istarc.wordpress.com/2014/07/18/stm32f4-oop-with-embedded-systems/)
-
-
 
 ## AI links
 * [AICamp](https://learn.xnextcon.com/) has some free AI webinars
