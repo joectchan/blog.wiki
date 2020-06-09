@@ -186,6 +186,40 @@ I come across these pages showing to setup OpenPGP keys on windows. I will try t
 [Generate OpenPGP keys ](https://blogs.itemis.com/en/openpgp-on-the-job-part-4-generating-keys)
 [SSH with OpenPGP and YubiKey](https://blogs.itemis.com/en/openpgp-on-the-job-part-8-ssh-with-openpgp-and-yubikey)
 
+## IPv6
+Show interface which is up.
+
+```
+ip addr show | grep "state UP"
+3: wlp2s0: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc noqueue state UP group default qlen 1000
+```
+
+Ssh back to localhost via IPv6
+```
+ssh -6 ::1 
+```
+
+Show the IPv6 addresses of this interface.
+```
+ip -6 addr show dev wlp2s0
+
+or
+
+route -A inet6 | grep  wlp9s0
+```
+
+Detect IPv6 neighbors
+```
+ip -6 neigh show
+```
+
+Alternatively, detect IPv6-active hosts on a link by using ping6 to the link-local all-node multicast address.
+```
+ping6 -I wlp2s0 ff02::1
+```
+
+Follow this [link](http://ipv6-or-no-ipv6.blogspot.com/2009/02/enabling-ipv6-support-in-avaha.html) to configure Avahi with IPv6
+
 # Tech links
 ## Periodic
 * Michael Larabel's [Photonix](https://www.phoronix.com/scan.php?page=home)
