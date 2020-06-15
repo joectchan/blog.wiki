@@ -309,7 +309,7 @@ Follow this [link](http://ipv6-or-no-ipv6.blogspot.com/2009/02/enabling-ipv6-sup
 * [Shell script to generate STM32 project for mbed-RTOS FreeRTOS and SafeRTOS](https://istarc.wordpress.com/2014/08/04/stm32f4-behold-the-project-wizard/)
 * [STM32F4 – Object-oriented Programming with Embedded Systems](https://istarc.wordpress.com/2014/07/18/stm32f4-oop-with-embedded-systems/)
 * [SWO and ITM debugging/profiling/lofging](https://interrupt.memfault.com/blog/profiling-firmware-on-cortex-m)
-* [Orbuculum](https://github.com/orbcode/orbuculum) is a set of tools for decoding and presenting output flows from the Debug pins of a CORTEX-M CPU
+* [Orbuculum](https://github.com/orbcode/orbuculum) is a set of tools for decoding and presenting output flows from the Debug pins of a CORTEX-M CPU. This [link](https://stackoverflow.com/questions/50075076/show-cortex-m4-swo-log-with-openocd) to stackoverflow shows how to use gdb openocd and orbuculum.
 
 ## AI links
 * [AICamp](https://learn.xnextcon.com/) has some free AI webinars
