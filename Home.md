@@ -256,6 +256,7 @@ Follow this [link](http://ipv6-or-no-ipv6.blogspot.com/2009/02/enabling-ipv6-sup
 ## Debug tool/library links
 * [Summary of Debugging Tools for Parallel Applications] (http://pramodkumbhar.com/2018/06/summary-of-debugging-tools/)
 * [Gotcha](https://github.com/LLNL/GOTCHA) is a library that wraps functions. Tools can use gotcha to install hooks into other libraries, for example putting a wrapper function around libc's malloc.
+* [GDB dashboard](https://github.com/cyrus-and/gdb-dashboard) is a standalone .gdbinit file written using the Python API that enables a modular interface showing relevant information about the program being debugged.
 
 ## Performance tool/library links
 * [AwesomePerfCpp](https://github.com/fenbf/AwesomePerfCpp)
