@@ -2,6 +2,9 @@
 ## Zephyr RTOS
 * 2020-04-20 [Build MCUBoot. Install signed Zephyr sample USB DFU app in slot 0. Update two signed apps in slot 1.](https://github.com/joectchan/blog/wiki/Zephyr-USB-DFU-with-ST-Disco-L475-IOT01)
 * 2020-04-20 [Installs Zephyr RTOS on Ubuntu on x86. builds Hello World for STM32 Disco-L475-IOT01](https://github.com/joectchan/blog/wiki/Zephyr-RTOS-initial-setup-and-building-Hello-World)
+* This [pdf](https://ostconf.com/system/attachments/files/000/001/537/original/WYOGv3.pdf?1540914672) show implementing USB CDC EEM and Vendor Specific device with Zephyr
+* This [issue](https://github.com/zephyrproject-rtos/zephyr/issues/25433) has a comment saying that loopback device and WebUSB device are examples of non-standard class and provide link to documentation on what needs to be changed.
+
 # Time Series Data Science Class at Santa Clara Adult Education
 Attended a class taught by [Dan Bikle](https://github.com/danbikle) four years ago. [website](http://tsds4.herokuapp.com/)
 # Ubuntu PC
@@ -310,6 +313,7 @@ Follow this [link](http://ipv6-or-no-ipv6.blogspot.com/2009/02/enabling-ipv6-sup
 * [STM32F4 – Object-oriented Programming with Embedded Systems](https://istarc.wordpress.com/2014/07/18/stm32f4-oop-with-embedded-systems/)
 * [SWO and ITM debugging/profiling/lofging](https://interrupt.memfault.com/blog/profiling-firmware-on-cortex-m)
 * [Orbuculum](https://github.com/orbcode/orbuculum) is a set of tools for decoding and presenting output flows from the Debug pins of a CORTEX-M CPU. This [link](https://stackoverflow.com/questions/50075076/show-cortex-m4-swo-log-with-openocd) to stackoverflow shows how to use gdb openocd and orbuculum.
+* [Custom class for STM32 USB device library](https://higaski.at/custom-class-for-stm32-usb-device-library/) walk through how to implement non standard USB device with STM32 LL API functions.
 
 ## AI links
 * [AICamp](https://learn.xnextcon.com/) has some free AI webinars
