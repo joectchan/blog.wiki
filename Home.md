@@ -295,6 +295,7 @@ Follow this [link](http://ipv6-or-no-ipv6.blogspot.com/2009/02/enabling-ipv6-sup
 * [LTTng, Mini Core Dump, Common Trace Format](https://diamon.org)
 * [Lynis](https://opensource.com/article/20/5/linux-security-lynis) security auditing tool
 * [Start using systemd as a troubleshooting tool](https://opensource.com/article/20/5/systemd-troubleshooting-tool)
+* [Peek](https://github.com/phw/peek) is a linux tool that creates silent screencasts of an area of the screen for creating GIF animations or silent WebM or MP4 videos.
 
 ## RTOS links
 * [µOS++](http://micro-os-plus.github.io/)
@@ -314,6 +315,8 @@ Follow this [link](http://ipv6-or-no-ipv6.blogspot.com/2009/02/enabling-ipv6-sup
 * [SWO and ITM debugging/profiling/lofging](https://interrupt.memfault.com/blog/profiling-firmware-on-cortex-m)
 * [Orbuculum](https://github.com/orbcode/orbuculum) is a set of tools for decoding and presenting output flows from the Debug pins of a CORTEX-M CPU. This [link](https://stackoverflow.com/questions/50075076/show-cortex-m4-swo-log-with-openocd) to stackoverflow shows how to use gdb openocd and orbuculum.
 * [Custom class for STM32 USB device library](https://higaski.at/custom-class-for-stm32-usb-device-library/) walk through how to implement non standard USB device with STM32 LL API functions.
+* [STM32 Greybus](https://github.com/BayLibre/stm32-greybus)
+* [Blink an LED using Linux, Zephyr & Greybus via Bluetooth](https://gist.github.com/cfriedt/f2026ed38025b30c67103088e14198d6)
 
 ## AI links
 * [AICamp](https://learn.xnextcon.com/) has some free AI webinars
