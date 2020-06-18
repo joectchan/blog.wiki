@@ -92,13 +92,14 @@ I setup my headless NUC for RDP to use the built-in rdp client on Windows 10.
 - RDP desktop size depends on RDP client size when making connection. VNC desktop size does not change. 
 
 Make my Ubuntu boots in text mode. Otherwise, my Gnome desktop will be display on the non-existing monitor and xrdp will not be able to show me a desktop remotely.
-
-I will visit `https://c-nergy.be` and search for their xrdp-installer script. Version 1.2 is made for ubuntu 20.04. It is much better than the following steps, which just gets xrdp up but without useful configurations done by that script.
 ```
 systemctl set-default multi-user.target
 ```
 Reboot to confirm Ubuntu boots into text mode. Then install and confirm xrdp runs.
+
+I will visit `https://c-nergy.be` and get their xrdp-installer script. I got mine under their Product tab, version 1.2 for ubuntu 20.04. My commands only installs xrdp and check it is running.
 ```
+(Obsolete commands. Use the script I mentioned instead.)
 sudo apt install xrdp
 sudo systemctl status xrdp
 ```
@@ -106,7 +107,7 @@ sudo systemctl status xrdp
 
 `hostnamectl status` shows the hostname of my NUC. (which is nuc in my case.) I can do a `ping nuc.local` on my Windows laptop to find the ip address of my NUC, thanks to avahi-daemon. [link](https://fedoramagazine.org/find-systems-easily-lan-mdns/)
 
-### VNC
+## VNC
 VNC server is built-in to Ubuntu GUI desktop. If you keep the default graphical.target with systemctl, you can open Settings..Sharing. Enable sharing with the sliding button. Click Screen Sharing. Enable screen share with another sliding button.
 
 Check this setup with command `avahi-browse -a` at the shell. You will see. 
@@ -119,7 +120,7 @@ When I use another Ubuntu in my LAN to access my NUC machine, I can open Remmina
 The quality of graphics is poor by default because the VNC connection is using 8 bit color. I will quit and properly add a connection to my NUC. Edit color depth to High color and quality to Medium.
 
 Remmina also support SFTP and SSH protocols. I like to add an sftp connection to NUC to facilitate file transfer between linux machines on my LAN. 
-### Gnome Extensions and Gnome Tweaks
+## Gnome Extensions and Gnome Tweaks
 Open Terminal and type the following.
 ```
 sudo apt install gnome-shell-extensions gnome-tweaks
@@ -131,7 +132,7 @@ gnome-tweaks
 Under General, I turn off animation because I use xrdp to remote access. I need to cut down eye candy.
 Under Extensions, I recommend to use `Workspace Indicator`. Alternatively, I also like an extension called `Workspaces to dock`. [link](https://extensions.gnome.org/extension/427/workspaces-to-dock/)
 
-### UFW
+## UFW
 Allow ssh, rdp and vnc connection within my LAN 192.168.1.X.
 ```
 sudo ufw allow proto tcp from 192.168.1.0/24 to any port 22,3389,5900
@@ -190,7 +191,7 @@ I come across these pages showing to setup OpenPGP keys on windows. I will try t
 [SSH with OpenPGP and YubiKey](https://blogs.itemis.com/en/openpgp-on-the-job-part-8-ssh-with-openpgp-and-yubikey)
 
 ## IPv6
-Show interface which is up.
+When `ping nuc.local` does not respond, i.e. mDNS somehow does not work, I use IPv6 instead to connect to my headless linux boxes. First, find the name of the ethernet interface of my local linux box.
 
 ```
 ip addr show | grep "state UP"
@@ -221,7 +222,18 @@ Alternatively, detect IPv6-active hosts on a link by using ping6 to the link-loc
 ping6 -I wlp2s0 ff02::1
 ```
 
+Ssh to the neighbor, the headless linux box, using its IPv6 address and the local interface used to connect to that address.
+```
+ssh -6 fe80::fc42:3cdd:7c2c:57c%wlp2s0
+```
+
 Follow this [link](http://ipv6-or-no-ipv6.blogspot.com/2009/02/enabling-ipv6-support-in-avaha.html) to configure Avahi with IPv6
+
+## Turn off laptop screen in text console
+Since I use my old laptop as headless linux box, I want to turn off the LCD screen. Configure using DPMS in text conssole. Login at my laptop into a console. Enter this command to force the LCD screen off.
+```
+setterm -blank force -powerdown 1 -powersave powerdown
+```
 
 # Tech links
 ## Periodic
