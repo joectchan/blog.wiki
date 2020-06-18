@@ -308,6 +308,7 @@ setterm -blank force -powerdown 1 -powersave powerdown
 * [Lynis](https://opensource.com/article/20/5/linux-security-lynis) security auditing tool
 * [Start using systemd as a troubleshooting tool](https://opensource.com/article/20/5/systemd-troubleshooting-tool)
 * [Peek](https://github.com/phw/peek) is a linux tool that creates silent screencasts of an area of the screen for creating GIF animations or silent WebM or MP4 videos.
+* [asciinema](https://asciinema.org) capture text console and upload the text-based screencast to that website.
 
 ## RTOS links
 * [µOS++](http://micro-os-plus.github.io/)
@@ -339,6 +340,10 @@ setterm -blank force -powerdown 1 -powersave powerdown
 
 ## Hardware links
 * [Backblaze Hard Drive Stats Q1 2020](https://www.backblaze.com/blog/backblaze-hard-drive-stats-q1-2020/)
+
+## Python Links
+* [Package Python Projects the Proper Way with Poetry](https://hackersandslackers.com/python-poetry-package-manager/) shows how to use Poetry with an example and some explanations. [Poetry](https://python-poetry.org/)  is a tool for dependency management and packaging in Python. It allows you to declare the libraries your project depends on and it will manage (install/update) them for you.
+* [Configuring Python Projects with INI, TOML, YAML, and ENV files](https://hackersandslackers.com/simplify-your-python-projects-configuration/)
 
 # Other links
 ## Financial
