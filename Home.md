@@ -302,6 +302,7 @@ setterm -blank force -powerdown 1 -powersave powerdown
 ## Python links
 * [Python in a container](https://code.visualstudio.com/docs/containers/quickstart-python)
 * [Data Science in Visual Studio Code](https://code.visualstudio.com/docs/python/data-science-tutorial)
+* [Python Exception Class Hierarchy](https://airbrake.io/blog/python-exception-handling/class-hierarchy)
 
 ## Linux links
 * [LTTng, Mini Core Dump, Common Trace Format](https://diamon.org)
@@ -344,6 +345,16 @@ setterm -blank force -powerdown 1 -powersave powerdown
 ## Python Links
 * [Package Python Projects the Proper Way with Poetry](https://hackersandslackers.com/python-poetry-package-manager/) shows how to use Poetry with an example and some explanations. [Poetry](https://python-poetry.org/)  is a tool for dependency management and packaging in Python. It allows you to declare the libraries your project depends on and it will manage (install/update) them for you.
 * [Configuring Python Projects with INI, TOML, YAML, and ENV files](https://hackersandslackers.com/simplify-your-python-projects-configuration/)
+```
+pip install pyyaml
+
+import yaml
+try: 
+    with open (path_to_yaml, 'r') as file:
+    config = yaml.safe_load(file)
+except Exception as e:
+    print('Error reading the config file')
+```
 
 # Other links
 ## Financial
