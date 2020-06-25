@@ -343,3 +343,91 @@ has been added to the user package registry in:
 
 user@822c237b9851:/workdir/zephyrproject$
 ```
+I didn't know what that error is about. I try to proceed to build, but ran into it again.
+```
+user@822c237b9851:/workdir/zephyrproject$ west build -p auto -s zephyr/samples/hello_world -d build-hello-world -b disco_l475_iot1
+
+user@822c237b9851:/workdir/zephyrproject$ west build -p auto -s zephyr/samples/hello_world -d build-hello-world -b disco
+_l475_iot1
+WARNING: ZEPHYR_BASE=/workdir in the calling environment will be used,
+but the zephyr.base config option in /workdir/zephyrproject is "zephyr"
+which implies a different ZEPHYR_BASE=/workdir/zephyrproject/zephyr
+To disable this warning in the future, execute 'west config --global zephyr.base-prefer env'
+-- west build: generating a build system
+Including boilerplate (Zephyr base): /workdir/cmake/app/boilerplate.cmake
+CMake Error at /workdir/zephyrproject/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:24 (include):
+  include could not find load file:
+
+    /workdir/cmake/app/boilerplate.cmake
+Call Stack (most recent call first):
+  /workdir/zephyrproject/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:35 (include_boilerplate)
+  CMakeLists.txt:5 (find_package)
+
+```
+I found the file is in
+```
+user@822c237b9851:/workdir/zephyrproject$ ls /workdir/zephyrproject/zephyr/cmake/app/boilerplate.cmake
+/workdir/zephyrproject/zephyr/cmake/app/boilerplate.cmake
+```
+`zephyr.base-prefer` is explained in the file zephyr/doc/guides/west/config.rst
+```
+   * - ``zephyr.base-prefer``
+     - String, one the values ``"env"`` and ``"configfile"``. If set to
+       ``"env"`` (the default), setting :envvar:`ZEPHYR_BASE` in the calling
+       environment overrides the value of the ``zephyr.base`` configuration
+       option. If set to ``"configfile"``, the configuration option wins
+       instead.
+```
+Hence, I want to use "configfile" in my situation. I decide to wipe out my failed build dir and start again.
+```
+cd /workdir/zephyrproject
+rm -rf build-hello-world
+west config --global zephyr.base-prefer configfile
+west zephyr-export
+west build -p auto -s zephyr/samples/hello_world -d build-hello-world -b disco_l475_iot1
+```
+This is my screenshot
+```
+user@822c237b9851:/workdir/zephyrproject$ cd /workdir/zephyrproject
+user@822c237b9851:/workdir/zephyrproject$ rm -rf build-hello-world
+user@822c237b9851:/workdir/zephyrproject$ west config --global zephyr.base-prefer configfile
+user@822c237b9851:/workdir/zephyrproject$ west zephyr-export
+
+user@822c237b9851:/workdir/zephyrproject$ west build -p auto -s zephyr/samples/hello_world -d build-hello-world -b disco_l475_iot1
+-- west build: generating a build system
+Including boilerplate (Zephyr base): /workdir/zephyrproject/zephyr/cmake/app/boilerplate.cmake
+-- Application: /workdir/zephyrproject/zephyr/samples/hello_world
+-- Zephyr version: 2.3.99 (/workdir/zephyrproject/zephyr)
+-- Found Python3: /usr/bin/python3.6 (found suitable exact version "3.6.9") found components: Interpreter 
+-- Board: disco_l475_iot1
+-- Found toolchain: zephyr (/opt/toolchains/zephyr-sdk-0.11.2)
+-- Found west: /usr/local/bin/west (found suitable version "0.7.2", minimum required is "0.7.1")
+-- Found dtc: /opt/toolchains/zephyr-sdk-0.11.2/sysroots/x86_64-pokysdk-linux/usr/bin/dtc (found suitable version "1.5.0", minimum required is "1.4.6")
+-- Found BOARD.dts: /workdir/zephyrproject/zephyr/boards/arm/disco_l475_iot1/disco_l475_iot1.dts
+-- Generated zephyr.dts: /workdir/zephyrproject/build-hello-world/zephyr/zephyr.dts
+-- Generated devicetree_unfixed.h: /workdir/zephyrproject/build-hello-world/zephyr/include/generated/devicetree_unfixed.h
+Parsing /workdir/zephyrproject/zephyr/Kconfig
+Loaded configuration '/workdir/zephyrproject/zephyr/boards/arm/disco_l475_iot1/disco_l475_iot1_defconfig'
+Merged configuration '/workdir/zephyrproject/zephyr/samples/hello_world/prj.conf'
+Configuration saved to '/workdir/zephyrproject/build-hello-world/zephyr/.config'
+Kconfig header saved to '/workdir/zephyrproject/build-hello-world/zephyr/include/generated/autoconf.h'
+-- The C compiler identification is GNU 9.2.0
+-- The CXX compiler identification is GNU 9.2.0
+-- The ASM compiler identification is GNU
+-- Found assembler: /opt/toolchains/zephyr-sdk-0.11.2/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc
+-- Cache files will be written to: /home/user/.cache/zephyr
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /workdir/zephyrproject/build-hello-world
+-- west build: building application
+[1/130] Preparing syscall dependency handling
+
+... (Cutting out some lines) ...
+
+[125/130] Linking C executable zephyr/zephyr_prebuilt.elf
+Memory region         Used Size  Region Size  %age Used
+           FLASH:       13128 B         1 MB      1.25%
+            SRAM:        4304 B        96 KB      4.38%
+        IDT_LIST:         168 B         2 KB      8.20%
+[130/130] Linking C executable zephyr/zephyr.elf
+```
