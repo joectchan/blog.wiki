@@ -6,15 +6,15 @@ I use zephy-build docker image to build zephyr 2.3.0 source code.
 
 * git clone my fork to local drive
 ```
-cd ~/workspace/github/joseph-cb/
+cd ~/ws/github/joectchan
 
-git clone git@github.com:joseph-cb/zephyr.git
+git clone git@github.com:joectchan/zephyr.git
 
 cd zephyr
 
-git checkout -b joseph/master-2020-06-15
+git checkout -b joectchan/master-2020-06-25
 
-~/workspace/github/joseph-cb/zephyr$ ls
+~/ws/github/joectchan/zephyr$ ls
 arch            CODE_OF_CONDUCT.md  drivers  Kconfig.zephyr  Makefile    samples  subsys        west.yml
 boards          CODEOWNERS          dts      kernel          misc        scripts  tests         zephyr-env.cmd
 cmake           CONTRIBUTING.rst    include  lib             modules     share    VERSION       zephyr-env.sh
