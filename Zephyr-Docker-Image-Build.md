@@ -139,5 +139,90 @@ x_res 250, y_res 120, ppt 8, rows 15, cols 250
 ```
 
 * Use a VNC client on your host can connect to localhost:5900. I use Remmina as my VNC client. Search for "password" on github page [here](https://github.com/zephyrproject-rtos/docker-image) to find the default VNC password.
-* After watching zephy display applciation shows falling text string via VNC, `ctrl-c` in the docker image to stop zephyr app. `exit` will end the docker image and the VNC session. 
 
+* After watching zephyr display applciation shows falling text string via VNC, `ctrl-c` in the docker image to stop zephyr app. I could use `exit` to end the docker image and the VNC session. However, I will proceed to build a binary for my STM disco_l475_iot1 test board. I do not exit my docker.
+
+* Go back to samples/hello_world. Create another dir to build binary for my disco_l475_iot1 in this new dir.
+```
+cd /workdir/samples/hello_world
+mkdir build_disco_l475_iot1               
+cd build_disco_l475_iot1
+cmake -DBOARD=disco_l475_iot1 ..
+
+user@dcfcf0b032c0:/workdir/samples/hello_world/build_disco_l475_iot1$ cmake -DBOARD=disco_l475_iot1 ..
+Including boilerplate (Zephyr base): /workdir/cmake/app/boilerplate.cmake
+-- Application: /workdir/samples/hello_world
+-- Zephyr version: 2.3.99 (/workdir)
+-- Found Python3: /usr/bin/python3.6 (found suitable exact version "3.6.9") found components: Interpreter 
+-- Board: disco_l475_iot1
+-- Found toolchain: zephyr (/opt/toolchains/zephyr-sdk-0.11.2)
+-- Found west: /usr/local/bin/west (found suitable version "0.7.2", minimum required is "0.7.1")
+FATAL ERROR: no west workspace found from "/workdir"; "west topdir" requires one.
+Things to try:
+  - Change directory to somewhere inside a west workspace and retry.
+  - Set ZEPHYR_BASE to a zephyr repository path in a west workspace.
+  - Run "west init" to set up a workspace here.
+  - Run "west init -h" for additional information.
+
+-- Found dtc: /opt/toolchains/zephyr-sdk-0.11.2/sysroots/x86_64-pokysdk-linux/usr/bin/dtc (found suitable version "1.5.0
+", minimum required is "1.4.6")
+-- Found BOARD.dts: /workdir/boards/arm/disco_l475_iot1/disco_l475_iot1.dts
+-- Generated zephyr.dts: /workdir/samples/hello_world/build_disco_l475_iot1/zephyr/zephyr.dts
+-- Generated devicetree_unfixed.h: /workdir/samples/hello_world/build_disco_l475_iot1/zephyr/include/generated/devicetre
+e_unfixed.h
+Parsing /workdir/Kconfig
+Loaded configuration '/workdir/boards/arm/disco_l475_iot1/disco_l475_iot1_defconfig'
+Merged configuration '/workdir/samples/hello_world/prj.conf' 
+Configuration saved to '/workdir/samples/hello_world/build_disco_l475_iot1/zephyr/.config'
+Kconfig header saved to '/workdir/samples/hello_world/build_disco_l475_iot1/zephyr/include/generated/autoconf.h'
+-- The C compiler identification is GNU 9.2.0
+-- The CXX compiler identification is GNU 9.2.0
+-- The ASM compiler identification is GNU
+-- Found assembler: /opt/toolchains/zephyr-sdk-0.11.2/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc
+-- Cache files will be written to: /home/user/.cache/zephyr
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /workdir/samples/hello_world/build_disco_l475_iot1
+```
+
+```
+user@dcfcf0b032c0:/workdir/samples/hello_world/build_disco_l475_iot1$ ls zephyr
+arch    CMakeFiles                    disco_l475_iot1.dts.pre.d    include  lib       runners.yaml  zephyr.dts
+boards  cmake_install.cmake           disco_l475_iot1.dts.pre.tmp  kconfig  Makefile  soc
+cmake   disco_l475_iot1.dts_compiled  drivers                      kernel   misc      subsys
+user@dcfcf0b032c0:/workdir/samples/hello_world/build_disco_l475_iot1$ make
+Scanning dependencies of target parse_syscalls_target
+[  1%] Generating misc/generated/syscalls.json, misc/generated/struct_tags.json
+[  2%] Built target parse_syscalls_target
+Scanning dependencies of target kobj_types_h_target
+[  3%] Generating include/generated/kobj-types-enum.h, include/generated/otype-to-str.h
+[  3%] Built target kobj_types_h_target
+Scanning dependencies of target syscall_list_h_target
+[  3%] Generating include/generated/syscall_dispatch.c, include/generated/syscall_list.h
+[  6%] Built target syscall_list_h_target
+Scanning dependencies of target driver_validation_h_target
+[  7%] Generating include/generated/driver-validation.h
+[  9%] Built target driver_validation_h_target
+Scanning dependencies of target offsets
+[ 10%] Building C object zephyr/CMakeFiles/offsets.dir/arch/arm/core/offsets/offsets.c.obj
+In file included from /workdir/include/arch/arm/aarch32/cortex_m/cmsis.h:17,
+                 from /workdir/include/arch/arm/aarch32/cortex_m/mpu/arm_mpu_v7m.h:10,
+                 from /workdir/include/arch/arm/aarch32/cortex_m/mpu/arm_mpu.h:13,
+                 from /workdir/include/arch/arm/aarch32/arch.h:248,
+                 from /workdir/include/arch/cpu.h:19,
+                 from /workdir/include/kernel_includes.h:39,
+                 from /workdir/include/kernel.h:17,
+                 from /workdir/arch/arm/core/offsets/offsets_aarch32.c:25,
+                 from /workdir/arch/arm/core/offsets/offsets.c:12:
+/workdir/soc/arm/st_stm32/stm32l4/soc.h:27:10: fatal error: stm32l4xx.h: No such file or directory
+   27 | #include <stm32l4xx.h>
+      |          ^~~~~~~~~~~~~
+compilation terminated.
+zephyr/CMakeFiles/offsets.dir/build.make:62: recipe for target 'zephyr/CMakeFiles/offsets.dir/arch/arm/core/offsets/offs
+ets.c.obj' failed
+make[2]: *** [zephyr/CMakeFiles/offsets.dir/arch/arm/core/offsets/offsets.c.obj] Error 1
+CMakeFiles/Makefile2:1558: recipe for target 'zephyr/CMakeFiles/offsets.dir/all' failed
+make[1]: *** [zephyr/CMakeFiles/offsets.dir/all] Error 2
+Makefile:83: recipe for target 'all' failed
+make: *** [all] Error 2
+```
