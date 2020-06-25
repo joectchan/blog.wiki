@@ -436,3 +436,38 @@ Confirming the file is there.
 user@822c237b9851:/workdir/zephyrproject$ ls -al build-hello-world/zephyr/zephyr.elf 
 -rwxr-xr-x 1 user user 488780 Jun 25 20:53 build-hello-world/zephyr/zephyr.elf
 ```
+I exit my docker image. Connect host USB port to ST-Link on the disco_l475_iot1. I use `ll /dev/ttyACM0` to confirm the host can see the target board.
+```
+user@822c237b9851:/workdir/zephyrproject$ exit
+exit
+caught signal: 1
+```
+I exit restart my docker image with `--privileged` to give it full access to host. This is security problem! But I will just get it work first.
+```
+joseph@hp-envy:~/ws/github/joectchan$ docker run -ti --privileged -v ~/ws/github/joectchan/zephyr_docker_workdir:/workdir docker.io/zephyrprojectrtos/zephyr-build:latest
+Openbox-Message: Unable to find a valid menu file "/var/lib/openbox/debian-menu.xml"
+user@483d548d939a:/workdir$ 
+The VNC desktop is:      483d548d939a:0
+PORT=5900
+
+user@483d548d939a:/workdir$ ls /dev
+autofs           i2c-0     loop15        port    sg0       tty17  tty34  tty51      ttyS0   ttyS26   vcs    vcsu5
+bsg              i2c-1     loop2         ppp     sg1       tty18  tty35  tty52      ttyS1   ttyS27   vcs1   vcsu6
+btrfs-control    i2c-2     loop3         psaux   sg2       tty19  tty36  tty53      ttyS10  ttyS28   vcs2   vfio
+bus              i2c-3     loop4         ptmx    shm       tty2   tty37  tty54      ttyS11  ttyS29   vcs3   vga_arbiter
+console          i2c-4     loop5         pts     snapshot  tty20  tty38  tty55      ttyS12  ttyS3    vcs4   vhci
+core             i2c-5     loop6         random  snd       tty21  tty39  tty56      ttyS13  ttyS30   vcs5   vhost-net
+cpu              i2c-6     loop7         rfkill  stderr    tty22  tty4   tty57      ttyS14  ttyS31   vcs6   vhost-vsock
+cpu_dma_latency  i2c-7     loop8         rtc0    stdin     tty23  tty40  tty58      ttyS15  ttyS4    vcsa   video0
+cuse             input     loop9         sda     stdout    tty24  tty41  tty59      ttyS16  ttyS5    vcsa1  video1
+dri              kmsg      loop-control  sda1    tty       tty25  tty42  tty6       ttyS17  ttyS6    vcsa2  zero
+drm_dp_aux0      kvm       mapper        sda2    tty0      tty26  tty43  tty60      ttyS18  ttyS7    vcsa3  zfs
+ecryptfs         lightnvm  mcelog        sda3    tty1      tty27  tty44  tty61      ttyS19  ttyS8    vcsa4
+fb0              loop0     media0        sda4    tty10     tty28  tty45  tty62      ttyS2   ttyS9    vcsa5
+fd               loop1     mei0          sda5    tty11     tty29  tty46  tty63      ttyS20  udmabuf  vcsa6
+full             loop10    mem           sda6    tty12     tty3   tty47  tty7       ttyS21  uhid     vcsu
+fuse             loop11    mqueue        sda7    tty13     tty30  tty48  tty8       ttyS22  uinput   vcsu1
+hidraw0          loop12    net           sdb     tty14     tty31  tty49  tty9       ttyS23  urandom  vcsu2
+hpet             loop13    null          sdb1    tty15     tty32  tty5   ttyACM0    ttyS24  usb      vcsu3
+hwrng            loop14    nvram         sdc     tty16     tty33  tty50  ttyprintk  ttyS25  userio   vcsu4
+```
