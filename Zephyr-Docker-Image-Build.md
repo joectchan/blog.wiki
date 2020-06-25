@@ -49,7 +49,7 @@ For more examples and ideas, visit:
  https://docs.docker.com/get-started/
 ```
 
-* Pull pre-built zephyr-build docker image. Or build your docker image with instructions [here](https://github.com/zephyrproject-rtos/docker-image). Map the location of my local copy of the zephyr code to /workdit in the docker image.
+* Pull pre-built zephyr-build docker image. Or build your docker image with instructions on github page [here](https://github.com/zephyrproject-rtos/docker-image). Map the location of my local copy of the zephyr code to /workdit in the docker image.
 ```
 docker run -ti -v ~/ws/github/joectchan/zephyr:/workdir docker.io/zephyrprojectrtos/zephyr-build:latest
 
@@ -138,7 +138,6 @@ font width 20, font height 32
 x_res 250, y_res 120, ppt 8, rows 15, cols 250
 ```
 
-* Use a VNC client on your host can connect to localhost:5900. I use Remmina as my VNC client. After watching zephy display applciation shows falling text string via VNC.
-
-* Ctrl-c in the docker image to stop zephyr app. Exit will end the docker image and the VNC session. 
+* Use a VNC client on your host can connect to localhost:5900. I use Remmina as my VNC client. Search for "password" on github page [here](https://github.com/zephyrproject-rtos/docker-image) to find the default VNC password.
+* After watching zephy display applciation shows falling text string via VNC, `ctrl-c` in the docker image to stop zephyr app. `exit` will end the docker image and the VNC session. 
 
