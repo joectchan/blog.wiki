@@ -262,7 +262,56 @@ Branch 'master' set up to track remote branch 'master' from 'origin'.
 Already on 'master'                                                                                                     
 --- setting manifest.path to zephyr                                                                                     
 === Initialized. Now run "west update" inside /workdir/zephyrproject.                                                   
-
+```
+Follow the instruction to run `west update`. This will pull in a lot of modules
+```
 user@822c237b9851:/workdir$ ls                                                                                          
 zephyrproject
+
+user@822c237b9851:/workdir$ cd zephyrproject/
+user@822c237b9851:/workdir/zephyrproject$ west update
+=== updating cmsis (modules/hal/cmsis):
+--- cmsis: fetching, need revision 542b2296e6d515b265e25c6b7208e8fea3014f90
+remote: Enumerating objects: 535, done.
+remote: Total 535 (delta 267), reused 508 (delta 251), pack-reused 0
+Receiving objects: 100% (535/535), 2.20 MiB | 2.15 MiB/s, done.
+Resolving deltas: 100% (267/267), done.
+From https://github.com/zephyrproject-rtos/cmsis
+ * [new branch]      master     -> refs/west/master
+HEAD is now at 542b229 DSP: Integrate CMSIS-DSP 1.8.0 (CMSIS 5.7.0)
+HEAD is now at 542b229 DSP: Integrate CMSIS-DSP 1.8.0 (CMSIS 5.7.0)
+=== updating hal_atmel (modules/hal/atmel):
+```
+Another long wait ...
+```
+=== updating edtt (tools/edtt):
+--- edtt: initializing
+Initialized empty Git repository in /workdir/zephyrproject/tools/edtt/.git/
+--- edtt: fetching, need revision c39888ff74acf421eeff9a7514fa9b172c3373f7
+remote: Enumerating objects: 213, done.
+remote: Counting objects: 100% (213/213), done.
+remote: Compressing objects: 100% (119/119), done.
+remote: Total 213 (delta 131), reused 172 (delta 90), pack-reused 0
+Receiving objects: 100% (213/213), 225.78 KiB | 1.76 MiB/s, done.
+Resolving deltas: 100% (131/131), done.
+From https://github.com/zephyrproject-rtos/edtt
+ * [new branch]      public_master -> refs/west/public_master
+HEAD is now at c39888f Update unsupported commands test to handle command status response
+HEAD is now at c39888f Update unsupported commands test to handle command status response
+=== updating trusted-firmware-m (modules/tee/tfm):
+--- trusted-firmware-m: initializing
+Initialized empty Git repository in /workdir/zephyrproject/modules/tee/tfm/.git/
+--- trusted-firmware-m: fetching, need revision 7de2daa1967b2dc12cbe0fcc0171ac3064ea596b
+remote: Enumerating objects: 45, done.
+remote: Counting objects: 100% (45/45), done.
+remote: Compressing objects: 100% (31/31), done.
+remote: Total 5067 (delta 18), reused 24 (delta 9), pack-reused 5022
+Receiving objects: 100% (5067/5067), 19.21 MiB | 2.71 MiB/s, done.
+Resolving deltas: 100% (1764/1764), done.
+From https://github.com/zephyrproject-rtos/trusted-firmware-m
+ * [new branch]      master     -> refs/west/master
+HEAD is now at 7de2daa zephyr: cmake: TF-M libraries to be used by the ns-app
+HEAD is now at 7de2daa zephyr: cmake: TF-M libraries to be used by the ns-app
+
+user@822c237b9851:/workdir/zephyrproject$
 ```
