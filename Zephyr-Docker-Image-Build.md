@@ -580,3 +580,10 @@ Info : Unable to match requested speed 500 kHz, using 480 kHz
 shutdown command invoked
 user@8a609e637ea0:/workdir/zephyrproject$ 
 ```
+I use PuTTY (on Ubuntu) to watch the output from disco_l475_iot1. Select Connection type to be serial. Serial line is /dev/ttyACM0 on my host. Speed is 115200.
+```
+*** Booting Zephyr OS build zephyr-v2.3.0-608-g22be0d8fd590  ***
+Hello World! disco_l475_iot1
+```
+The "Hello World" message is printed once after the target board boots.
+If you missed it, try running `west flash -d build-hello-world` in the docker image. That will reprogram the flash on the target and reboot. Watch your PuTTY and catch the "Hello World" string.
