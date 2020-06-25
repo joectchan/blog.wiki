@@ -503,8 +503,80 @@ That file is already in the docker image. We need to install it onto the host. F
 cp /opt/toolchains/zephyr-sdk-0.11.2/sysroots/x86_64-pokysdk-linux/usr/share/openocd/contrib/60-openocd.rules /workdir/
 ```
 On the host, sudo copy the rule from the shared dir, i.e. /ws/github/joectchan/zephyr_docker_workdir/, to /etc/udev/rules.d/
-Then enable the new rule 
+Then, enable the new rule 
 ```
 joseph@hp-envy:~/ws/github/joectchan$ sudo cp zephyr_docker_workdir/60-openocd.rules /etc/udev/rules.d
 joseph@hp-envy:~/ws/github/joectchan$ sudo udevadm control --reload
+```
+I was not able to get the new rule to work without a reboot of my host machine. I spent over an hour searching and testing various ideas. Maybe I will discover exactly what's wrong someday. For now, a reboot of the host machine and starting my priviledged docker image can let me flash my disco_l475_iot1
+
+```
+joseph@hp-envy:~$ docker run -ti --privileged -v ~/ws/github/joectchan/zephyr_docker_workdir:/workdir docker.io/zephyrpr
+ojectrtos/zephyr-build:latest                               
+Openbox-Message: Unable to find a valid menu file "/var/lib/openbox/debian-menu.xml"
+user@8a609e637ea0:/workdir$                                                                                             
+The VNC desktop is:      8a609e637ea0:0
+PORT=5900                                                                                                               
+                                                                                                                        user@8a609e637ea0:/workdir$ cd /workdir/zephyrproject/
+user@8a609e637ea0:/workdir/zephyrproject$ west config --global zephyr.base-prefer configfile                            user@8a609e637ea0:/workdir/zephyrproject$ west flash -d build-hello-world
+-- west flash: rebuilding                                                                                               ninja: no work to do.
+-- west flash: using runner openocd                    
+-- runners.openocd: Flashing file: /workdir/zephyrproject/build-hello-world/zephyr/zephyr.hex
+Open On-Chip Debugger 0.10.0+dev-01340-ga0e8edc4e-dirty (2020-02-14-05:38)
+Licensed under GNU GPL v2                                   
+For bug reports, read                                                                                                   
+        http://openocd.org/doc/doxygen/bugs.html           
+Info : The selected transport took over low-level target control. The results might differ compared to plain JTAG/SWD
+srst_only separate srst_nogate srst_open_drain connect_deassert_srst
+                                                            
+Info : clock speed 500 kHz
+Info : STLINK V2J36M26 (API v2) VID:PID 0483:374B                                                                       
+Info : Target voltage: 3.218898
+Error: jtag status contains invalid mode value - communication failure
+Polling target stm32l4x.cpu failed, trying to reexamine                                                                 
+Examination failed, GDB will be halted. Polling again in 100ms
+Info : Previous state query failed, trying to reconnect
+Error: jtag status contains invalid mode value - communication failure
+Polling target stm32l4x.cpu failed, trying to reexamine
+Examination failed, GDB will be halted. Polling again in 300ms
+Info : Listening on port 3333 for gdb connections                                                                       
+    TargetName         Type       Endian TapName            State       
+--  ------------------ ---------- ------ ------------------ ------------
+ 0* stm32l4x.cpu       hla_target little stm32l4x.cpu       unknown
+
+Info : Unable to match requested speed 500 kHz, using 480 kHz
+Info : Unable to match requested speed 500 kHz, using 480 kHz
+Error: mem2array: Read @ 0xe0042004, w=4, cnt=1, failed
+Error executing event examine-end on target stm32l4x.cpu:
+/opt/toolchains/zephyr-sdk-0.11.2/sysroots/x86_64-pokysdk-linux/usr/share/openocd/scripts/mem_helper.tcl:6: Error: 
+in procedure 'ocd_process_reset' 
+in procedure 'ocd_process_reset_inner' called at file "embedded:startup.tcl", line 230
+in procedure 'mmw' called at file "/opt/toolchains/zephyr-sdk-0.11.2/sysroots/x86_64-pokysdk-linux/usr/share/openocd/scr
+ipts/target/stm32l4x.cfg", line 91
+in procedure 'mrw' called at file "/opt/toolchains/zephyr-sdk-0.11.2/sysroots/x86_64-pokysdk-linux/usr/share/openocd/scr
+ipts/mem_helper.tcl", line 36
+at file "/opt/toolchains/zephyr-sdk-0.11.2/sysroots/x86_64-pokysdk-linux/usr/share/openocd/scripts/mem_helper.tcl", line
+ 6
+Info : Previous state query failed, trying to reconnect
+target halted due to debug-request, current mode: Thread 
+xPSR: 0x01000000 pc: 0x08002f24 msp: 0x200063e8
+Polling target stm32l4x.cpu failed, trying to reexamine
+Info : stm32l4x.cpu: hardware has 6 breakpoints, 4 watchpoints
+Info : device idcode = 0x10076415 (STM32L47/L48xx - Rev: 4)
+Info : flash size = 1024kbytes 
+Info : flash mode : dual-bank
+Warn : Adding extra erase range, 0x08003348 .. 0x080037ff
+auto erase enabled
+wrote 13128 bytes from file /workdir/zephyrproject/build-hello-world/zephyr/zephyr.hex in 0.825071s (15.538 KiB/s)
+
+Info : Unable to match requested speed 500 kHz, using 480 kHz
+Info : Unable to match requested speed 500 kHz, using 480 kHz
+target halted due to debug-request, current mode: Thread 
+xPSR: 0x01000000 pc: 0x08000f40 msp: 0x20000790
+verified 13128 bytes in 0.455112s (28.170 KiB/s)
+
+Info : Unable to match requested speed 500 kHz, using 480 kHz
+Info : Unable to match requested speed 500 kHz, using 480 kHz
+shutdown command invoked
+user@8a609e637ea0:/workdir/zephyrproject$ 
 ```
