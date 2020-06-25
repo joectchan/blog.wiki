@@ -496,3 +496,9 @@ Error: open failed
 FATAL ERROR: command exited with status 1: /opt/toolchains/zephyr-sdk-0.11.2/sysroots/x86_64-pokysdk-linux/usr/bin/openocd -s /workdir/zephyrproject/zephyr/boards/arm/disco_l475_iot1/support -s /opt/toolchains/zephyr-sdk-0.11.2/sysroots/x86_64-pokysdk-linux/usr/share/openocd/scripts -f /workdir/zephyrproject/zephyr/boards/arm/disco_l475_iot1/support/openocd.cfg -c init -c targets -c 'reset halt' -c 'flash write_image erase /workdir/zephyrproject/build-hello-world/zephyr/zephyr.hex' -c 'reset halt' -c 'verify_image /workdir/zephyrproject/build-hello-world/zephyr/zephyr.hex' -c 'reset run' -c shutdown
 user@483d548d939a:/workdir/zephyrproject$ 
 ```
+One of the step in Zephyr Getting Start Guide [link](https://docs.zephyrproject.org/latest/getting_started/index.html#install-a-toolchain) says that we need to:
+> Install udev rules, which allow you to flash most Zephyr boards as a regular user:
+That file is already in the docker image. We need to install it onto the host.
+```
+cp /opt/toolchains/zephyr-sdk-0.11.2/sysroots/x86_64-pokysdk-linux/usr/share/openocd/contrib/60-openocd.rules /workdir/
+```
