@@ -315,3 +315,10 @@ HEAD is now at 7de2daa zephyr: cmake: TF-M libraries to be used by the ns-app
 
 user@822c237b9851:/workdir/zephyrproject$
 ```
+Confirm the missing file from the previous step is present.
+```
+user@822c237b9851:/workdir/zephyrproject$ find . -name stm32l4xx.h
+./modules/hal/stm32/stm32cube/stm32l4xx/soc/stm32l4xx.h
+./modules/lib/loramac-node/src/boards/NucleoL476/cmsis/stm32l4xx.h
+user@822c237b9851:/workdir/zephyrproject$ 
+```
