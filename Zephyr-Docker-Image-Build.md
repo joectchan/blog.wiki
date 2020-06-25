@@ -96,10 +96,12 @@ Scanning dependencies of target run
 [100%] 
 To exit from QEMU enter: 'CTRL+a, x'
 [QEMU] CPU: qemu32,+nx,+pae
-SeaBIOS (version rel-1.12.1-0-ga5cab58-dirty-20200214_052440-f7294c49af13-zephyr)
-Booting from ROM..Optimal CONFIG_X86_MMU_PAGE_POOL_PAGES 7
-*** Booting Zephyr OS build zephyr-v2.3.0-359-g8e4faab30a50  ***
+SeaBIOS (version rel-1.12.1-0-ga5cab58-dirty-20200214_052440-f7294c49af13-zephyr
+)
+Booting from ROM..Optimal CONFIG_X86_MMU_PAGE_POOL_PAGES 6
+*** Booting Zephyr OS build zephyr-v2.3.0-602-gf42cddf0830c  ***
 Hello World! qemu_x86
+
 ```
 
 * Exit QEMU with ctrl-a, x and exit docker image by exit
