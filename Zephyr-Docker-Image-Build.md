@@ -4,7 +4,7 @@ I use zephy-build docker image to build zephyr 2.3.0 source code.
 # Steps
 * Fork Zephyr upstream 
 
-* git clone my fork to local drive
+* git clone my fork to local drive. ~/ws/github/joectchan/zephyr
 ```
 cd ~/ws/github/joectchan
 
@@ -51,23 +51,30 @@ For more examples and ideas, visit:
 
 * Pull pre-built zephyr-build docker image. Or build your docker image with instructions [here](https://github.com/zephyrproject-rtos/docker-image). Map the location of my local copy of the zephyr code to /workdit in the docker image.
 ```
-docker run -ti -v ~/workspace/github/joseph-cb/zephyr:/workdir docker.io/zephyrprojectrtos/zephyr-build:latest
+docker run -ti -v ~/ws/github/joectchan/zephyr:/workdir docker.io/zephyrprojectrtos/zephyr-build:latest
+
 Unable to find image 'zephyrprojectrtos/zephyr-build:latest' locally
 latest: Pulling from zephyrprojectrtos/zephyr-build
 ```
 It takes a long time, but eventually:
 ```
-user@8356a668503d:/workdir$ 
-The VNC desktop is:      8356a668503d:0
+ce4d121d51fd: Pull complete 
+1fb0d7f6988a: Pull complete 
+Digest: sha256:21db381769d9bb942075275ac149a29d626bda10421b6da9cfdd4e9a70b7e7be
+Status: Downloaded newer image for zephyrprojectrtos/zephyr-build:latest
+Openbox-Message: Unable to find a valid menu file "/var/lib/openbox/debian-menu.xml"
+user@2a2f4095b2a2:/workdir$ 
+The VNC desktop is:      2a2f4095b2a2:0
 PORT=5900
 
-user@8356a668503d:/workdir$ ls
+user@2a2f4095b2a2:/workdir$ ls
 arch            CODE_OF_CONDUCT.md  drivers  Kconfig.zephyr  Makefile    samples  subsys        west.yml
 boards          CODEOWNERS          dts      kernel          misc        scripts  tests         zephyr-env.cmd
 cmake           CONTRIBUTING.rst    include  lib             modules     share    VERSION       zephyr-env.sh
 CMakeLists.txt  doc                 Kconfig  LICENSE         README.rst  soc      version.h.in
-user@8356a668503d:/workdir$ 
+user@2a2f4095b2a2:/workdir$
 ```
+Note that it is now running inside the docker image and able to see the contents of ~/ws/github/joectchan/zephyr as in /workdir
 
 * Build sample application hello world
 ```
@@ -105,7 +112,7 @@ exit
 
 * Start docker image and map vnc port 5900 to host port 5900. This let us use vnc client on the host to connect to the zephyr display running inside the docker image.
 ```
-docker run -ti -p 5900:5900 -v ~/workspace/github/joseph-cb/zephyr:/workdir docker.io/zephyrprojectrtos/zephyr-build:latest
+docker run -ti -p 5900:5900 -v ~/ws/github/joectchan/zephyr:/workdir docker.io/zephyrprojectrtos/zephyr-build:latest
 ```
 
 * Build display sample applciation for native POSIX board
