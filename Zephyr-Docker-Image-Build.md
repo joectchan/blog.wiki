@@ -234,7 +234,7 @@ mkdir zephyr_docker_workdir
 docker run -ti -v ~/ws/github/joectchan/zephyr_docker_workdir:/workdir docker.io/zephyrprojectrtos/zephyr-build:latest
 ```
 
-Since I am starting from sratch again, I follow Getting Started Guide [link](https://docs.zephyrproject.org/latest/getting_started/index.html#get-zephyr-and-install-python-dependencies) to download the source again using west inside the docker.
+Since I am starting from sratch again, I follow Getting Started Guide [link](https://docs.zephyrproject.org/latest/getting_started/index.html#get-zephyr-and-install-python-dependencies) to download the source again using the `west` from the docker image.
 ```
 user@822c237b9851:/workdir$ west init zephyrproject
 
@@ -321,4 +321,22 @@ user@822c237b9851:/workdir/zephyrproject$ find . -name stm32l4xx.h
 ./modules/hal/stm32/stm32cube/stm32l4xx/soc/stm32l4xx.h
 ./modules/lib/loramac-node/src/boards/NucleoL476/cmsis/stm32l4xx.h
 user@822c237b9851:/workdir/zephyrproject$ 
+```
+Export a Zephyr CMake package with `west zephyr-export`. This [link](https://docs.zephyrproject.org/latest/guides/zephyr_cmake_package.html#zephyr-cmake-package-export-west) describe this step using `west` and without using `west`.
+> When we develop a real project, we will need to know the next section about "Zephyr application structure". I am just trying to run hello world app for now, which is a "Zephyr repository application". 
+```
+user@822c237b9851:/workdir/zephyrproject$ west zephyr-export
+WARNING: ZEPHYR_BASE=/workdir in the calling environment will be used,
+but the zephyr.base config option in /workdir/zephyrproject is "zephyr"
+which implies a different ZEPHYR_BASE=/workdir/zephyrproject/zephyr
+To disable this warning in the future, execute 'west config --global zephyr.base-prefer env'
+Zephyr (/workdir/zephyrproject/zephyr/share/zephyr-package/cmake)
+has been added to the user package registry in:
+~/.cmake/packages/Zephyr
+
+ZephyrUnittest (/workdir/zephyrproject/zephyr/share/zephyrunittest-package/cmake)
+has been added to the user package registry in:
+~/.cmake/packages/ZephyrUnittest
+
+user@822c237b9851:/workdir/zephyrproject$
 ```
