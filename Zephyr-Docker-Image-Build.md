@@ -471,3 +471,28 @@ hidraw0          loop12    net           sdb     tty14     tty31  tty49  tty9   
 hpet             loop13    null          sdb1    tty15     tty32  tty5   ttyACM0    ttyS24  usb      vcsu3
 hwrng            loop14    nvram         sdc     tty16     tty33  tty50  ttyprintk  ttyS25  userio   vcsu4
 ```
+Go back to the "/workdir/zephyrproject/" dir. Because I restart docker image, "west" complained about zephyr.base again. Add the command to set up zephyr.base-prefer to use configfile. Use `west flash -d build-hello-world` to flash the elf image to target.
+```
+cd /workdir/zephyrproject/
+west config --global zephyr.base-prefer configfile
+west flash -d build-hello-world
+
+-- west flash: rebuilding
+ninja: no work to do.
+-- west flash: using runner openocd
+-- runners.openocd: Flashing file: /workdir/zephyrproject/build-hello-world/zephyr/zephyr.hex
+Open On-Chip Debugger 0.10.0+dev-01340-ga0e8edc4e-dirty (2020-02-14-05:38)
+Licensed under GNU GPL v2
+For bug reports, read
+        http://openocd.org/doc/doxygen/bugs.html
+Info : The selected transport took over low-level target control. The results might differ compared to plain JTAG/SWD
+srst_only separate srst_nogate srst_open_drain connect_deassert_srst
+
+Info : clock speed 500 kHz
+Error: libusb_open() failed with LIBUSB_ERROR_ACCESS
+Error: open failed
+
+
+FATAL ERROR: command exited with status 1: /opt/toolchains/zephyr-sdk-0.11.2/sysroots/x86_64-pokysdk-linux/usr/bin/openocd -s /workdir/zephyrproject/zephyr/boards/arm/disco_l475_iot1/support -s /opt/toolchains/zephyr-sdk-0.11.2/sysroots/x86_64-pokysdk-linux/usr/share/openocd/scripts -f /workdir/zephyrproject/zephyr/boards/arm/disco_l475_iot1/support/openocd.cfg -c init -c targets -c 'reset halt' -c 'flash write_image erase /workdir/zephyrproject/build-hello-world/zephyr/zephyr.hex' -c 'reset halt' -c 'verify_image /workdir/zephyrproject/build-hello-world/zephyr/zephyr.hex' -c 'reset run' -c shutdown
+user@483d548d939a:/workdir/zephyrproject$ 
+```
