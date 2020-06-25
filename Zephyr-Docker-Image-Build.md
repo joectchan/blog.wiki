@@ -431,3 +431,8 @@ Memory region         Used Size  Region Size  %age Used
         IDT_LIST:         168 B         2 KB      8.20%
 [130/130] Linking C executable zephyr/zephyr.elf
 ```
+Confirming the file is there.
+```
+user@822c237b9851:/workdir/zephyrproject$ ls -al build-hello-world/zephyr/zephyr.elf 
+-rwxr-xr-x 1 user user 488780 Jun 25 20:53 build-hello-world/zephyr/zephyr.elf
+```
