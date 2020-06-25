@@ -581,9 +581,25 @@ shutdown command invoked
 user@8a609e637ea0:/workdir/zephyrproject$ 
 ```
 I use PuTTY (on Ubuntu) to watch the output from disco_l475_iot1. Select Connection type to be serial. Serial line is /dev/ttyACM0 on my host. Speed is 115200.
+
+The "Hello World" message is printed once after the target board boots.
+If you missed it, try running `west flash -d build-hello-world` in the docker image. That will reprogram the flash on the target and reboot. Watch your PuTTY and catch the "Hello World" string.
 ```
 *** Booting Zephyr OS build zephyr-v2.3.0-608-g22be0d8fd590  ***
 Hello World! disco_l475_iot1
 ```
-The "Hello World" message is printed once after the target board boots.
-If you missed it, try running `west flash -d build-hello-world` in the docker image. That will reprogram the flash on the target and reboot. Watch your PuTTY and catch the "Hello World" string.
+Since I know my whole process is working, I will avoid giving the docker image "--privileged". On the host, use lsusb to find the ST-LINK device exposed by the disco_l475_iot1 board.
+```
+joseph@hp-envy:~$ lsusb
+Bus 002 Device 002: ID 0483:374b STMicroelectronics ST-LINK/V2.1
+```
+Exit my docker image and start it with the ST-LINK device directly.
+```
+docker run -ti --device=/dev/bus/usb/002/002 -v ~/ws/github/joectchan/zephyr_docker_workdir:/workdir/docker.io/zephyrprojectrtos/zephyr-build:latest
+```
+Try the same command in docker image to confirm you can still flash the target. Watch PuTTY to confirm "Hello World" string still appears on ttyACM0.
+```
+cd /workdir/zephyrproject/
+west config --global zephyr.base-prefer configfile
+west flash -d build-hello-world
+```
