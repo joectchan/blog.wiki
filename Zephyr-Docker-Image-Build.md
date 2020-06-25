@@ -226,3 +226,11 @@ make[1]: *** [zephyr/CMakeFiles/offsets.dir/all] Error 2
 Makefile:83: recipe for target 'all' failed
 make: *** [all] Error 2
 ```
+
+* I exit docker image. Create a new dir on the host filesystem. Leave it empty and map to docker image as /workdir.
+```
+cd ~/ws/github/joectchan
+mkdir zephyr_docker_workdir
+docker run -ti -v ~/ws/github/joectchan/zephyr_docker_workdir:/workdir docker.io/zephyrprojectrtos/zephyr-build:latest
+```
+
