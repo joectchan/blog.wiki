@@ -234,3 +234,35 @@ mkdir zephyr_docker_workdir
 docker run -ti -v ~/ws/github/joectchan/zephyr_docker_workdir:/workdir docker.io/zephyrprojectrtos/zephyr-build:latest
 ```
 
+Since I am starting from sratch again, I follow Getting Started Guide [link](https://docs.zephyrproject.org/latest/getting_started/index.html#get-zephyr-and-install-python-dependencies) to download the source again using west inside the docker.
+```
+user@822c237b9851:/workdir$ west init zephyrproject
+
+=== Initializing in /workdir/zephyrproject                                                                              
+--- Cloning manifest repository from https://github.com/zephyrproject-rtos/zephyr, rev. master                          
+Initialized empty Git repository in /workdir/zephyrproject/.west/manifest-tmp/.git/                                     
+remote: Enumerating objects: 38, done.                                                                                  
+remote: Counting objects: 100% (38/38), done.                                                                           
+remote: Compressing objects: 100% (34/34), done.                                                                        
+remote: Total 469778 (delta 13), reused 13 (delta 4), pack-reused 469740                                                
+Receiving objects: 100% (469778/469778), 329.28 MiB | 1.37 MiB/s, done.                                                 
+Resolving deltas: 100% (354657/354657), done.                                                                           
+From https://github.com/zephyrproject-rtos/zephyr                                                                       
+ * branch                  master                  -> FETCH_HEAD          
+ * [new branch]            arch_timer_ppi          -> origin/arch_timer_ppi
+ * [new branch]            master                  -> origin/master
+```
+After a long time ...
+```
+ * [new tag]               zephyr-v2.2.1           -> zephyr-v2.2.1                                                     
+ * [new tag]               zephyr-v2.3.0           -> zephyr-v2.3.0                                                     
+22be0d8fd5902da11c9bf55a44012abc7c2cf1c1 refs/remotes/origin/master       
+Checking out files: 100% (12374/12374), done.                                                                           
+Branch 'master' set up to track remote branch 'master' from 'origin'.      
+Already on 'master'                                                                                                     
+--- setting manifest.path to zephyr                                                                                     
+=== Initialized. Now run "west update" inside /workdir/zephyrproject.                                                   
+
+user@822c237b9851:/workdir$ ls                                                                                          
+zephyrproject
+```
