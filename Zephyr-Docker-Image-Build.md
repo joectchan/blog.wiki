@@ -140,7 +140,10 @@ x_res 250, y_res 120, ppt 8, rows 15, cols 250
 
 * Use a VNC client on your host can connect to localhost:5900. I use Remmina as my VNC client. Search for "password" on github page [here](https://github.com/zephyrproject-rtos/docker-image) to find the default VNC password.
 
-* After watching zephyr display applciation shows falling text string via VNC, `ctrl-c` in the docker image to stop zephyr app. I could use `exit` to end the docker image and the VNC session. However, I will proceed to build a binary for my STM disco_l475_iot1 test board. I do not exit my docker.
+* After watching zephyr display applciation shows falling text string via VNC, `ctrl-c` in the docker image to stop zephyr app. I could use `exit` to end the docker image and the VNC session.
+
+
+* In my first attempt, I proceeded to build a binary for my STM disco_l475_iot1 test board. I did not exit my docker.
 
 * Go back to samples/hello_world. Create another dir to build binary for my disco_l475_iot1 in this new dir.
 ```
@@ -323,7 +326,7 @@ user@822c237b9851:/workdir/zephyrproject$ find . -name stm32l4xx.h
 user@822c237b9851:/workdir/zephyrproject$ 
 ```
 Export a Zephyr CMake package with `west zephyr-export`. This [link](https://docs.zephyrproject.org/latest/guides/zephyr_cmake_package.html#zephyr-cmake-package-export-west) describe this step using `west` and without using `west`.
-> When we develop a real project, we will need to know the next section about "Zephyr application structure". I am just trying to run hello world app for now, which is a "Zephyr repository application". 
+> If you follow the link, you will see a section called "Zephyr application structure". When we develop a real project, we will need to know that. I am just trying to run hello world app for now, which is a "Zephyr repository application". I think "Zephyr freestanding application" would be a better structure for non-trivial projects.
 ```
 user@822c237b9851:/workdir/zephyrproject$ west zephyr-export
 WARNING: ZEPHYR_BASE=/workdir in the calling environment will be used,
