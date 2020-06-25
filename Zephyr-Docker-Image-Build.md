@@ -498,7 +498,13 @@ user@483d548d939a:/workdir/zephyrproject$
 ```
 One of the step in Zephyr Getting Start Guide [link](https://docs.zephyrproject.org/latest/getting_started/index.html#install-a-toolchain) says that we need to:
 > Install udev rules, which allow you to flash most Zephyr boards as a regular user:
-That file is already in the docker image. We need to install it onto the host.
+That file is already in the docker image. We need to install it onto the host. First, copy the rule in docker image to the shared dir between docker and host, i.e. /workdir/
 ```
 cp /opt/toolchains/zephyr-sdk-0.11.2/sysroots/x86_64-pokysdk-linux/usr/share/openocd/contrib/60-openocd.rules /workdir/
+```
+On the host, sudo copy the rule from the shared dir, i.e. /ws/github/joectchan/zephyr_docker_workdir/, to /etc/udev/rules.d/
+Then enable the new rule 
+```
+joseph@hp-envy:~/ws/github/joectchan$ sudo cp zephyr_docker_workdir/60-openocd.rules /etc/udev/rules.d
+joseph@hp-envy:~/ws/github/joectchan$ sudo udevadm control --reload
 ```
