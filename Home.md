@@ -267,6 +267,8 @@ setterm -blank force -powerdown 1 -powersave powerdown
 * [awesome-cpp](https://github.com/fffaraz/awesome-cpp)
 * [order c preprocessor library](https://github.com/rofl0r/order-pp)
 * [chaos c preprocessor library](https://github.com/rofl0r/chaos-pp)
+* [b-tree](https://github.com/tidwall/btree.c)
+* [hashmap](https://github.com/tidwall/hashmap.c)
 
 ## Debug tool/library links
 * [Summary of Debugging Tools for Parallel Applications] (http://pramodkumbhar.com/2018/06/summary-of-debugging-tools/)
