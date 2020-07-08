@@ -595,7 +595,7 @@ Bus 002 Device 002: ID 0483:374b STMicroelectronics ST-LINK/V2.1
 ```
 Exit my docker image and start it with the ST-LINK device directly.
 ```
-docker run -ti --device=/dev/bus/usb/002/002 -v ~/ws/github/joectchan/zephyr_docker_workdir:/workdir/docker.io/zephyrprojectrtos/zephyr-build:latest
+docker run -ti --device=/dev/bus/usb/002/002 -v ~/ws/github/joectchan/zephyr_docker_workdir:/workdir docker.io/zephyrprojectrtos/zephyr-build:latest
 ```
 Try the same command in docker image to confirm you can still flash the target. Watch PuTTY to confirm "Hello World" string still appears on ttyACM0.
 ```
