@@ -328,6 +328,7 @@ except Exception as e:
 ## RTOS links
 * [µOS++](http://micro-os-plus.github.io/)
 * [micropython](https://github.com/micropython)
+* [secure usb rtos](https://wookey-project.github.io/index.html)
 
 ## STM32 links
 * [Docker image. Cmake STM32 project](https://github.com/mariobarbareschi/stm32-compiler-docker)
