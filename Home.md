@@ -362,7 +362,8 @@ except Exception as e:
 
 ## Hardware links
 * [Backblaze Hard Drive Stats Q1 2020](https://www.backblaze.com/blog/backblaze-hard-drive-stats-q1-2020/)
-
+* [Chip Design with Deep Reinforcement Learning](https://ai.googleblog.com/2020/04/chip-design-with-deep-reinforcement.html)
+* [Adaptive FPGA Placement Optimization via Reinforcement Learning](https://www.eecg.utoronto.ca/~kmurray/rl_place/mlcad2019_rlplace.pdf)
 
 # Other links
 ## Financial
