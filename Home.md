@@ -89,7 +89,7 @@ arandr
 ## xrdp
 I setup my headless NUC for RDP to use the built-in rdp client on Windows 10.
 - Wifi connection drop will not hurt. Just reconnect.
-- RDP desktop size depends on RDP client size when making connection. VNC desktop size does not change. 
+- RDP desktop size depends on RDP client size when making connection. VNC desktop size does not change.
 
 Make my Ubuntu boots in text mode. Otherwise, my Gnome desktop will be display on the non-existing monitor and xrdp will not be able to show me a desktop remotely.
 ```
@@ -110,7 +110,7 @@ sudo systemctl status xrdp
 ## VNC
 VNC server is built-in to Ubuntu GUI desktop. If you keep the default graphical.target with systemctl, you can open Settings..Sharing. Enable sharing with the sliding button. Click Screen Sharing. Enable screen share with another sliding button.
 
-Check this setup with command `avahi-browse -a` at the shell. You will see. 
+Check this setup with command `avahi-browse -a` at the shell. You will see.
 ```
 +   wlo1 IPv6 joseph's remote desktop on nuc                VNC Remote Access    local
 +   wlo1 IPv4 joseph's remote desktop on nuc                VNC Remote Access    local
@@ -119,7 +119,7 @@ When I use another Ubuntu in my LAN to access my NUC machine, I can open Remmina
 
 The quality of graphics is poor by default because the VNC connection is using 8 bit color. I will quit and properly add a connection to my NUC. Edit color depth to High color and quality to Medium.
 
-Remmina also support SFTP and SSH protocols. I like to add an sftp connection to NUC to facilitate file transfer between linux machines on my LAN. 
+Remmina also support SFTP and SSH protocols. I like to add an sftp connection to NUC to facilitate file transfer between linux machines on my LAN.
 ## Gnome Extensions and Gnome Tweaks
 Open Terminal and type the following.
 ```
@@ -144,7 +144,7 @@ sudo ufw status numbered
 I installed KDE on ubuntu on a rpi. It bugs me for root password to do wifi scan all the time. That is because NetworkManager permission is not configured properly.
 `sudo nmcli general permissions`
 ```
-PERMISSION                                                        VALUE   
+PERMISSION                                                        VALUE
 org.freedesktop.NetworkManager.wifi.scan                          unknown
 ```
 This command shows the detail of this polkit policy `sudo pkaction --action-id org.freedesktop.NetworkManager.wifi.scan --verbose`
@@ -200,7 +200,7 @@ ip addr show | grep "state UP"
 
 Ssh back to localhost via IPv6
 ```
-ssh -6 ::1 
+ssh -6 ::1
 ```
 
 Show the IPv6 addresses of this interface.
@@ -300,6 +300,11 @@ setterm -blank force -powerdown 1 -powersave powerdown
 ## Rust links
 * [Tock OS](https://www.tockos.org)
 * [Visual Embedded Rust Programming with Visual Studio Code](https://blog.usejournal.com/visual-embedded-rust-programming-with-visual-studio-code-1bc1262e398c)
+* [Embedded Rust Book](https://rust-embedded.github.io/book/intro/index.html)
+* [Using C Libraries in Rust](https://medium.com/dwelo-r-d/using-c-libraries-in-rust-13961948c72a)
+*[Paper about Rust applications for Zephyr](https://ntnuopen.ntnu.no/ntnu-xmlui/bitstream/handle/11250/2625662/no.ntnu:inspera:2508114.pdf?sequence=1)
+*[Rust on Zephyr RTOS module](https://github.com/tylerwhall/zephyr-rust)
+*[Simple github project showing a Rust app runing on Zephyr](https://github.com/tomoyuki-nakabayashi/zephyr-rust-integration)
 
 ## Python links
 * [Python in a container](https://code.visualstudio.com/docs/containers/quickstart-python)
@@ -311,7 +316,7 @@ setterm -blank force -powerdown 1 -powersave powerdown
 pip install pyyaml
 
 import yaml
-try: 
+try:
     with open (path_to_yaml, 'r') as file:
     config = yaml.safe_load(file)
 except Exception as e:
@@ -394,7 +399,7 @@ I spent an entire day trying out many themes. I ended up using [Minimal Mistakes
 
 **Use** [this](https://github.com/mmistakes/mm-github-pages-starter/generate) to clone mmistakes as my new `https://github.com/joectchan/joectchan.github.io` repo. Use [this](https://favicon.io/) to create a favicon.ico and save it at the root of my repo because mmistakes does NOT provide a favicon.ico.
 
-I ignored the entire GETTING STARTED section and plunged into CUSTOMIZATION. 
+I ignored the entire GETTING STARTED section and plunged into CUSTOMIZATION.
 
 ## Resources for building website with Jekyll
 * Online md editor with preview [Dillinger](https://dillinger.io)
