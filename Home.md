@@ -235,6 +235,9 @@ Since I use my old laptop as headless linux box, I want to turn off the LCD scre
 setterm -blank force -powerdown 1 -powersave powerdown
 ```
 
+## Serial port permission
+[Link](https://websistent.com/fix-serial-port-permission-denied-errors-linux/) shows the steps to grant myself access to serial port. It is basically adding myself to the `dialout` group and reboot.
+
 # Tech links
 ## Periodic
 * Michael Larabel's [Photonix](https://www.phoronix.com/scan.php?page=home)
