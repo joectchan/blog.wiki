@@ -277,6 +277,7 @@ setterm -blank force -powerdown 1 -powersave powerdown
 * [Summary of Debugging Tools for Parallel Applications] (http://pramodkumbhar.com/2018/06/summary-of-debugging-tools/)
 * [Gotcha](https://github.com/LLNL/GOTCHA) is a library that wraps functions. Tools can use gotcha to install hooks into other libraries, for example putting a wrapper function around libc's malloc.
 * [GDB dashboard](https://github.com/cyrus-and/gdb-dashboard) is a standalone .gdbinit file written using the Python API that enables a modular interface showing relevant information about the program being debugged.
+* Write up about [gdbgui](https://blog.logrocket.com/visual-debugging-using-gdbgui/). It can "monitor the value of certain variables over time on a chart." This is the installation [guide](https://www.gdbgui.com/guides/)
 
 ## Performance tool/library links
 * [AwesomePerfCpp](https://github.com/fenbf/AwesomePerfCpp)
