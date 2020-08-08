@@ -369,6 +369,14 @@ except Exception as e:
 * [Chip Design with Deep Reinforcement Learning](https://ai.googleblog.com/2020/04/chip-design-with-deep-reinforcement.html)
 * [Adaptive FPGA Placement Optimization via Reinforcement Learning](https://www.eecg.utoronto.ca/~kmurray/rl_place/mlcad2019_rlplace.pdf)
 
+## Android links
+* [Termux](https://wiki.termux.com/wiki/Main_Page)
+* [Another Term](https://green-green-avk.github.io/AnotherTerm-docs/installing-libusb-for-nonrooted-android.html#main_content)
+
+## iOS links
+* [LibTerm](https://libterm.app/)
+* [a-Shell](https://holzschu.github.io/a-Shell_iOS/)
+
 # Other links
 ## Financial
 * Credit freeze; Opt out credit increase offer; Annual credit report [Link](https://krebsonsecurity.com/2018/09/credit-freezes-are-free-let-the-ice-age-begin/)
