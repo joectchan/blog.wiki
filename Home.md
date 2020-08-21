@@ -357,6 +357,7 @@ except Exception as e:
 * [Blink an LED using Linux, Zephyr & Greybus via Bluetooth](https://gist.github.com/cfriedt/f2026ed38025b30c67103088e14198d6)
 * This [project](https://www.instructables.com/id/Mini-Oscilloscope/) builds an oscilloscope with STM32F030F4 and ST7735 TFT display
 * This [answer](https://electronics.stackexchange.com/questions/313306/implementing-repeated-start-on-an-stm32-f0-i2c-slave) points out STM32 L4 library example code for using i2c repeated start via HAL API
+* [stlink-trace](https://github.com/obe1line/stlink-trace) c program that uses libusb to connect to stlink-v2 debugger and access ITM trace port. 
 
 ## AI links
 * [AICamp](https://learn.xnextcon.com/) has some free AI webinars
