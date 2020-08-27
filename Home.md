@@ -358,6 +358,7 @@ except Exception as e:
 * This [project](https://www.instructables.com/id/Mini-Oscilloscope/) builds an oscilloscope with STM32F030F4 and ST7735 TFT display
 * This [answer](https://electronics.stackexchange.com/questions/313306/implementing-repeated-start-on-an-stm32-f0-i2c-slave) points out STM32 L4 library example code for using i2c repeated start via HAL API
 * [stlink-trace](https://github.com/obe1line/stlink-trace) c program that uses libusb to connect to stlink-v2 debugger and access ITM trace port.
+* [SWO-Parser](https://github.com/robertlong13/SWO-Parser) Python3 script that talks to OpenOCD to get ITM trace.
 * [QTrace Probe](https://www.pdqlogic.com/) Low cost ETM probe. Client app runs on Windows.
 
 
