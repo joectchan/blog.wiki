@@ -309,6 +309,9 @@ setterm -blank force -powerdown 1 -powersave powerdown
 *[Paper about Rust applications for Zephyr](https://ntnuopen.ntnu.no/ntnu-xmlui/bitstream/handle/11250/2625662/no.ntnu:inspera:2508114.pdf?sequence=1)
 *[Rust on Zephyr RTOS module](https://github.com/tylerwhall/zephyr-rust)
 *[Simple github project showing a Rust app runing on Zephyr](https://github.com/tomoyuki-nakabayashi/zephyr-rust-integration)
+* [ITM](https://blog.japaric.io/itm/) Using ITM in Rust
+* [Rux](https://github.com/sorpaas/rux) Rux is a hobbyist microkernel written in Rust, featuring a capability-based system similar to seL4.
+* [Redox](https://www.redox-os.org/docs/) Redox is a Unix-like Operating System written in Rust
 
 ## Python links
 * [Python in a container](https://code.visualstudio.com/docs/containers/quickstart-python)
