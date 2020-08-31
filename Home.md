@@ -300,6 +300,7 @@ setterm -blank force -powerdown 1 -powersave powerdown
 ## C/C++ programming tool/library links
 * [CBOR](https://cbor.io/)
 * [C++ and Embedded Systems](https://medium.com/@rir_87464/c-and-embedded-systems-part-1-etl-vs-stl-algorithms-3dd761dca6f9)
+* [Bayarea C/C++ User](https://github.com/accuBayArea/Slides/blob/master/README.md)
 
 ## Rust links
 * [Tock OS](https://www.tockos.org)
@@ -333,6 +334,7 @@ except Exception as e:
 ## Linux links
 * [LTTng, Mini Core Dump, Common Trace Format](https://diamon.org)
 * [Lynis](https://opensource.com/article/20/5/linux-security-lynis) security auditing tool
+* [graudit](https://opensource.com/article/20/8/static-code-security-analysis) application source code static analysis for security problem
 * [Start using systemd as a troubleshooting tool](https://opensource.com/article/20/5/systemd-troubleshooting-tool)
 * [Peek](https://github.com/phw/peek) is a linux tool that creates silent screencasts of an area of the screen for creating GIF animations or silent WebM or MP4 videos.
 * [asciinema](https://asciinema.org) capture text console and upload the text-based screencast to that website.
