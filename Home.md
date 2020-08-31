@@ -386,6 +386,12 @@ except Exception as e:
 * [LibTerm](https://libterm.app/)
 * [a-Shell](https://holzschu.github.io/a-Shell_iOS/)
 
+## Graphing links
+* [online graphviz 1](http://graphviz.it/#/) Good gallery
+* [online graphviz 2](http://magjac.com/graphviz-visual-editor/) Export different output format
+* [online graphviz 3](https://dreampuf.github.io/GraphvizOnline) Zoom in/out preview. Undo/redo edit view.
+* [PlantUML](https://www.rushis.com/plantuml-with-vscode/)
+
 # Other links
 ## Financial
 * Credit freeze; Opt out credit increase offer; Annual credit report [Link](https://krebsonsecurity.com/2018/09/credit-freezes-are-free-let-the-ice-age-begin/)
