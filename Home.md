@@ -339,6 +339,8 @@ except Exception as e:
 * [Start using systemd as a troubleshooting tool](https://opensource.com/article/20/5/systemd-troubleshooting-tool)
 * [Peek](https://github.com/phw/peek) is a linux tool that creates silent screencasts of an area of the screen for creating GIF animations or silent WebM or MP4 videos.
 * [asciinema](https://asciinema.org) capture text console and upload the text-based screencast to that website.
+* [vi](http://www.usenix.org.uk/content/vim.html)
+* [screen](http://www.usenix.org.uk/content/screen.html)
 
 ## RTOS links
 * [µOS++](http://micro-os-plus.github.io/)
