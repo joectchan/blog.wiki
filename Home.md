@@ -376,6 +376,7 @@ except Exception as e:
 * [NanoEdge AI](https://blog.st.com/nanoedge-ai-studio/)runs unsupervised learning and inferences on one MCU.
 * [2020 22 tools for ML](https://www.analyticsvidhya.com/blog/2020/06/22-tools-data-science-machine-learning/)
 * [2020 Sept GPU buying](https://timdettmers.com/2020/09/07/which-gpu-for-deep-learning/)
+* [multi core ML in Python](https://machinelearningmastery.com/multi-core-machine-learning-in-python/)
 
 ## Hardware links
 * [Backblaze Hard Drive Stats Q1 2020](https://www.backblaze.com/blog/backblaze-hard-drive-stats-q1-2020/)
