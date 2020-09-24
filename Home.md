@@ -314,6 +314,7 @@ setterm -blank force -powerdown 1 -powersave powerdown
 * [ITM](https://blog.japaric.io/itm/) Using ITM in Rust
 * [Rux](https://github.com/sorpaas/rux) Rux is a hobbyist microkernel written in Rust, featuring a capability-based system similar to seL4.
 * [Redox](https://www.redox-os.org/docs/) Redox is a Unix-like Operating System written in Rust
+* [Learning resources](https://ferrous-systems.com/blog/omg-wtf-rs-resources-to-help-you-get-started-with-rust/)
 
 ## Python links
 * [Python in a container](https://code.visualstudio.com/docs/containers/quickstart-python)
