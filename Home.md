@@ -397,7 +397,14 @@ except Exception as e:
 * [online graphviz 1](http://graphviz.it/#/) Good gallery
 * [online graphviz 2](http://magjac.com/graphviz-visual-editor/) Export different output format
 * [online graphviz 3](https://dreampuf.github.io/GraphvizOnline) Zoom in/out preview. Undo/redo edit view.
-* [PlantUML](https://www.rushis.com/plantuml-with-vscode/)
+* [link](https://www.rushis.com/plantuml-with-vscode/) PlantUML with VSCode
+* [link](https://crashedmind.github.io/PlantUMLHitchhikersGuide/) PlantUML Hitchhikers Guide
+* [link](https://github.community/t/support-uml-diagrams-in-markdown-with-plantuml-syntax/626/23) Support UML diagrams in markdown with plantuml syntax
+* [link](https://github.com/DBuret/journal/blob/master/github-adoc-puml.adoc) Using plantuml in AsciiDoc on GitHub
+* [link](https://modeling-languages.com/text-uml-tools-complete-list/) Text to UML tools – Fastest way to create your models
+* [Borwser extension](https://github.com/WillBooster/plantuml-visualizer) PlantUML Visualizer extension
+* [link](https://blog.anoff.io/2018-07-31-diagrams-with-plantuml/) Use PlantUML proxy service to render UML for github page
+* [link](https://stackoverflow.com/questions/32203610/how-to-integrate-uml-diagrams-into-gitlab-or-github) How to integrate UML diagrams into GitLab or GitHub
 
 # Other links
 ## Financial
