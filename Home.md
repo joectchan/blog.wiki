@@ -316,9 +316,11 @@ setterm -blank force -powerdown 1 -powersave powerdown
 * [Redox](https://www.redox-os.org/docs/) Redox is a Unix-like Operating System written in Rust
 * [Learning resources](https://ferrous-systems.com/blog/omg-wtf-rs-resources-to-help-you-get-started-with-rust/)
 * [Rust http clients](https://blog.logrocket.com/the-state-of-rust-http-clients/)
+* [Blog post](http://dtrace.org/blogs/bmc/2020/10/11/rust-after-the-honeymoon/) Seem to emphasize on embedded use of rust.
 
 ## Python links
 * [Python in a container](https://code.visualstudio.com/docs/containers/quickstart-python)
+* [MS Learn](https://docs.microsoft.com/en-us/learn/paths/introduction-python-space-exploration-nasa/) MS web-based learning. This one is NASA related python learning module.
 * [Data Science in Visual Studio Code](https://code.visualstudio.com/docs/python/data-science-tutorial)
 * [Python Exception Class Hierarchy](https://airbrake.io/blog/python-exception-handling/class-hierarchy)
 * [Package Python Projects the Proper Way with Poetry](https://hackersandslackers.com/python-poetry-package-manager/) shows how to use Poetry with an example and some explanations. [Poetry](https://python-poetry.org/)  is a tool for dependency management and packaging in Python. It allows you to declare the libraries your project depends on and it will manage (install/update) them for you.
@@ -334,7 +336,44 @@ except Exception as e:
     print('Error reading the config file')
 ```
 
+## bash shell snippets
+### run command 10 times 
+```
+for i in {1..10}; do commandNameHere; done
+```
+### Mem and cpu usage of node
+```
+ps -C node -o pid,rss,pcpu,comm
+```
+### Mem usage of users on the system
+```
+ps hax -o rss,user | awk '{a[$2]+=$1;}END{for(i in a)print i" "int(a[i]/1024+0.5);}' | sort -rnk2
+```
+
 ## Linux links
+* [Linux homebrew](https://www.varstack.com/2015/06/26/Linuxbrew/) homebrew for linux. Install package for single user without sudo. If your linux system does not have ruby pre-installed. Then use rvm to installl ruby for single user.If your system is old, do not `brew update`. I could get trufflerruby and linuxbrew running on an old pc with fedora 25. I attempted `brew update` then the newer brew code wants to access ruby in (/usr/bin:/bin:/usr/sbin:/sbin). That defeats my goal of single user install without sudo. At least I have tried. Oh well.
+* [RVM](https://rvm.io/rvm/install) This shows how to install rvm. Basically:
+```
+command curl -sSL https://rvm.io/pkuczynski.asc | gpg2 --import -
+command curl -sSL https://rvm.io/mpapis.asc | gpg2 --import -
+curl -sSL https://get.rvm.io | bash -s -- --version latest
+source ~/.rvm/scripts/rvm
+rvm list known
+
+# My test pc has an old fedora. It does not have pre-built binaries for ruby 2
+rvm install ruby-2.3
+Searching for binary rubies, this might take some time.
+No binary rubies available for: fedora/25/x86_64/ruby-2.3.8.
+Continuing with compilation. Please read 'rvm help mount' to get more information on binary rubies.
+Checking requirements for fedora.
+Installing requirements for fedora.
+Installing required packages: libyaml-devel..josephc password required for 'dnf install -y libyaml-devel': 
+
+#I have to use truffleruby
+rvm install truffleruby
+Checking requirements for fedora.
+Requirements installation successful.
+```
 * [LTTng, Mini Core Dump, Common Trace Format](https://diamon.org)
 * [Lynis](https://opensource.com/article/20/5/linux-security-lynis) security auditing tool
 * [graudit](https://opensource.com/article/20/8/static-code-security-analysis) application source code static analysis for security problem
@@ -343,6 +382,12 @@ except Exception as e:
 * [asciinema](https://asciinema.org) capture text console and upload the text-based screencast to that website.
 * [vi](http://www.usenix.org.uk/content/vim.html)
 * [screen](http://www.usenix.org.uk/content/screen.html)
+* [shell history aggregation and search with loki & fsf](https://opensource.com/article/20/10/shell-history-loki-fzf)
+* [fzf-git](https://junegunn.kr/2016/07/fzf-git/) integrate git and fzf
+* [bat](https://github.com/sharkdp/bat) replace cat. Has syntax highlight for markdown, source code; git aware; paginate when too large to fit screen
+* [fd](https://github.com/sharkdp/fd) replace find.
+* [ripgrep](https://github.com/BurntSushi/ripgrep) replace grep.
+* [highlight](http://www.andre-simon.de/doku/highlight/en/highlight.php) Convert source code to html
 
 ## RTOS links
 * [µOS++](http://micro-os-plus.github.io/)
