@@ -466,6 +466,9 @@ Requirements installation successful.
 ## Books
 * [Download All Free Textbooks from Springer using Python](https://towardsdatascience.com/download-all-free-textbooks-from-springer-using-python-bd0b10e0ccc)
 
+## Date / Time since 1AD, epoch, etc
+*[link](https://www.epochconverter.com/seconds-days-since-y0)
+
 ## Restructured Text
 * [Wikipedia explanation](https://en.wikipedia.org/wiki/ReStructuredText) It says since 2016 Linux uses rst for documentation.
 * [Restructured Text and Sphinx CheatSheet](https://thomas-cokelaer.info/tutorials/sphinx/rest_syntax.html)
