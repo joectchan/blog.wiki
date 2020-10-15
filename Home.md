@@ -322,6 +322,8 @@ setterm -blank force -powerdown 1 -powersave powerdown
 * [Python in a container](https://code.visualstudio.com/docs/containers/quickstart-python)
 * [MS Learn](https://docs.microsoft.com/en-us/learn/paths/introduction-python-space-exploration-nasa/) MS web-based learning. This one is NASA related python learning module.
 * [Data Science in Visual Studio Code](https://code.visualstudio.com/docs/python/data-science-tutorial)
+* [Pygame ebook](https://opensource.com/article/20/10/learn-python-ebook) Learn Python by creating a video game
+* [Numba](https://numba.pydata.org/) Python JIT and parallelize
 * [Python Exception Class Hierarchy](https://airbrake.io/blog/python-exception-handling/class-hierarchy)
 * [Package Python Projects the Proper Way with Poetry](https://hackersandslackers.com/python-poetry-package-manager/) shows how to use Poetry with an example and some explanations. [Poetry](https://python-poetry.org/)  is a tool for dependency management and packaging in Python. It allows you to declare the libraries your project depends on and it will manage (install/update) them for you.
 * [Configuring Python Projects with INI, TOML, YAML, and ENV files](https://hackersandslackers.com/simplify-your-python-projects-configuration/)
