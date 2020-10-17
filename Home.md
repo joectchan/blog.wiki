@@ -259,8 +259,14 @@ setterm -blank force -powerdown 1 -powersave powerdown
 * [Interval tree](https://en.wikipedia.org/wiki/Interval_tree)
 
 ## C links
+* [ThreadSanitizer](https://static.googleusercontent.com/media/research.google.com/en//pubs/archive/35604.pdf)
+* [linker](https://lwn.net/Articles/276782/)20 part linker essay
+* [kcachegrind](https://kcachegrind.github.io/html/Home.html) Call graph viewer
+* [Remake](http://bashdb.sourceforge.net/remake/remake.html/index.html) Make debugger
 * [Cross compile with LLVM/Clang](https://interrupt.memfault.com/blog/arm-cortexm-with-llvm-clang)
 * [Zephyr firmware for the nRF52832 PineTime smartwatch ](https://github.com/endian-albin/pinetime-hypnos)
+* [c macro](http://saadahmad.ca/cc-preprocessor-metaprogramming-macro-basicsrules/) C macro metaprogramming
+* [for each c macro](https://stackoverflow.com/questions/1872220/is-it-possible-to-iterate-over-arguments-in-variadic-macros)
 * [c macro for each](https://codecraft.co/2014/11/25/variadic-macros-tricks/)
 * [Another c macro trick](http://jhnet.co.uk/articles/cpp_magic)
 * [Mentioned in the previous link](https://github.com/pfultz2/Cloak/wiki/C-Preprocessor-tricks,-tips,-and-idioms)
@@ -302,7 +308,8 @@ setterm -blank force -powerdown 1 -powersave powerdown
 * [C++ and Embedded Systems](https://medium.com/@rir_87464/c-and-embedded-systems-part-1-etl-vs-stl-algorithms-3dd761dca6f9)
 * [Bayarea C/C++ User](https://github.com/accuBayArea/Slides/blob/master/README.md)
 * [Floating point number](https://docs.oracle.com/cd/E19957-01/806-3568/ncg_goldberg.html)
-* [for each c macro](https://stackoverflow.com/questions/1872220/is-it-possible-to-iterate-over-arguments-in-variadic-macros)
+* [C++ Core Guidlines](https://github.com/isocpp/CppCoreGuidelines/blob/master/CppCoreGuidelines.md)
+* [GSL](https://github.com/microsoft/GSL)Guidelines Support Library
 
 ## Rust links
 * [Tock OS](https://www.tockos.org)
@@ -322,6 +329,7 @@ setterm -blank force -powerdown 1 -powersave powerdown
 ## Python links
 * [Python in a container](https://code.visualstudio.com/docs/containers/quickstart-python)
 * [MS Learn](https://docs.microsoft.com/en-us/learn/paths/introduction-python-space-exploration-nasa/) MS web-based learning. This one is NASA related python learning module.
+* [link](https://realpython.com/podcasts/rpp/28/) Using Pylance to Write Better Python Inside of Visual Studio Code
 * [Data Science in Visual Studio Code](https://code.visualstudio.com/docs/python/data-science-tutorial)
 * [Pygame ebook](https://opensource.com/article/20/10/learn-python-ebook) Learn Python by creating a video game
 * [Numba](https://numba.pydata.org/) Python JIT and parallelize
@@ -384,6 +392,8 @@ Requirements installation successful.
 * [Peek](https://github.com/phw/peek) is a linux tool that creates silent screencasts of an area of the screen for creating GIF animations or silent WebM or MP4 videos.
 * [asciinema](https://asciinema.org) capture text console and upload the text-based screencast to that website.
 * [vi](http://www.usenix.org.uk/content/vim.html)
+* [byobu](https://simonfredsted.com/1588)
+* [tmux](https://devhints.io/tmux)
 * [screen](http://www.usenix.org.uk/content/screen.html)
 * [shell history aggregation and search with loki & fsf](https://opensource.com/article/20/10/shell-history-loki-fzf)
 * [fzf-git](https://junegunn.kr/2016/07/fzf-git/) integrate git and fzf
@@ -391,6 +401,7 @@ Requirements installation successful.
 * [fd](https://github.com/sharkdp/fd) replace find.
 * [ripgrep](https://github.com/BurntSushi/ripgrep) replace grep.
 * [highlight](http://www.andre-simon.de/doku/highlight/en/highlight.php) Convert source code to html
+* [Environment modules](https://modules.readthedocs.io/en/latest/FAQ.html)
 
 ## RTOS links
 * [µOS++](http://micro-os-plus.github.io/)
@@ -427,6 +438,7 @@ Requirements installation successful.
 * [2020 22 tools for ML](https://www.analyticsvidhya.com/blog/2020/06/22-tools-data-science-machine-learning/)
 * [2020 Sept GPU buying](https://timdettmers.com/2020/09/07/which-gpu-for-deep-learning/)
 * [multi core ML in Python](https://machinelearningmastery.com/multi-core-machine-learning-in-python/)
+* [BERT](https://searchengineland.com/faq-all-about-the-bert-algorithm-in-google-search-324193) BERT and Google search
 
 ## Hardware links
 * [Backblaze Hard Drive Stats Q1 2020](https://www.backblaze.com/blog/backblaze-hard-drive-stats-q1-2020/)
