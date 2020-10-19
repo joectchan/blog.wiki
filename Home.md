@@ -386,6 +386,25 @@ rvm install truffleruby
 Checking requirements for fedora.
 Requirements installation successful.
 ```
+Ran into this error when testing PyIDM, a tk and python app:
+```
+X Error of failed request:  BadLength (poly request too large or internal Xlib length error)
+  Major opcode of failed request:  139 (RENDER)
+  Minor opcode of failed request:  20 (RenderAddGlyphs)
+  Serial number of failed request:  3026
+  Current serial number in output stream:  3058
+```
+Ended up fixing the error by installing font to ubuntu 18.04 and 20.04
+```
+sudo apt install fonts-symbola
+```
+I had installed quite a number of prerequisites before PyIDM could run. This is my installation steps:
+```
+git clone https://github.com/pyIDM/PyIDM.git
+sudo apt install ffmpeg fonts-symbola libcurl4-openssl-dev libssl-dev python3-pip python3-pil python3-pil.imagetk python3-tk 
+python3 setup.py install --user
+python3 -m pyidm
+```
 * [LTTng, Mini Core Dump, Common Trace Format](https://diamon.org)
 * [Lynis](https://opensource.com/article/20/5/linux-security-lynis) security auditing tool
 * [graudit](https://opensource.com/article/20/8/static-code-security-analysis) application source code static analysis for security problem
@@ -396,6 +415,7 @@ Requirements installation successful.
 * [byobu](https://simonfredsted.com/1588)
 * [tmux](https://devhints.io/tmux)
 * [screen](http://www.usenix.org.uk/content/screen.html)
+* [link](https://unix.stackexchange.com/questions/526275/start-python-script-in-byobu-session-at-startup) Start python script in byobu session at startup
 * [shell history aggregation and search with loki & fsf](https://opensource.com/article/20/10/shell-history-loki-fzf)
 * [fzf-git](https://junegunn.kr/2016/07/fzf-git/) integrate git and fzf
 * [bat](https://github.com/sharkdp/bat) replace cat. Has syntax highlight for markdown, source code; git aware; paginate when too large to fit screen
