@@ -361,6 +361,7 @@ ps -C node -o pid,rss,pcpu,comm
 ```
 ps hax -o rss,user | awk '{a[$2]+=$1;}END{for(i in a)print i" "int(a[i]/1024+0.5);}' | sort -rnk2
 ```
+* [link](https://opensource.com/article/19/10/programming-bash-logical-operators-shell-expansions) logical op and shell expansion
 
 ## Linux links
 * [Linux homebrew](https://www.varstack.com/2015/06/26/Linuxbrew/) homebrew for linux. Install package for single user without sudo. If your linux system does not have ruby pre-installed. Then use rvm to installl ruby for single user.If your system is old, do not `brew update`. I could get trufflerruby and linuxbrew running on an old pc with fedora 25. I attempted `brew update` then the newer brew code wants to access ruby in (/usr/bin:/bin:/usr/sbin:/sbin). That defeats my goal of single user install without sudo. At least I have tried. Oh well.
@@ -405,6 +406,7 @@ sudo apt install ffmpeg fonts-symbola libcurl4-openssl-dev libssl-dev python3-pi
 python3 setup.py install --user
 python3 -m pyidm
 ```
+* [sshfs busy](https://superuser.com/questions/207269/sshfs-device-is-busy) sshfs mounted dir is busy. cannot umount.
 * [LTTng, Mini Core Dump, Common Trace Format](https://diamon.org)
 * [Lynis](https://opensource.com/article/20/5/linux-security-lynis) security auditing tool
 * [graudit](https://opensource.com/article/20/8/static-code-security-analysis) application source code static analysis for security problem
