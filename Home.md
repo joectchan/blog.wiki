@@ -364,6 +364,7 @@ ps hax -o rss,user | awk '{a[$2]+=$1;}END{for(i in a)print i" "int(a[i]/1024+0.5
 * [link](https://opensource.com/article/19/10/programming-bash-logical-operators-shell-expansions) logical op and shell expansion
 
 ## Linux links
+* [rsyslog](https://www.tecmint.com/install-rsyslog-centralized-logging-in-centos-ubuntu/) Setup remote syslog
 * [Evolution](https://rc.partners.org/kb/article/2702) Set up Evolution to work with MS Office365 account
 * [Linux homebrew](https://www.varstack.com/2015/06/26/Linuxbrew/) homebrew for linux. Install package for single user without sudo. If your linux system does not have ruby pre-installed. Then use rvm to installl ruby for single user.If your system is old, do not `brew update`. I could get trufflerruby and linuxbrew running on an old pc with fedora 25. I attempted `brew update` then the newer brew code wants to access ruby in (/usr/bin:/bin:/usr/sbin:/sbin). That defeats my goal of single user install without sudo. At least I have tried. Oh well.
 * [RVM](https://rvm.io/rvm/install) This shows how to install rvm. Basically:
