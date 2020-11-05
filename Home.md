@@ -437,8 +437,15 @@ python3 -m pyidm
 
 ## RTOS links
 * [µOS++](http://micro-os-plus.github.io/)
-* [micropython](https://github.com/micropython)
 * [secure usb rtos](https://wookey-project.github.io/index.html)
+
+## Micropython links
+* [project](https://github.com/micropython)
+* [stm32 port](https://github.com/micropython/micropython/tree/master/ports/stm32)
+* [zephyr port](https://github.com/micropython/micropython/tree/master/ports/zephyr)
+* [doc](http://docs.micropython.org/en/latest/index.html)
+* [forum](https://forum.micropython.org/)
+
 
 ## STM32 links
 * [Docker image. Cmake STM32 project](https://github.com/mariobarbareschi/stm32-compiler-docker)
