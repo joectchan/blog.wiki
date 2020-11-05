@@ -329,6 +329,7 @@ setterm -blank force -powerdown 1 -powersave powerdown
 * [Blog post](http://dtrace.org/blogs/bmc/2020/10/11/rust-after-the-honeymoon/) Seem to emphasize on embedded use of rust.
 
 ## Python links
+* [code tracer](https://opensource.com/article/20/11/python-code-viztracer)
 * [jupyter](https://opensource.com/article/20/11/surprising-jupyter) Use jupyter to make web app, game
 * [Python in a container](https://code.visualstudio.com/docs/containers/quickstart-python)
 * [MS Learn](https://docs.microsoft.com/en-us/learn/paths/introduction-python-space-exploration-nasa/) MS web-based learning. This one is NASA related python learning module.
