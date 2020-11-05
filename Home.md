@@ -252,6 +252,8 @@ setterm -blank force -powerdown 1 -powersave powerdown
 * [Configure Mynewt for SPI Flash on PineTime Smart Watch](https://medium.com/@ly.lee/configure-mynewt-for-spi-flash-on-pinetime-smart-watch-nrf52-99e4dd7a29f8)
 * [MCUBoot Bootloader for PineTime Smart Watch](https://medium.com/@ly.lee/mcuboot-bootloader-for-pinetime-smart-watch-nrf52-3339220fb10a)
 
+## git
+* [git tips](https://opensource.com/article/20/10/advanced-git-tips) Search git for a string. Show file in another branch
 
 ## Data structure and Algorithm
 * [Understanding CRC](http://www.sunshine2k.de/articles/coding/crc/understanding_crc.html)
@@ -327,6 +329,7 @@ setterm -blank force -powerdown 1 -powersave powerdown
 * [Blog post](http://dtrace.org/blogs/bmc/2020/10/11/rust-after-the-honeymoon/) Seem to emphasize on embedded use of rust.
 
 ## Python links
+* [jupyter](https://opensource.com/article/20/11/surprising-jupyter) Use jupyter to make web app, game
 * [Python in a container](https://code.visualstudio.com/docs/containers/quickstart-python)
 * [MS Learn](https://docs.microsoft.com/en-us/learn/paths/introduction-python-space-exploration-nasa/) MS web-based learning. This one is NASA related python learning module.
 * [link](https://realpython.com/podcasts/rpp/28/) Using Pylance to Write Better Python Inside of Visual Studio Code
