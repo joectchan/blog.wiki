@@ -327,6 +327,7 @@ setterm -blank force -powerdown 1 -powersave powerdown
 * [Learning resources](https://ferrous-systems.com/blog/omg-wtf-rs-resources-to-help-you-get-started-with-rust/)
 * [Rust http clients](https://blog.logrocket.com/the-state-of-rust-http-clients/)
 * [Blog post](http://dtrace.org/blogs/bmc/2020/10/11/rust-after-the-honeymoon/) Seem to emphasize on embedded use of rust.
+* [Support new STM32](https://jitter.company/blog/2020/11/23/bootstrapping-support-for-the-stm32wle-with-the-embedded-rust-ecosystem/) Bootstrapping support for the STM32WLE with the Embedded Rust ecosystem
 
 ## Python links
 * [code tracer](https://opensource.com/article/20/11/python-code-viztracer)
