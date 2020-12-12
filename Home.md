@@ -328,6 +328,7 @@ setterm -blank force -powerdown 1 -powersave powerdown
 * [Rust http clients](https://blog.logrocket.com/the-state-of-rust-http-clients/)
 * [Blog post](http://dtrace.org/blogs/bmc/2020/10/11/rust-after-the-honeymoon/) Seem to emphasize on embedded use of rust.
 * [Support new STM32](https://jitter.company/blog/2020/11/23/bootstrapping-support-for-the-stm32wle-with-the-embedded-rust-ecosystem/) Bootstrapping support for the STM32WLE with the Embedded Rust ecosystem
+* [CXX](https://cxx.rs/index.html) This library provides a safe mechanism for calling C++ code from Rust and Rust code from C++
 
 ## Python links
 * [code tracer](https://opensource.com/article/20/11/python-code-viztracer)
@@ -473,6 +474,8 @@ python3 -m pyidm
 * [stlink-trace](https://github.com/obe1line/stlink-trace) c program that uses libusb to connect to stlink-v2 debugger and access ITM trace port.
 * [SWO-Parser](https://github.com/robertlong13/SWO-Parser) Python3 script that talks to OpenOCD to get ITM trace.
 * [QTrace Probe](https://www.pdqlogic.com/) Low cost ETM probe. Client app runs on Windows.
+* [ThreadX](https://blog.st.com/azure-rtos/) ThreadX is now AzureRTOS
+* [Unison RTOS](https://blog.st.com/unison-rtos-stm32-rowebots/) Unison RTOS
 
 
 ## AI links
