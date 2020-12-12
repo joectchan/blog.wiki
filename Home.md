@@ -331,6 +331,9 @@ setterm -blank force -powerdown 1 -powersave powerdown
 * [CXX](https://cxx.rs/index.html) This library provides a safe mechanism for calling C++ code from Rust and Rust code from C++
 
 ## Python links
+* [Kplugs](http://kplugs.org/) KPlugs is a Linux kernel module which provides an interface for dynamically executing scripts inside the Linux kernel
+* [Using Python in the Linux Kernel](https://www.meetup.com/Silicon-Valley-Linux-Technology/events/274968704/?rv=co2&_xtd=gatlbWFpbF9jbGlja9oAJGZiYTFkMTNmLWM1YjktNDNkYS04Njc4LWQ0NjkxYmZiMTViMw&utm_campaign=rsvp-confirmation-social&utm_medium=email&utm_source=join_rsvp_info) Meetup. Compile micropython to run as linux module
+* [link](https://gist.github.com/Jongy/ecf46708fb4f398d7c3089d817d70c70) Ternminal history of the previous link
 * [code tracer](https://opensource.com/article/20/11/python-code-viztracer)
 * [jupyter](https://opensource.com/article/20/11/surprising-jupyter) Use jupyter to make web app, game
 * [Python in a container](https://code.visualstudio.com/docs/containers/quickstart-python)
@@ -479,6 +482,7 @@ python3 -m pyidm
 
 
 ## AI links
+* [Practical Deep Learning for Coders](https://course.fast.ai/)
 * [AICamp](https://learn.xnextcon.com/) has some free AI webinars
 * [Kaggle](https://www.kaggle.com/)
 * [NanoEdge AI](https://blog.st.com/nanoedge-ai-studio/)runs unsupervised learning and inferences on one MCU.
