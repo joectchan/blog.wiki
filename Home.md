@@ -378,6 +378,7 @@ ps hax -o rss,user | awk '{a[$2]+=$1;}END{for(i in a)print i" "int(a[i]/1024+0.5
 * [link](https://saveriomiroddi.github.io/Shell-scripting-adventures-introduction/) Shell scripting. awk perl array whiptail
 *[link](https://github.com/pageauc/FileBrowser) File browser using bash and whiptail
 * [link](https://github.com/l3laze/sind) Pure bash script for user to build a menu for user to select
+* [link](https://stackoverflow.com/questions/19482123/extract-part-of-a-string-using-bash-cut-split) Bash cut part of a string
 
 ## Linux links
 * [rsyslog](https://www.tecmint.com/install-rsyslog-centralized-logging-in-centos-ubuntu/) Setup remote syslog
