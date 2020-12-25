@@ -286,6 +286,8 @@ setterm -blank force -powerdown 1 -powersave powerdown
 * [Gotcha](https://github.com/LLNL/GOTCHA) is a library that wraps functions. Tools can use gotcha to install hooks into other libraries, for example putting a wrapper function around libc's malloc.
 * [GDB dashboard](https://github.com/cyrus-and/gdb-dashboard) is a standalone .gdbinit file written using the Python API that enables a modular interface showing relevant information about the program being debugged.
 * Write up about [gdbgui](https://blog.logrocket.com/visual-debugging-using-gdbgui/). It can "monitor the value of certain variables over time on a chart." This is the installation [guide](https://www.gdbgui.com/guides/)
+* [link](https://interrupt.memfault.com/blog/instruction-tracing-mtb-m33) ARM Micro Trace Buffer and gdb python script to interpret buffer data.
+* [link](https://interrupt.memfault.com/blog/cortex-m-fault-debug#registers-prior-to-exception) Debug ARM hard fault
 
 ## Performance tool/library links
 * [AwesomePerfCpp](https://github.com/fenbf/AwesomePerfCpp)
