@@ -362,6 +362,13 @@ try:
 except Exception as e:
     print('Error reading the config file')
 ```
+## python snippets
+One line functions for pdb to save object as a text file using pretty print
+```
+def py_pp(o, o_as_string): from pprint import pprint; outfile = open(o_as_string+'.txt', 'w'); pprint(o_as_string+'=', stream=outfile); pprint(o, stream=outfile); outfile.close()
+
+def py_pp_vars(o, o_as_string): from pprint import pprint; outfile = open(o_as_string+'.txt', 'w'); pprint(o, stream=outfile); pprint(o_as_string+'=', stream=outfile); pprint(vars(o), stream=outfile); outfile.close()
+```
 
 ## bash shell snippets
 ### run command 10 times 
@@ -483,6 +490,8 @@ python3 -m pyidm
 * [stlink-trace](https://github.com/obe1line/stlink-trace) c program that uses libusb to connect to stlink-v2 debugger and access ITM trace port.
 * [SWO-Parser](https://github.com/robertlong13/SWO-Parser) Python3 script that talks to OpenOCD to get ITM trace.
 * [QTrace Probe](https://www.pdqlogic.com/) Low cost ETM probe. Client app runs on Windows.
+* [unbrick jlink probe](ttps://hackaday.com/2020/12/30/unbricking-a-segger-j-link-v9-debug-probe/)
+* [DirtyJTAG](https://github.com/jeanthom/DirtyJTAG)
 * [ThreadX](https://blog.st.com/azure-rtos/) ThreadX is now AzureRTOS
 * [Unison RTOS](https://blog.st.com/unison-rtos-stm32-rowebots/) Unison RTOS
 
