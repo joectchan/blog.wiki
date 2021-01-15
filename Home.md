@@ -368,6 +368,10 @@ One line functions for pdb to save object as a text file using pretty print
 def py_pp(o, o_as_string): from pprint import pprint; outfile = open(o_as_string+'.txt', 'w'); pprint(o_as_string+'=', stream=outfile); pprint(o, stream=outfile); outfile.close()
 
 def py_pp_vars(o, o_as_string): from pprint import pprint; outfile = open(o_as_string+'.txt', 'w'); pprint(o, stream=outfile); pprint(o_as_string+'=', stream=outfile); pprint(vars(o), stream=outfile); outfile.close()
+
+globals()['py_pp'] = py_pp
+
+globals()['py_pp_vars'] = py_pp_vars
 ```
 
 ## bash shell snippets
