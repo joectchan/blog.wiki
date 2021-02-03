@@ -300,6 +300,7 @@ setterm -blank force -powerdown 1 -powersave powerdown
 * [USB documentation for software engineer](https://doc.micrium.com/display/DOC/uC-USB-Device+User+Manual)
 * [USB CDC-ECM example for STM32F072 microcontroller](https://github.com/majbthrd/stm32ecm)
 * [TinyUSB](https://github.com/hathach/tinyusb)
+* [Tiny USB ESP32-S2](https://blog.adafruit.com/2020/04/10/tinyusb-esp32-s2-support-merged-and-a-live-stream-in-4-hours-about-it/)
 
 ### I3C
 * [I3C FAQ](https://www.mipi.org/resources/I3C-frequently-asked-questions)
@@ -333,6 +334,8 @@ setterm -blank force -powerdown 1 -powersave powerdown
 * [CXX](https://cxx.rs/index.html) This library provides a safe mechanism for calling C++ code from Rust and Rust code from C++
 
 ## Python links
+* [Example of pybind11](https://yyc.solvcon.net/writing/2018/python_in_cpp/)
+* [Example of Boost.Pythoon](https://sixty-north.com/blog/how-to-write-boost-python-type-converters.html)
 * [Kplugs](http://kplugs.org/) KPlugs is a Linux kernel module which provides an interface for dynamically executing scripts inside the Linux kernel
 * [Using Python in the Linux Kernel](https://www.meetup.com/Silicon-Valley-Linux-Technology/events/274968704/?rv=co2&_xtd=gatlbWFpbF9jbGlja9oAJGZiYTFkMTNmLWM1YjktNDNkYS04Njc4LWQ0NjkxYmZiMTViMw&utm_campaign=rsvp-confirmation-social&utm_medium=email&utm_source=join_rsvp_info) Meetup. Compile micropython to run as linux module
 * [link](https://gist.github.com/Jongy/ecf46708fb4f398d7c3089d817d70c70) Ternminal history of the previous link
@@ -445,6 +448,7 @@ python3 -m pyidm
 * [LTTng, Mini Core Dump, Common Trace Format](https://diamon.org)
 * [Lynis](https://opensource.com/article/20/5/linux-security-lynis) security auditing tool
 * [graudit](https://opensource.com/article/20/8/static-code-security-analysis) application source code static analysis for security problem
+* [Radare2](https://opensource.com/article/21/1/linux-radare2) binary analysis tool for linux executables.
 * [Start using systemd as a troubleshooting tool](https://opensource.com/article/20/5/systemd-troubleshooting-tool)
 * [Peek](https://github.com/phw/peek) is a linux tool that creates silent screencasts of an area of the screen for creating GIF animations or silent WebM or MP4 videos.
 * [asciinema](https://asciinema.org) capture text console and upload the text-based screencast to that website.
@@ -499,7 +503,6 @@ python3 -m pyidm
 * [ThreadX](https://blog.st.com/azure-rtos/) ThreadX is now AzureRTOS
 * [Unison RTOS](https://blog.st.com/unison-rtos-stm32-rowebots/) Unison RTOS
 
-
 ## AI links
 * [Practical Deep Learning for Coders](https://course.fast.ai/)
 * [AICamp](https://learn.xnextcon.com/) has some free AI webinars
@@ -536,6 +539,9 @@ python3 -m pyidm
 * [link](https://blog.anoff.io/2018-07-31-diagrams-with-plantuml/) Use PlantUML proxy service to render UML for github page
 * [link](https://stackoverflow.com/questions/32203610/how-to-integrate-uml-diagrams-into-gitlab-or-github) How to integrate UML diagrams into GitLab or GitHub
 
+## Windows links
+* [Windows hdd as VM](https://opensource.com/article/21/1/virtualbox-windows-linux) Configured a VirtualBox VM to use a physical Windows drive on my Linux workstation
+
 # Other links
 ## Financial
 * Credit freeze; Opt out credit increase offer; Annual credit report [Link](https://krebsonsecurity.com/2018/09/credit-freezes-are-free-let-the-ice-age-begin/)
@@ -551,6 +557,10 @@ python3 -m pyidm
 
 ## Date / Time since 1AD, epoch, etc
 *[link](https://www.epochconverter.com/seconds-days-since-y0)
+
+## Markdown
+* [Markdown table generator](https://www.tablesgenerator.com/markdown_tables)
+* [Markdown syntax and tools](https://www.markdownguide.org/extended-syntax)
 
 ## Restructured Text
 * [Wikipedia explanation](https://en.wikipedia.org/wiki/ReStructuredText) It says since 2016 Linux uses rst for documentation.
