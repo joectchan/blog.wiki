@@ -500,6 +500,10 @@ python3 -m pyidm
 * [QTrace Probe](https://www.pdqlogic.com/) Low cost ETM probe. Client app runs on Windows.
 * [unbrick jlink probe](ttps://hackaday.com/2020/12/30/unbricking-a-segger-j-link-v9-debug-probe/)
 * [DirtyJTAG](https://github.com/jeanthom/DirtyJTAG)
+* [DirtyJTAG](https://www.cnx-software.com/2018/04/05/dirtyjtag-firmware-convert-2-stm32-bluepill-boards-or-st-link-v2-clones-into-jtag-adapters/)Convert STM32 Bluepill to JTAG adapter
+
+* [UrJTAG](https://sourceforge.net/projects/urjtag/)
+* [Versaloon](https://github.com/zoobab/versaloon)JTAG Versaloon firmware for the STM32 Bluepill board 
 * [ThreadX](https://blog.st.com/azure-rtos/) ThreadX is now AzureRTOS
 * [Unison RTOS](https://blog.st.com/unison-rtos-stm32-rowebots/) Unison RTOS
 
