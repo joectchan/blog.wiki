@@ -501,9 +501,8 @@ python3 -m pyidm
 * [unbrick jlink probe](ttps://hackaday.com/2020/12/30/unbricking-a-segger-j-link-v9-debug-probe/)
 * [DirtyJTAG](https://github.com/jeanthom/DirtyJTAG)
 * [DirtyJTAG](https://www.cnx-software.com/2018/04/05/dirtyjtag-firmware-convert-2-stm32-bluepill-boards-or-st-link-v2-clones-into-jtag-adapters/)Convert STM32 Bluepill to JTAG adapter
-
 * [UrJTAG](https://sourceforge.net/projects/urjtag/)
-* [Versaloon](https://github.com/zoobab/versaloon)JTAG Versaloon firmware for the STM32 Bluepill board 
+* [Versaloon](https://github.com/zoobab/versaloon)JTAG Versaloon firmware for the STM32 Bluepill board
 * [ThreadX](https://blog.st.com/azure-rtos/) ThreadX is now AzureRTOS
 * [Unison RTOS](https://blog.st.com/unison-rtos-stm32-rowebots/) Unison RTOS
 
@@ -516,6 +515,9 @@ python3 -m pyidm
 * [2020 Sept GPU buying](https://timdettmers.com/2020/09/07/which-gpu-for-deep-learning/)
 * [multi core ML in Python](https://machinelearningmastery.com/multi-core-machine-learning-in-python/)
 * [BERT](https://searchengineland.com/faq-all-about-the-bert-algorithm-in-google-search-324193) BERT and Google search
+
+## Embedded software links
+* [buildroot example](https://habr.com/en/post/500122/) Buildroot adding new package example
 
 ## Hardware links
 * [Backblaze Hard Drive Stats Q1 2020](https://www.backblaze.com/blog/backblaze-hard-drive-stats-q1-2020/)
