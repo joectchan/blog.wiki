@@ -282,6 +282,8 @@ setterm -blank force -powerdown 1 -powersave powerdown
 * [hashmap](https://github.com/tidwall/hashmap.c)
 
 ## Debug tool/library links
+* [GNU poke](http://www.jemarch.net/poke) Analyze binary file
+* [pretty print STL in gdb](https://sourceware.org/gdb/wiki/STLSupport)
 * [Summary of Debugging Tools for Parallel Applications] (http://pramodkumbhar.com/2018/06/summary-of-debugging-tools/)
 * [Gotcha](https://github.com/LLNL/GOTCHA) is a library that wraps functions. Tools can use gotcha to install hooks into other libraries, for example putting a wrapper function around libc's malloc.
 * [GDB dashboard](https://github.com/cyrus-and/gdb-dashboard) is a standalone .gdbinit file written using the Python API that enables a modular interface showing relevant information about the program being debugged.
@@ -290,6 +292,7 @@ setterm -blank force -powerdown 1 -powersave powerdown
 * [link](https://interrupt.memfault.com/blog/cortex-m-fault-debug#registers-prior-to-exception) Debug ARM hard fault
 
 ## Performance tool/library links
+* [Always-on Profiling for Production Systems](https://0x.tools/)
 * [AwesomePerfCpp](https://github.com/fenbf/AwesomePerfCpp)
 * [Summary of Profiling Tools for Parallel Applications](http://pramodkumbhar.com/2017/04/summary-of-profiling-tools/)
 * [Timing + Memory + Hardware Counter Utilities for C / C++ / CUDA / Python](https://pypi.org/project/timemory/)
@@ -315,6 +318,7 @@ setterm -blank force -powerdown 1 -powersave powerdown
 * [Floating point number](https://docs.oracle.com/cd/E19957-01/806-3568/ncg_goldberg.html)
 * [C++ Core Guidlines](https://github.com/isocpp/CppCoreGuidelines/blob/master/CppCoreGuidelines.md)
 * [GSL](https://github.com/microsoft/GSL)Guidelines Support Library
+* [An Improved Thread with C++20](http://modernescpp.com/index.php/an-improved-thread-with-c-20)
 
 ## Rust links
 * [Tock OS](https://www.tockos.org)
@@ -334,12 +338,31 @@ setterm -blank force -powerdown 1 -powersave powerdown
 * [CXX](https://cxx.rs/index.html) This library provides a safe mechanism for calling C++ code from Rust and Rust code from C++
 
 ## Python links
+* [Modern Python Developer's Toolkit](https://pycon.switowski.com/99-summary/)
+* [pipx and visidata](https://www.visidata.org/install/)
+>```
+$python3 -m pip install --user pipx
+Collecting pipx
+  Using cached https://files.pythonhosted.org/packages/f6/7c/db71a08fe11bf509bd9fa3b6d89066dc5e8d0623f9280c7c235b4e012103/pipx-0.16.1.0-py3-none-any.whl
+Will not install to the user site because it will lack sys.path precedence to colorama in /opt/python3.6c/lib/python3.6/site-packages
+
+$ python3 -m pip install --user --no-deps pipx 
+Collecting pipx
+  Using cached https://files.pythonhosted.org/packages/f6/7c/db71a08fe11bf509bd9fa3b6d89066dc5e8d0623f9280c7c235b4e012103/pipx-0.16.1.0-py3-none-any.whl
+Installing collected packages: pipx
+Successfully installed pipx-0.16.1.0
+>```
+* [microservices with grpc](https://realpython.com/python-microservices-grpc/)
 * [Example of pybind11](https://yyc.solvcon.net/writing/2018/python_in_cpp/)
 * [Example of Boost.Pythoon](https://sixty-north.com/blog/how-to-write-boost-python-type-converters.html)
 * [Kplugs](http://kplugs.org/) KPlugs is a Linux kernel module which provides an interface for dynamically executing scripts inside the Linux kernel
 * [Using Python in the Linux Kernel](https://www.meetup.com/Silicon-Valley-Linux-Technology/events/274968704/?rv=co2&_xtd=gatlbWFpbF9jbGlja9oAJGZiYTFkMTNmLWM1YjktNDNkYS04Njc4LWQ0NjkxYmZiMTViMw&utm_campaign=rsvp-confirmation-social&utm_medium=email&utm_source=join_rsvp_info) Meetup. Compile micropython to run as linux module
 * [link](https://gist.github.com/Jongy/ecf46708fb4f398d7c3089d817d70c70) Ternminal history of the previous link
 * [code tracer](https://opensource.com/article/20/11/python-code-viztracer)
+* [treelib](https://treelib.readthedocs.io/en/latest/#examples)
+* [treelib to graphviz](https://stackoverflow.com/questions/40118113/how-to-convert-json-data-into-a-tree-image)
+* [plotly](https://plotly.com/python/)
+* [monkeyhex](https://github.com/rhelmot/monkeyhex)
 * [jupyter](https://opensource.com/article/20/11/surprising-jupyter) Use jupyter to make web app, game
 * [Python in a container](https://code.visualstudio.com/docs/containers/quickstart-python)
 * [MS Learn](https://docs.microsoft.com/en-us/learn/paths/introduction-python-space-exploration-nasa/) MS web-based learning. This one is NASA related python learning module.
@@ -368,13 +391,20 @@ except Exception as e:
 ## python snippets
 One line functions for pdb to save object as a text file using pretty print
 ```
-def py_pp(o, o_as_string): from pprint import pprint; outfile = open(o_as_string+'.txt', 'w'); pprint(o_as_string+'=', stream=outfile); pprint(o, stream=outfile); outfile.close()
+def py_pp(o, fname, hdg): from pprint import pprint; outfile = open(fname+'.txt', 'w'); pprint(hdg, stream=outfile); pprint(o, stream=outfile); outfile.close()
 
-def py_pp_vars(o, o_as_string): from pprint import pprint; outfile = open(o_as_string+'.txt', 'w'); pprint(o, stream=outfile); pprint(o_as_string+'=', stream=outfile); pprint(vars(o), stream=outfile); outfile.close()
-
-globals()['py_pp'] = py_pp
-
-globals()['py_pp_vars'] = py_pp_vars
+def py_pp_vars(o, fname, hdg): from pprint import pprint; outfile = open(fname+'.txt', 'w'); pprint(hdg, stream=outfile); pprint(vars(o), stream=outfile); outfile.close()
+```
+pdb can accept multiline command. Use `interact` to enter a shell context. You can continue to access the variables you want to examine. In this example, I can print a `desc_list`, which contains objects of type `fields`. I print the name of the `field` object and then the content of the `field` object.
+```
+interact  
+from pprint import pprint  
+for rd in desc_list:
+  print ('---')	
+  for f in rd.fields:
+    print (f.name)
+    print ('---')	
+    pprint (vars(f))
 ```
 
 ## bash shell snippets
@@ -533,6 +563,7 @@ python3 -m pyidm
 * [a-Shell](https://holzschu.github.io/a-Shell_iOS/)
 
 ## Graphing links
+* [Simple intro to graphviz language](https://www.contentful.com/blog/2018/05/04/using-graphviz-to-visualize-structured-content-from-contentful-spaces/)
 * [online graphviz 1](http://graphviz.it/#/) Good gallery
 * [online graphviz 2](http://magjac.com/graphviz-visual-editor/) Export different output format
 * [online graphviz 3](https://dreampuf.github.io/GraphvizOnline) Zoom in/out preview. Undo/redo edit view.
@@ -557,6 +588,7 @@ python3 -m pyidm
 
 ## Math
 * [Online graphing calculator and math tutorials](https://www.geogebra.org)
+* [CERN quantum computing video](https://indico.cern.ch/event/970904/)
 
 ## Books
 * [Download All Free Textbooks from Springer using Python](https://towardsdatascience.com/download-all-free-textbooks-from-springer-using-python-bd0b10e0ccc)
@@ -567,6 +599,7 @@ python3 -m pyidm
 ## Markdown
 * [Markdown table generator](https://www.tablesgenerator.com/markdown_tables)
 * [Markdown syntax and tools](https://www.markdownguide.org/extended-syntax)
+* [Add image to github readme](https://stackoverflow.com/questions/14494747/how-to-add-images-to-readme-md-on-github)
 
 ## Restructured Text
 * [Wikipedia explanation](https://en.wikipedia.org/wiki/ReStructuredText) It says since 2016 Linux uses rst for documentation.
