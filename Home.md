@@ -578,6 +578,7 @@ python3 -m pyidm
 
 ## Windows links
 * [Windows hdd as VM](https://opensource.com/article/21/1/virtualbox-windows-linux) Configured a VirtualBox VM to use a physical Windows drive on my Linux workstation
+* [Connecting USB devices to WSL](https://devblogs.microsoft.com/commandline/connecting-usb-devices-to-wsl/)
 
 # Other links
 ## Financial
@@ -594,7 +595,7 @@ python3 -m pyidm
 * [Download All Free Textbooks from Springer using Python](https://towardsdatascience.com/download-all-free-textbooks-from-springer-using-python-bd0b10e0ccc)
 
 ## Date / Time since 1AD, epoch, etc
-*[link](https://www.epochconverter.com/seconds-days-since-y0)
+* [link](https://www.epochconverter.com/seconds-days-since-y0)
 
 ## Markdown
 * [Markdown table generator](https://www.tablesgenerator.com/markdown_tables)
