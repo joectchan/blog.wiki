@@ -582,6 +582,9 @@ python3 -m pyidm
 * [Use Intel iGPU in WSL for OpenVINO from MS](https://devblogs.microsoft.com/commandline/oneapi-l0-openvino-and-opencl-coming-to-the-windows-subsystem-for-linux-for-intel-gpus/)
 * [Use Intel iGPU in WSL for OpenVINO from Intel](https://www.intel.com/content/www/us/en/artificial-intelligence/harness-the-power-of-intel-igpu-on-your-machine.html)
 # Other links
+## Programmer interview 
+* Programmer interview test [link](https://app.codility.com/programmers/)
+
 ## Financial
 * Credit freeze; Opt out credit increase offer; Annual credit report [Link](https://krebsonsecurity.com/2018/09/credit-freezes-are-free-let-the-ice-age-begin/)
 
