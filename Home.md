@@ -450,6 +450,13 @@ except Exception as e:
     print('Error reading the config file')
 ```
 * [Creating Pandas DataFrames from Lists and Dictionaries ](https://pbpython.com/pandas-list-dict.html)
+* [Import csv file into Pandas data frame](https://stackoverflow.com/questions/32400867/pandas-read-csv-from-url/41880513#41880513)
+* [Export Pandas DataFrame to a CSV File](https://datatofish.com/export-dataframe-to-csv/)
+* [Filter pandas DataFrame by substring critera](https://stackoverflow.com/questions/11350770/filter-pandas-dataframe-by-substring-critera)
+* [Example for query/filter Pandas data frame](https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.query.html?highlight=query)
+* [Another example for query/filter Pandas data frame](https://www.listendata.com/2019/07/how-to-filter-pandas-dataframe.html)
+* [Get parent dir from pathlib.path](https://stackoverflow.com/questions/35490148/how-to-get-folder-name-in-which-given-file-resides-from-pathlib-path)
+
 
 ## python snippets
 One line functions for pdb to save object as a text file using pretty print
