@@ -620,6 +620,7 @@ python3 -m pyidm
 * [link](https://stackoverflow.com/questions/32203610/how-to-integrate-uml-diagrams-into-gitlab-or-github) How to integrate UML diagrams into GitLab or GitHub
 * [link](https://dsaber.com/2016/10/02/a-dramatic-tour-through-pythons-data-visualization-landscape-including-ggplot-and-altair/) A Dramatic Tour through Python’s Data Visualization Landscape (including ggplot and Altair)
 * [Altair](https://altair-viz.github.io/user_guide/data.html)
+* [Plotly Dash](https://dash.plotly.com/)
 
 ## Windows links
 * [ETW/xperf profiling](https://randomascii.wordpress.com/2015/09/24/etw-central/)
