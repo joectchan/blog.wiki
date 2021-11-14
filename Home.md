@@ -287,6 +287,8 @@ setterm -blank force -powerdown 1 -powersave powerdown
 * [chaos c preprocessor library](https://github.com/rofl0r/chaos-pp)
 * [b-tree](https://github.com/tidwall/btree.c)
 * [hashmap](https://github.com/tidwall/hashmap.c)
+* [nanopb](https://jpa.kapsi.fi/nanopb/docs/index.html) Nanopb is an ANSI-C library for encoding and decoding messages in Google’s Protocol Buffers format with minimal requirements for RAM and code space. It is primarily suitable for 32-bit microcontrollers.
+* [libraries for protobuf](https://github.com/protocolbuffers/protobuf/blob/master/docs/third_party.md)
 
 ## Debug
 * [GNU poke](http://www.jemarch.net/poke) Analyze binary file
@@ -369,6 +371,12 @@ The flexible, layered implementation facilitates bar code scanning and decoding 
     if (g_flag.load(std::memory_order_acquire)) {
       DoSomething(g_data1, g_data1, g_data2, g_data3);
 ```
+
+## Go links
+* [Learning Go by examples](https://dev.to/aurelievache/learning-go-by-examples-part-6-create-a-grpc-app-in-go-2ja3) Create a gRPC app in Go
+* [TinyGo](https://github.com/tinygo-org)
+* [TinyGo examples](https://gitlab.com/TitiMoby/tinygo-examples)
+
 
 ## Rust links
 * [Tock OS](https://www.tockos.org)
