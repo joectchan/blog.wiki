@@ -281,7 +281,7 @@ setterm -blank force -powerdown 1 -powersave powerdown
 * [b-tree](https://github.com/tidwall/btree.c)
 * [hashmap](https://github.com/tidwall/hashmap.c)
 
-## Debug tool/library links
+## Debug
 * [GNU poke](http://www.jemarch.net/poke) Analyze binary file
 * [pretty print STL in gdb](https://sourceware.org/gdb/wiki/STLSupport)
 * [Summary of Debugging Tools for Parallel Applications] (http://pramodkumbhar.com/2018/06/summary-of-debugging-tools/)
@@ -304,7 +304,7 @@ with CoreSight and OpenCSD, by Mathieu Poirier
 * [link](https://elixir.bootlin.com/linux/v5.4.47/source/Documentation/devicetree/bindings/arm/coresight.txt)Linux 5.4.47 Documentation/devicetree/bindings/arm/coresight.txt
 * [link](https://community.arm.com/arm-community-blogs/b/tools-software-ides-blog/posts/do-a-coresight-trace-on-linux-without-ds-5) Trace capture/decode with CoreSight driver and Perf on Linux, using arch/arm64/boot/dts/arm/juno-base.dtsi board
 
-## Performance tool/library links
+## Performance
 * [Always-on Profiling for Production Systems](https://0x.tools/)
 * [AwesomePerfCpp](https://github.com/fenbf/AwesomePerfCpp)
 * [Summary of Profiling Tools for Parallel Applications](http://pramodkumbhar.com/2017/04/summary-of-profiling-tools/)
@@ -324,7 +324,11 @@ with CoreSight and OpenCSD, by Mathieu Poirier
 ### IO-Link
 * [IO-Link](https://www.io-link.com/en/)
 
-## C/C++ programming tool/library links
+## ARM
+[Project Cassini](https://www.arm.com/solutions/infrastructure/edge-computing/project-cassini) standards-based hardware, boot loader, embedded linux
+[Simplifying Embedded Linux with SystemReady IR](https://community.arm.com/arm-community-blogs/b/architectures-and-processors-blog/posts/simplifying-embedded-linux-with-systemready-ir)
+
+## C/C++ programming
 * [CBOR](https://cbor.io/)
 * [C++ and Embedded Systems](https://medium.com/@rir_87464/c-and-embedded-systems-part-1-etl-vs-stl-algorithms-3dd761dca6f9)
 * [Bayarea C/C++ User](https://github.com/accuBayArea/Slides/blob/master/README.md)
