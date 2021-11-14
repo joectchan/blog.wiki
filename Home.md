@@ -336,6 +336,12 @@ with CoreSight and OpenCSD, by Mathieu Poirier
 [Simplifying Embedded Linux with SystemReady IR](https://community.arm.com/arm-community-blogs/b/architectures-and-processors-blog/posts/simplifying-embedded-linux-with-systemready-ir)
 
 ## C/C++ programming
+* [ZBar](http://zbar.sourceforge.net/)
+```
+ZBar is an open source software suite for reading bar codes from various sources, such as video streams, image files and raw intensity sensors. It supports many popular symbologies (types of bar codes) including EAN-13/UPC-A, UPC-E, EAN-8, Code 128, Code 39, Interleaved 2 of 5 and QR Code.
+
+The flexible, layered implementation facilitates bar code scanning and decoding for any application: use it stand-alone with the included GUI and command line programs, easily integrate a bar code scanning widget into your Qt, GTK+ or PyGTK GUI application, leverage one of the script or programming interfaces (Python, Perl, C++) ...all the way down to a streamlined C library suitable for embedded use.
+```
 * [CBOR](https://cbor.io/)
 * [Embedded Template Library](https://www.etlcpp.com/) Statically allocated containers
 * [Catch2](https://github.com/catchorg/Catch2) C++ unit testing framework
@@ -639,10 +645,16 @@ python3 -m pyidm
 * [Use yubikey from WSL](https://token2shell.com/howto/using-yubikey-from-windows-subsystem-for-linux-wsl/) I have NOT tested this method!
 
 ## Security
+* [Tails](https://tails.boum.org/index.en.html) Tails is a portable operating system that protects against surveillance and censorship.
+* [Flowcrypt](https://flowcrypt.com/blog/article/2016-12-10-simplest-pgp-for-gmail/) FlowCrypt is the simplest PGP encryption for Gmail
+* [Keybase](https://book.keybase.io/) Keybase is a safe, secure, and private app for everything you do online.
+* [Oversec](https://help.oversec.io/en/encryption-parameters/symmetric-keys/) Overlay encryption over Android apps. Symmetric keys based on passphrase
 * [OpenKeychain](https://www.openkeychain.org/)
+* [Yubikey Guide](https://github.com/drduh/YubiKey-Guide)
 * [Yubikey SSH](https://developers.yubico.com/SSH/)
 * [Generate ssh key for a hadware security key](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent#generating-a-new-ssh-key-for-a-hardware-security-key)
 * [Github Host key](https://github.blog/2021-09-01-improving-git-protocol-security-github/#how-do-i-prepare)
+* [link](https://gist.github.com/artizirk/d09ce3570021b0f65469cb450bee5e29) Switch from OpenSSH ssh-agent to GnuPG as ssh-agent
 
 ## Quantum computing
 * [A practical introduction to quantum computing](https://indico.cern.ch/event/970904/)
