@@ -258,6 +258,7 @@ setterm -blank force -powerdown 1 -powersave powerdown
 
 ## git
 * [git tips](https://opensource.com/article/20/10/advanced-git-tips) Search git for a string. Show file in another branch
+* [Learn Git Branching](https://learngitbranching.js.org)
 
 ## Data structure and Algorithm
 * [Understanding CRC](http://www.sunshine2k.de/articles/coding/crc/understanding_crc.html)
@@ -566,6 +567,7 @@ python3 -m pyidm
 * [Blink an LED using Linux, Zephyr & Greybus via Bluetooth](https://gist.github.com/cfriedt/f2026ed38025b30c67103088e14198d6)
 * This [project](https://www.instructables.com/id/Mini-Oscilloscope/) builds an oscilloscope with STM32F030F4 and ST7735 TFT display
 * This [answer](https://electronics.stackexchange.com/questions/313306/implementing-repeated-start-on-an-stm32-f0-i2c-slave) points out STM32 L4 library example code for using i2c repeated start via HAL API
+* [st-link](https://github.com/stlink-org/stlink) Open source version of the STMicroelectronics STLINK Tools
 * [stlink-trace](https://github.com/obe1line/stlink-trace) c program that uses libusb to connect to stlink-v2 debugger and access ITM trace port.
 * [SWO-Parser](https://github.com/robertlong13/SWO-Parser) Python3 script that talks to OpenOCD to get ITM trace.
 * [QTrace Probe](https://www.pdqlogic.com/) Low cost ETM probe. Client app runs on Windows.
@@ -653,8 +655,8 @@ python3 -m pyidm
 ## Date / Time since 1AD, epoch, etc
 * [link](https://www.epochconverter.com/seconds-days-since-y0)
 
-## Git tutorial
-* [Learn Git Branching](https://learngitbranching.js.org)
+## Quantum computing
+* [A practical introduction to quantum computing](https://indico.cern.ch/event/970904/)
 
 ## Markdown
 * [Markdown table generator](https://www.tablesgenerator.com/markdown_tables)
