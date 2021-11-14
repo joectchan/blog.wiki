@@ -294,6 +294,7 @@ setterm -blank force -powerdown 1 -powersave powerdown
 * [pdf](https://elinux.org/images/b/b3/Hardware_Assisted_Tracing_on_ARM.pdf) Hardware Assisted Tracing on ARM 
 with CoreSight and OpenCSD, by Mathieu Poirier
 * [link](https://thenewstack.io/hardware-tracing-fast-precise-performance-analysis/) Hardware Tracing for Fast and Precise Performance Analysis. Intel and ARM
+* [Linaro OpenCSD lib](https://www.linaro.org/blog/opencsd-operation-use-library/index.html) Decoding CoreSight trace.
 
 
 ## Performance tool/library links
