@@ -584,9 +584,13 @@ python3 -m pyidm
 * [Connecting USB devices to WSL](https://devblogs.microsoft.com/commandline/connecting-usb-devices-to-wsl/)
 * [Use Intel iGPU in WSL for OpenVINO from MS](https://devblogs.microsoft.com/commandline/oneapi-l0-openvino-and-opencl-coming-to-the-windows-subsystem-for-linux-for-intel-gpus/)
 * [Use Intel iGPU in WSL for OpenVINO from Intel](https://www.intel.com/content/www/us/en/artificial-intelligence/harness-the-power-of-intel-igpu-on-your-machine.html)
+
 # Other links
+
 ## Programmer interview 
 * Programmer interview test [link](https://app.codility.com/programmers/)
+* [Levels.fyi](https://www.levels.fyi)
+* [Layoffs.fyi](https://layoffs.fyi/tracker)
 
 ## Financial
 * Credit freeze; Opt out credit increase offer; Annual credit report [Link](https://krebsonsecurity.com/2018/09/credit-freezes-are-free-let-the-ice-age-begin/)
@@ -603,6 +607,9 @@ python3 -m pyidm
 
 ## Date / Time since 1AD, epoch, etc
 * [link](https://www.epochconverter.com/seconds-days-since-y0)
+
+## Git tutorial
+* [Learn Git Branching](https://learngitbranching.js.org)
 
 ## Markdown
 * [Markdown table generator](https://www.tablesgenerator.com/markdown_tables)
