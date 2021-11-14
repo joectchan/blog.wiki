@@ -648,8 +648,9 @@ python3 -m pyidm
 * [Tails](https://tails.boum.org/index.en.html) Tails is a portable operating system that protects against surveillance and censorship.
 * [Flowcrypt](https://flowcrypt.com/blog/article/2016-12-10-simplest-pgp-for-gmail/) FlowCrypt is the simplest PGP encryption for Gmail
 * [Keybase](https://book.keybase.io/) Keybase is a safe, secure, and private app for everything you do online.
-* [Oversec](https://help.oversec.io/en/encryption-parameters/symmetric-keys/) Overlay encryption over Android apps. Symmetric keys based on passphrase
 * [OpenKeychain](https://www.openkeychain.org/)
+* [Oversec](https://help.oversec.io/en/encryption-parameters/symmetric-keys/) Overlay encryption over Android apps. Symmetric keys based on passphrase
+* [pass](https://www.passwordstore.org/) the standard unix password manager
 * [Yubikey Guide](https://github.com/drduh/YubiKey-Guide)
 * [Yubikey SSH](https://developers.yubico.com/SSH/)
 * [Generate ssh key for a hadware security key](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent#generating-a-new-ssh-key-for-a-hardware-security-key)
