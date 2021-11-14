@@ -334,6 +334,7 @@ with CoreSight and OpenCSD, by Mathieu Poirier
 
 ## C/C++ programming
 * [CBOR](https://cbor.io/)
+* [Embedded Template Library](https://www.etlcpp.com/) Statically allocated containers
 * [C++ and Embedded Systems](https://medium.com/@rir_87464/c-and-embedded-systems-part-1-etl-vs-stl-algorithms-3dd761dca6f9)
 * [Bayarea C/C++ User](https://github.com/accuBayArea/Slides/blob/master/README.md)
 * [Floating point number](https://docs.oracle.com/cd/E19957-01/806-3568/ncg_goldberg.html)
