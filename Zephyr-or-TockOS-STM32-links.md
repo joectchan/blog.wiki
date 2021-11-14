@@ -1,4 +1,10 @@
 # Zephyr
+## Twitter channel for Zephyr
+[link](https://twitter.com/zephyriot)
+
+## github Zephyr hal_stm32
+[link](https://github.com/zephyrproject-rtos/hal_stm32)
+
 ## Docker image for Zephyr
 * [This](https://github.com/zephyrproject-rtos/docker-image) seems to be better than the next link.
 
@@ -46,6 +52,7 @@ docker stop my_z_ci
 
 ## Blog post
 * [LittleFs file support for QSPI flash in Zephyr](https://medium.com/home-wireless/implement-littlefs-for-qspi-flash-in-zephyr-37e591f86b48)
+* [Updating device firmware using DFU in Zephyr Project on a FRDM-K64F board](https://hub.mender.io/t/updating-device-firmware-using-dfu-in-zephyr-project-on-a-frdm-k64f-board/1618)
 
 # OpenOCD script for STM32
 * [link] (https://github.com/erwango/openocd-stm32)
