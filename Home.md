@@ -290,6 +290,11 @@ setterm -blank force -powerdown 1 -powersave powerdown
 * Write up about [gdbgui](https://blog.logrocket.com/visual-debugging-using-gdbgui/). It can "monitor the value of certain variables over time on a chart." This is the installation [guide](https://www.gdbgui.com/guides/)
 * [link](https://interrupt.memfault.com/blog/instruction-tracing-mtb-m33) ARM Micro Trace Buffer and gdb python script to interpret buffer data.
 * [link](https://interrupt.memfault.com/blog/cortex-m-fault-debug#registers-prior-to-exception) Debug ARM hard fault
+* [pdf](https://tracingsummit.org/ts/2018/files/Tracingsummit2018-coresight-poulose.pdf) Tracing Summit 2018 Evolution of self-hosted Tracing with ARM CoreSight
+* [pdf](https://elinux.org/images/b/b3/Hardware_Assisted_Tracing_on_ARM.pdf) Hardware Assisted Tracing on ARM 
+with CoreSight and OpenCSD, by Mathieu Poirier
+* [link](https://thenewstack.io/hardware-tracing-fast-precise-performance-analysis/) Hardware Tracing for Fast and Precise Performance Analysis. Intel and ARM
+
 
 ## Performance tool/library links
 * [Always-on Profiling for Production Systems](https://0x.tools/)
