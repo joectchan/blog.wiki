@@ -638,12 +638,19 @@ python3 -m pyidm
 * [Use Intel iGPU in WSL for OpenVINO from Intel](https://www.intel.com/content/www/us/en/artificial-intelligence/harness-the-power-of-intel-igpu-on-your-machine.html)
 * [Use yubikey from WSL](https://token2shell.com/howto/using-yubikey-from-windows-subsystem-for-linux-wsl/) I have NOT tested this method!
 
-# Other links
+## Security
+* [OpenKeychain](https://www.openkeychain.org/)
+* [Yubikey SSH](https://developers.yubico.com/SSH/)
+
+## Quantum computing
+* [A practical introduction to quantum computing](https://indico.cern.ch/event/970904/)
 
 ## Programmer interview 
 * Programmer interview test [link](https://app.codility.com/programmers/)
 * [Levels.fyi](https://www.levels.fyi)
 * [Layoffs.fyi](https://layoffs.fyi/tracker)
+
+# Other links
 
 ## Financial
 * Credit freeze; Opt out credit increase offer; Annual credit report [Link](https://krebsonsecurity.com/2018/09/credit-freezes-are-free-let-the-ice-age-begin/)
@@ -660,9 +667,6 @@ python3 -m pyidm
 
 ## Date / Time since 1AD, epoch, etc
 * [link](https://www.epochconverter.com/seconds-days-since-y0)
-
-## Quantum computing
-* [A practical introduction to quantum computing](https://indico.cern.ch/event/970904/)
 
 ## Markdown
 * [Markdown table generator](https://www.tablesgenerator.com/markdown_tables)
