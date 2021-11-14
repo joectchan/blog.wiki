@@ -430,6 +430,8 @@ try:
 except Exception as e:
     print('Error reading the config file')
 ```
+* [Creating Pandas DataFrames from Lists and Dictionaries ](https://pbpython.com/pandas-list-dict.html)
+
 ## python snippets
 One line functions for pdb to save object as a text file using pretty print
 ```
