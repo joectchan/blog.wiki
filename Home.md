@@ -295,6 +295,7 @@ setterm -blank force -powerdown 1 -powersave powerdown
 with CoreSight and OpenCSD, by Mathieu Poirier
 * [link](https://thenewstack.io/hardware-tracing-fast-precise-performance-analysis/) Hardware Tracing for Fast and Precise Performance Analysis. Intel and ARM
 * [Linaro OpenCSD lib](https://www.linaro.org/blog/opencsd-operation-use-library/index.html) Decoding CoreSight trace.
+* [pdf](https://ctpd.dorsal.polymtl.ca/system/files/Adrien_Verg%C3%A9-Hardware-Assisted_Software_Event_Tracing-2014.pdf) 2014 Hardware-Assisted Software Event Tracing, performance
 
 
 ## Performance tool/library links
