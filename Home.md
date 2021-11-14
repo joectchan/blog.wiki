@@ -75,7 +75,7 @@ Besides the warnings that I ended up supressing with rkhunter.conf.local, it gav
 
 PermitRootLogin=no
 ```
-I nevet need to config clamav. I just run it by `clamscan -r -i`
+I never need to config clamav. I just run it by `clamscan -r -i`
 
 I setup cron job to run clamav and rkhunter daily. `sudo crontab -e`
 ```
@@ -84,6 +84,8 @@ I setup cron job to run clamav and rkhunter daily. `sudo crontab -e`
 6 0 * * * /usr/bin/clamscan -r -i /home 2>&1 | mail -s "Report of My Laptop: clamscan /home" <your email>
 ```
 I know rkhunter scan is pretty fast. I don't use root account for anything so clamscan /root should be fast. I estimate they take 3 minutes each. Scan /home takes a long time...
+* [Config clam](https://www.howtoforge.com/tutorial/configure-clamav-to-scan-and-notify-virus-and-malware/) This is a much more elaborated configuration of clamav
+
 ## arandr
 I have two monitors at work. I use arandr to config their rotation and placement setting. This is very useful when I am not setting up a headless Ubuntu.
 ```
