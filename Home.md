@@ -641,6 +641,8 @@ python3 -m pyidm
 ## Security
 * [OpenKeychain](https://www.openkeychain.org/)
 * [Yubikey SSH](https://developers.yubico.com/SSH/)
+* [Generate ssh key for a hadware security key](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent#generating-a-new-ssh-key-for-a-hardware-security-key)
+* [Github Host key](https://github.blog/2021-09-01-improving-git-protocol-security-github/#how-do-i-prepare)
 
 ## Quantum computing
 * [A practical introduction to quantum computing](https://indico.cern.ch/event/970904/)
