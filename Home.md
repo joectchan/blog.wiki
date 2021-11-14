@@ -294,6 +294,7 @@ setterm -blank force -powerdown 1 -powersave powerdown
 * [pdf](https://elinux.org/images/b/b3/Hardware_Assisted_Tracing_on_ARM.pdf) Hardware Assisted Tracing on ARM 
 with CoreSight and OpenCSD, by Mathieu Poirier
 * [link](https://thenewstack.io/hardware-tracing-fast-precise-performance-analysis/) Hardware Tracing for Fast and Precise Performance Analysis. Intel and ARM
+* [link](https://www.asset-intertech.com/resources/eresources/category/software-debug/) Intel CPU tracing tool vendor books.
 * [Linaro OpenCSD lib](https://www.linaro.org/blog/opencsd-operation-use-library/index.html) Decoding CoreSight trace.
 * [pdf](https://ctpd.dorsal.polymtl.ca/system/files/Adrien_Verg%C3%A9-Hardware-Assisted_Software_Event_Tracing-2014.pdf) 2014 Hardware-Assisted Software Event Tracing, performance
 * [link](https://resources.mipi.org/blog/good-news-for-debug-and-test-developers-mipi-sys-t-is-now-part-of-linux#) MIPI System Software - Trace (MIPI SyS-TSM) is a common data format for transmitting software trace and debug information between a test system and a device, such as a system-on-chip (SoC) or platform.
