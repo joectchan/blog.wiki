@@ -300,6 +300,7 @@ with CoreSight and OpenCSD, by Mathieu Poirier
 * [pdf](https://ctpd.dorsal.polymtl.ca/system/files/Adrien_Verg%C3%A9-Hardware-Assisted_Software_Event_Tracing-2014.pdf) 2014 Hardware-Assisted Software Event Tracing, performance
 * [link](https://resources.mipi.org/blog/good-news-for-debug-and-test-developers-mipi-sys-t-is-now-part-of-linux#) MIPI System Software - Trace (MIPI SyS-TSM) is a common data format for transmitting software trace and debug information between a test system and a device, such as a system-on-chip (SoC) or platform.
 * [link](https://www.linaro.org/blog/stm-and-its-usage/) 2016 Linaro blog. System Trace Module (STM) and its usage. Has link to a sample dtsi file for Spreadtrum’s SC9836
+* [link](https://community.arm.com/arm-community-blogs/b/tools-software-ides-blog/posts/do-a-coresight-trace-on-linux-without-ds-5) Trace capture/decode with CoreSight driver and Perf on Linux, using arch/arm64/boot/dts/arm/juno-base.dtsi board
 
 ## Performance tool/library links
 * [Always-on Profiling for Production Systems](https://0x.tools/)
