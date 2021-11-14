@@ -380,6 +380,9 @@ with CoreSight and OpenCSD, by Mathieu Poirier
 * [CXX](https://cxx.rs/index.html) This library provides a safe mechanism for calling C++ code from Rust and Rust code from C++
 
 ## Python links
+* [Python 3 standard library](https://pymotw.com/3/)
+*[cmd](https://pymotw.com/2/cmd/) Create line-oriented command processors
+*[prompt_toolkit](https://python-prompt-toolkit.readthedocs.io/en/master/pages/gallery.html) prompt_toolkit is a library for building powerful interactive command line and terminal applications
 * [Modern Python Developer's Toolkit](https://pycon.switowski.com/99-summary/)
 * [pipx and visidata](https://www.visidata.org/install/)
 >```
