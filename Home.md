@@ -589,6 +589,7 @@ python3 -m pyidm
 * [Connecting USB devices to WSL](https://devblogs.microsoft.com/commandline/connecting-usb-devices-to-wsl/)
 * [Use Intel iGPU in WSL for OpenVINO from MS](https://devblogs.microsoft.com/commandline/oneapi-l0-openvino-and-opencl-coming-to-the-windows-subsystem-for-linux-for-intel-gpus/)
 * [Use Intel iGPU in WSL for OpenVINO from Intel](https://www.intel.com/content/www/us/en/artificial-intelligence/harness-the-power-of-intel-igpu-on-your-machine.html)
+* [Use yubikey from WSL](https://token2shell.com/howto/using-yubikey-from-windows-subsystem-for-linux-wsl/) I have NOT tested this method!
 
 # Other links
 
