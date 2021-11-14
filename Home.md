@@ -7,6 +7,10 @@
 
 # Time Series Data Science Class at Santa Clara Adult Education
 Attended a class taught by [Dan Bikle](https://github.com/danbikle) four years ago. [website](http://tsds4.herokuapp.com/)
+
+# 2 day workshop - Deep Learning for NLP with PyTorch 
+[AICamp](https://www.aicamp.ai)
+
 # Ubuntu PC
 I have one monitor attached to my Windows laptop. My development are all done on a NUC x86 running Ubuntu. I keep it headless and use RDP from Windows to access Gnome desktop. I also setup VNC access to this Gnome desktop, so that I can choose either RDP or VNC.
 
