@@ -329,8 +329,23 @@ with CoreSight and OpenCSD, by Mathieu Poirier
 * [Bayarea C/C++ User](https://github.com/accuBayArea/Slides/blob/master/README.md)
 * [Floating point number](https://docs.oracle.com/cd/E19957-01/806-3568/ncg_goldberg.html)
 * [C++ Core Guidlines](https://github.com/isocpp/CppCoreGuidelines/blob/master/CppCoreGuidelines.md)
-* [GSL](https://github.com/microsoft/GSL)Guidelines Support Library
+* [Guidelines Support Library](https://github.com/microsoft/GSL) 
 * [An Improved Thread with C++20](http://modernescpp.com/index.php/an-improved-thread-with-c-20)
+* [link](https://randomascii.wordpress.com/2020/11/29/arm-and-lock-free-programming/#more-3634) ARM and Lock-Free Programming. 
+```
+    // Producer thread:
+    Data_t g_data1, g_data2, g_data3;
+    std::atomic<bool> g_flag
+
+    g_data1 = calc1();
+    g_data2 = calc2();
+    g_data3 = calc3();
+    g_flag.store(true, std::memory_order_release);
+
+    // Consumer thread:
+    if (g_flag.load(std::memory_order_acquire)) {
+      DoSomething(g_data1, g_data1, g_data2, g_data3);
+```
 
 ## Rust links
 * [Tock OS](https://www.tockos.org)
@@ -589,6 +604,7 @@ python3 -m pyidm
 * [link](https://stackoverflow.com/questions/32203610/how-to-integrate-uml-diagrams-into-gitlab-or-github) How to integrate UML diagrams into GitLab or GitHub
 
 ## Windows links
+* [ETW/xperf profiling](https://randomascii.wordpress.com/2015/09/24/etw-central/)
 * [Windows hdd as VM](https://opensource.com/article/21/1/virtualbox-windows-linux) Configured a VirtualBox VM to use a physical Windows drive on my Linux workstation
 ### WSL2 links
 * [WSL documentation](https://docs.microsoft.com/en-us/windows/wsl/) I used their tutorial to install sqlite3 and DirectML
