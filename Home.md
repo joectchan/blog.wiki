@@ -272,6 +272,14 @@ setterm -blank force -powerdown 1 -powersave powerdown
 * [Understanding CRC](http://www.sunshine2k.de/articles/coding/crc/understanding_crc.html)
 * [Pdf of a paper on CRC Polynomial Selection For Embedded Networks](http://users.ece.cmu.edu/~koopman/roses/dsn04/koopman04_crc_poly_embedded.pdf)
 * [Interval tree](https://en.wikipedia.org/wiki/Interval_tree)
+* [log-structured merge-tree](https://en.wikipedia.org/wiki/Log-structured_merge-tree)
+* [Parallel Hashmap](https://greg7mdp.github.io/parallel-hashmap/)
+* [Parallel Hashmap code](https://github.com/greg7mdp/parallel-hashmap)
+* [video](https://youtu.be/ncHmEUmJZf4) CppCon 2017: Matt Kulukundis “Designing a Fast, Efficient, Cache-friendly Hash Table, Step by Step”
+* [video](https://www.youtube.com/watch?v=JZE3_0qvrMg) CppCon 2019: Matt Kulukundis
+* [video](https://www.youtube.com/watch?v=lkgszkPnV8g) CppCon 2017: Louis Brandy "Curiously Recurring C++ Bugs"
+* [Abseil SwissTable](https://abseil.io/about/design/swisstables)
+* [Abseil Hash](https://abseil.io/docs/cpp/guides/hash)
 
 ## C links
 * [ThreadSanitizer](https://static.googleusercontent.com/media/research.google.com/en//pubs/archive/35604.pdf)
@@ -629,6 +637,10 @@ python3 -m pyidm
 
 ## Embedded software links
 * [buildroot example](https://habr.com/en/post/500122/) Buildroot adding new package example
+* [How to cross-compile for embedded with CMake like a champ](https://kubasejdak.com/how-to-cross-compile-for-embedded-with-cmake-like-a-champ)
+* [Better Firmware with LLVM/Clang](https://interrupt.memfault.com/blog/arm-cortexm-with-llvm-clang)
+* [LLVM Embedded Toolchain for Arm](https://github.com/ARM-software/LLVM-embedded-toolchain-for-Arm)
+* [GNU Toolchain for the Cortex-A Family](https://developer.arm.com/tools-and-software/open-source-software/developer-tools/gnu-toolchain/gnu-a/downloads)
 
 ## Hardware links
 * [Backblaze Hard Drive Stats Q1 2020](https://www.backblaze.com/blog/backblaze-hard-drive-stats-q1-2020/)
@@ -686,16 +698,6 @@ python3 -m pyidm
 
 ## Quantum computing
 * [A practical introduction to quantum computing](https://indico.cern.ch/event/970904/)
-
-## Algorithm / Data structure
-* [log-structured merge-tree](https://en.wikipedia.org/wiki/Log-structured_merge-tree)
-* [Parallel Hashmap](https://greg7mdp.github.io/parallel-hashmap/)
-* [Parallel Hashmap code](https://github.com/greg7mdp/parallel-hashmap)
-* [video](https://youtu.be/ncHmEUmJZf4) CppCon 2017: Matt Kulukundis “Designing a Fast, Efficient, Cache-friendly Hash Table, Step by Step”
-* [video](https://www.youtube.com/watch?v=JZE3_0qvrMg) CppCon 2019: Matt Kulukundis
-* [video](https://www.youtube.com/watch?v=lkgszkPnV8g) CppCon 2017: Louis Brandy "Curiously Recurring C++ Bugs"
-* [Abseil SwissTable](https://abseil.io/about/design/swisstables)
-* [Abseil Hash](https://abseil.io/docs/cpp/guides/hash)
 
 ## Programmer interview 
 * Programmer interview test [link](https://app.codility.com/programmers/)
