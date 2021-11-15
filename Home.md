@@ -9,7 +9,13 @@
 Attended a class taught by [Dan Bikle](https://github.com/danbikle) four years ago. [website](http://tsds4.herokuapp.com/)
 
 # 2 day workshop - Deep Learning for NLP with PyTorch 
-[AICamp](https://www.aicamp.ai)
+* [AICamp](https://www.aicamp.ai)
+* [Learning NLP](https://github.com/yasheshshroff/NLPworkshop)
+* [Natural Language Processing with PyTorch](https://github.com/ravi-ilango/aicamp-mar-2021)
+* [Scattertext](https://github.com/JasonKessler/scattertext)
+* [scikit-learn](https://scikit-learn.org/stable/index.html)
+* [spaCy](https://spacy.io/)
+* [Understand LSTM](https://colah.github.io/posts/2015-08-Understanding-LSTMs/)
 
 # Ubuntu PC
 I have one monitor attached to my Windows laptop. My development are all done on a NUC x86 running Ubuntu. I keep it headless and use RDP from Windows to access Gnome desktop. I also setup VNC access to this Gnome desktop, so that I can choose either RDP or VNC.
@@ -680,6 +686,11 @@ python3 -m pyidm
 
 ## Quantum computing
 * [A practical introduction to quantum computing](https://indico.cern.ch/event/970904/)
+
+## Algorithm / Data structure
+* [log-structured merge-tree](https://en.wikipedia.org/wiki/Log-structured_merge-tree)
+* [Parallel Hashmap](https://greg7mdp.github.io/parallel-hashmap/)
+* [Parallel Hashmap code](https://github.com/greg7mdp/parallel-hashmap)
 
 ## Programmer interview 
 * Programmer interview test [link](https://app.codility.com/programmers/)
