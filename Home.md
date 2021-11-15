@@ -367,6 +367,8 @@ The flexible, layered implementation facilitates bar code scanning and decoding 
 * [C++ and Embedded Systems](https://medium.com/@rir_87464/c-and-embedded-systems-part-1-etl-vs-stl-algorithms-3dd761dca6f9)
 * [Bayarea C/C++ User](https://github.com/accuBayArea/Slides/blob/master/README.md)
 * [Floating point number](https://docs.oracle.com/cd/E19957-01/806-3568/ncg_goldberg.html)
+* [Why would I ever use push_back instead of emplace_back?](https://stackoverflow.com/questions/10890653/why-would-i-ever-use-push-back-instead-of-emplace-back/36919571#36919571)
+* [emplace_back](https://stackoverflow.com/questions/4303513/push-back-vs-emplace-back)
 * [C++ Core Guidlines](https://github.com/isocpp/CppCoreGuidelines/blob/master/CppCoreGuidelines.md)
 * [Guidelines Support Library](https://github.com/microsoft/GSL) 
 * [An Improved Thread with C++20](http://modernescpp.com/index.php/an-improved-thread-with-c-20)
