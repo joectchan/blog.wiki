@@ -691,6 +691,11 @@ python3 -m pyidm
 * [log-structured merge-tree](https://en.wikipedia.org/wiki/Log-structured_merge-tree)
 * [Parallel Hashmap](https://greg7mdp.github.io/parallel-hashmap/)
 * [Parallel Hashmap code](https://github.com/greg7mdp/parallel-hashmap)
+* [video](https://youtu.be/ncHmEUmJZf4) CppCon 2017: Matt Kulukundis “Designing a Fast, Efficient, Cache-friendly Hash Table, Step by Step”
+* [video](https://www.youtube.com/watch?v=JZE3_0qvrMg) CppCon 2019: Matt Kulukundis
+* [video](https://www.youtube.com/watch?v=lkgszkPnV8g) CppCon 2017: Louis Brandy "Curiously Recurring C++ Bugs"
+* [Abseil SwissTable](https://abseil.io/about/design/swisstables)
+* [Abseil Hash](https://abseil.io/docs/cpp/guides/hash)
 
 ## Programmer interview 
 * Programmer interview test [link](https://app.codility.com/programmers/)
