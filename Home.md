@@ -388,7 +388,7 @@ The flexible, layered implementation facilitates bar code scanning and decoding 
       DoSomething(g_data1, g_data1, g_data2, g_data3);
 ```
 
-## Go links
+## Golang links
 * [Learning Go by examples](https://dev.to/aurelievache/learning-go-by-examples-part-6-create-a-grpc-app-in-go-2ja3) Create a gRPC app in Go
 * [TinyGo](https://github.com/tinygo-org)
 * [TinyGo examples](https://gitlab.com/TitiMoby/tinygo-examples)
@@ -512,9 +512,15 @@ ps hax -o rss,user | awk '{a[$2]+=$1;}END{for(i in a)print i" "int(a[i]/1024+0.5
 ```
 * [link](https://opensource.com/article/19/10/programming-bash-logical-operators-shell-expansions) logical op and shell expansion
 * [link](https://saveriomiroddi.github.io/Shell-scripting-adventures-introduction/) Shell scripting. awk perl array whiptail
-*[link](https://github.com/pageauc/FileBrowser) File browser using bash and whiptail
+* [link](https://github.com/pageauc/FileBrowser) File browser using bash and whiptail
 * [link](https://github.com/l3laze/sind) Pure bash script for user to build a menu for user to select
 * [link](https://stackoverflow.com/questions/19482123/extract-part-of-a-string-using-bash-cut-split) Bash cut part of a string
+
+## gRPC links
+* [gRPC-web](https://torq.io/blog/grpc-web-using-grpc-in-your-front-end-application/)
+* [Learning Go by examples gRPC](https://dev.to/aurelievache/learning-go-by-examples-part-6-create-a-grpc-app-in-go-2ja3) Create a gRPC app in Go
+* [microservices with grpc](https://realpython.com/python-microservices-grpc/)
+
 
 ## Linux links
 * [rsyslog](https://www.tecmint.com/install-rsyslog-centralized-logging-in-centos-ubuntu/) Setup remote syslog
