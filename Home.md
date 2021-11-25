@@ -413,8 +413,8 @@ The flexible, layered implementation facilitates bar code scanning and decoding 
 
 ## Python links
 * [Python 3 standard library](https://pymotw.com/3/)
-*[cmd](https://pymotw.com/2/cmd/) Create line-oriented command processors
-*[prompt_toolkit](https://python-prompt-toolkit.readthedocs.io/en/master/pages/gallery.html) prompt_toolkit is a library for building powerful interactive command line and terminal applications
+* [cmd](https://pymotw.com/2/cmd/) Create line-oriented command processors
+* [prompt_toolkit](https://python-prompt-toolkit.readthedocs.io/en/master/pages/gallery.html) prompt_toolkit is a library for building powerful interactive command line and terminal applications
 * [Modern Python Developer's Toolkit](https://pycon.switowski.com/99-summary/)
 * [pipx and visidata](https://www.visidata.org/install/)
 >```
