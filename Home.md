@@ -283,7 +283,7 @@ setterm -blank force -powerdown 1 -powersave powerdown
 
 ## C links
 * [ThreadSanitizer](https://static.googleusercontent.com/media/research.google.com/en//pubs/archive/35604.pdf)
-* [linker](https://lwn.net/Articles/276782/)20 part linker essay
+* [linker](https://lwn.net/Articles/276782/) 20 part linker essay
 * [kcachegrind](https://kcachegrind.github.io/html/Home.html) Call graph viewer
 * [Remake](http://bashdb.sourceforge.net/remake/remake.html/index.html) Make debugger
 * [Cross compile with LLVM/Clang](https://interrupt.memfault.com/blog/arm-cortexm-with-llvm-clang)
@@ -386,6 +386,230 @@ The flexible, layered implementation facilitates bar code scanning and decoding 
     // Consumer thread:
     if (g_flag.load(std::memory_order_acquire)) {
       DoSomething(g_data1, g_data1, g_data2, g_data3);
+```
+* My own c++ example code showing the result of troubleshooting class member definition of a template class and using std::move() to pass functor into std::thread(). Execute online with [Coliru](https://coliru.stacked-crooked.com/)
+```
+#include <iostream>
+#include <utility>
+#include <thread>
+#include <chrono>
+#include <memory>
+#include <syncstream>
+
+// TODO: Reference additional headers your program requires here.
+
+/*
+Example 1: If a functor has data member of the type std::unique_ptr, then
+            passing functor object to std::thread() REQUIRES
+            either      std::move(functor object) in order to invoke the default move constructor
+            or          define your copy constructor explicitly
+*/
+struct Vec3
+{
+    int x, y, z;
+ 
+    // following constructor is no longer needed since C++20
+    Vec3(int x = 0, int y = 0, int z = 0) noexcept : x(x), y(y), z(z) { }
+ 
+    friend std::ostream& operator<<(std::ostream& os, const Vec3& v) {
+        return os << "{ x=" << v.x << ", y=" << v.y << ", z=" << v.z << " }";
+    }
+};
+
+class foo
+{
+public:
+    foo() { std::cout << "foo()" << " count: " << ++count << " n: " << n << '\n'; };
+#if 1
+    // This functor class does not have a unique_ptr as a data member.
+    // We can pass it into thread by using:
+    //      std::thread(foo)
+    // without writing our custom copy constructor. Default copy constructor works.
+    // You can change the #if to zero to try that.
+    foo(const foo& org) : n(org.n) { std::cout << "foo(const foo&)" << " count: " << ++count << " n: " << n << '\n'; };
+    foo(foo&& org) : n(std::exchange(org.n, 0)) { std::cout << "foo(foo&&)" << " count: " << count << " n: " << n << '\n'; };
+#else
+    foo(const foo&) = default;
+    foo(foo&&) = default;
+#endif    
+    
+    void operator()()
+    {
+        std::osyncstream synced_out(std::cout);
+        v1 = Vec3{3,4,5};
+        for (int i = 0; i < 5; ++i) {
+            synced_out << "Thread foo executing\n";
+            ++n;
+            std::this_thread::sleep_for(std::chrono::milliseconds(10));
+        }
+        synced_out << "Vec3{3,4,5}: " << v1 << " n: " << n << '\n';        
+    }
+    
+    int n = 10;
+    static int count;
+    
+private:
+    Vec3 v1;
+    
+};
+
+
+ 
+class baz
+{
+public:
+    baz() {std::cout << "baz()" << " count: " << ++count << " n: " << n << '\n'; };
+#if 1
+    // This functor class has a unique_ptr as a data member.
+    // We can pass it into thread by:
+    //      std::thread(std::move(baz))
+    // Default move constructor works.
+    //
+    // Or write and a custom copy constructor that copy everything except the unique_ptr.
+    // Then we can continue to use the syntax
+    //      std::thread(baz)
+    baz(const baz& org) : n(org.n) { std::cout << "baz(const baz&)" << " count: " << ++count << " n: " << n << '\n'; };
+    baz(baz&& org) : n(std::exchange(org.n, 0)), v2(std::move(org.v2)) { std::cout << "baz(baz&&)" << " count: " << count << " n: " << n << '\n'; };
+#else
+    baz(const baz&) = default;
+    baz(baz&&) = default;
+#endif    
+    
+    void operator()()
+    {
+        std::osyncstream synced_out(std::cout);
+        std::unique_ptr<Vec3> v2 = std::make_unique<Vec3>(0,1,2);
+        for (int i = 0; i < 5; ++i) {
+            synced_out << "Thread baz executing\n";
+            ++n;
+            std::this_thread::sleep_for(std::chrono::milliseconds(10));
+        }
+        synced_out << "make_unique<Vec3>(0,1,2): " << *v2 << " n: " << n << '\n';        
+    }
+    
+    int n = 20;
+    static int count;
+    
+private:
+    std::unique_ptr<Vec3> v2 = nullptr;
+    
+};
+
+int foo::count = 0;
+int baz::count = 0;
+
+/*
+Please read main() to understand the point made by example 1. Try uncommenting thread 4 code.
+*/
+
+
+/*
+Example 2: Class data member of a template class can only be defined with an initializer.
+            Without an initializer, that statement is only a declaration statement.
+*/
+
+namespace grpc {
+class Channel {
+public:
+    Channel(const std::string& target) { std::clog << "Channel to " + target + " | class data member, implicit_init_ptr: " << implicit_init_ptr << '\n'; };
+private:
+    static int* implicit_init_ptr;
+};
+
+int global_integer = 42;
+
+#if 1
+// Non-template class can define class data member by implicit initialization
+int* Channel::implicit_init_ptr;
+#else
+// Non-template class can also define class data member with explicit initialization
+int* Channel::implicit_init_ptr = &global_integer;
+#endif
+
+std::shared_ptr<Channel> CreateChannel(const std::string& target) {
+    return std::make_shared<Channel>(target);
+};
+
+} // namespace grpc
+
+namespace ws {
+    class Op {
+    public:
+        Op() { std::clog << "Op()\n"; };
+    };
+
+    class Api {
+    public:
+        Api() { std::clog << "Api()\n"; };
+    };
+} // namespace ws
+
+template <typename T>
+class WebServiceGrpcClient {
+public:
+    static void ini_channel(const std::string& host) {
+		WebServiceGrpcClient<T>::channel_ =
+			::grpc::CreateChannel(host);
+    };
+
+private:
+    // All stubs (threads) share a single channel to hwmond.
+    static std::shared_ptr<::grpc::Channel> channel_;
+};
+
+#if 0
+// Template class can NOT define class data member by implicit initialization. These lines will be treated as declarations. Compilation will fail.
+//
+// main.cpp:(.text.startup+0x5b): undefined reference to `WebServiceGrpcClient<ws::Op>::channel_'
+// main.cpp:(.text.startup+0x159): undefined reference to `WebServiceGrpcClient<ws::Api>::channel_'
+//
+template <>
+std::shared_ptr<::grpc::Channel> WebServiceGrpcClient<::ws::Op>::channel_;
+template <>
+std::shared_ptr<::grpc::Channel> WebServiceGrpcClient<::ws::Api>::channel_;
+#else
+// Template class MUST define class data member with explicit initialization. These lines can compile and run
+template <>
+std::shared_ptr<::grpc::Channel> WebServiceGrpcClient<::ws::Op>::channel_ = nullptr;
+template <>
+std::shared_ptr<::grpc::Channel> WebServiceGrpcClient<::ws::Api>::channel_ = nullptr;
+
+#endif
+
+/*
+End of example 2
+*/
+
+int main()
+{
+	WebServiceGrpcClient<::ws::Op>::ini_channel("op.web.service.com");
+	WebServiceGrpcClient<::ws::Api>::ini_channel("api.web.service.api");
+
+    int n = 0;
+    foo f;
+    baz b1;
+    baz b2;
+    
+    f.n = 100;
+    b1.n = 30;
+    b2.n = 40;
+    
+    std::thread t1(std::move(f)); //  Default move constructor does not destory f.n. Our custom move constructor use std::exchange() and destory f.n after move.
+    std::thread t2(f); //  Use f after std::move() is bad! Doing this just to observe the behavioral difference between the default and our custom  move constructor
+    std::thread t3(std::move(b1)); //  //  Default move constructor does not destory b1.n. Our custom move constructor use std::exchange() and destory b1.n after move.
+    std::thread t4(b2); // Compilation error when using the default copy constructor. Unique pointer has no copy constructor. Our custom copy constructor deliberately skips the unique pointer and that make this line work again.
+    t1.join();
+    t2.join();
+    t3.join();
+    t4.join();
+    
+    std::cout << "Final value of n is " << n << '\n';
+    std::cout << "Final value of f.n (foo::n) is " << f.n << '\n';      //  Use after std::move() is bad! Doing this for educational purpose.
+    std::cout << "Final value of b1.n (baz::n) is " << b1.n << '\n';      //  Use after std::move() is bad! Doing this for educational purpose.
+    std::cout << "Final value of b2.n (baz::n) is " << b2.n << '\n';
+
+  return 0;
+}
 ```
 
 ## Golang links
