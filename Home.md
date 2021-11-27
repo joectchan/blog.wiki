@@ -611,12 +611,18 @@ int main()
   return 0;
 }
 ```
+## Online C++ compiler
+* [Coliru](https://coliru.stacked-crooked.com/)
+* [Compiler Explorer](https://github.com/compiler-explorer/compiler-explorer)
+* [C++ Insights](https://github.com/andreasfertig/cppinsights)
+
+## C++ IDE
+* [Cevelop](https://www.cevelop.com/)
 
 ## Golang links
 * [Learning Go by examples](https://dev.to/aurelievache/learning-go-by-examples-part-6-create-a-grpc-app-in-go-2ja3) Create a gRPC app in Go
 * [TinyGo](https://github.com/tinygo-org)
 * [TinyGo examples](https://gitlab.com/TitiMoby/tinygo-examples)
-
 
 ## Rust links
 * [Tock OS](https://www.tockos.org)
@@ -741,7 +747,8 @@ ps hax -o rss,user | awk '{a[$2]+=$1;}END{for(i in a)print i" "int(a[i]/1024+0.5
 * [link](https://stackoverflow.com/questions/19482123/extract-part-of-a-string-using-bash-cut-split) Bash cut part of a string
 
 ## gRPC links
-* [gRPC-web](https://torq.io/blog/grpc-web-using-grpc-in-your-front-end-application/)
+* [gRPC-web](https://torq.io/blog/grpc-web-using-grpc-in-your-front-end-application/) A JavaScript implementation of gRPC for browser clients.
+* [Envoy](https://www.cncf.io/projects/envoy/) Cloud-native high-performance edge/middle/service proxy
 * [Learning Go by examples gRPC](https://dev.to/aurelievache/learning-go-by-examples-part-6-create-a-grpc-app-in-go-2ja3) Create a gRPC app in Go
 * [microservices with grpc](https://realpython.com/python-microservices-grpc/)
 
