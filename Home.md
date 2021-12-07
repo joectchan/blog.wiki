@@ -920,6 +920,7 @@ python3 -m pyidm
 * [ETW/xperf profiling](https://randomascii.wordpress.com/2015/09/24/etw-central/)
 * [Windows hdd as VM](https://opensource.com/article/21/1/virtualbox-windows-linux) Configured a VirtualBox VM to use a physical Windows drive on my Linux workstation
 ### WSL2 links
+* [/etc/wsl.conf](https://github.com/microsoft/WSL/issues/4234) Windows path mixing with linux path caused a lot of troubles for me. Need to disable windows path inside linux. Another [link](https://devblogs.microsoft.com/commandline/automatically-configuring-wsl/) to a description of what wsl.conf contains.
 * [WSL documentation](https://docs.microsoft.com/en-us/windows/wsl/) I used their tutorial to install sqlite3 and DirectML
 * [Miniconda](https://docs.conda.io/en/latest/miniconda.html) The instructions for DirectML setup include setting up development environment using miniconda.
 * [Connecting USB devices to WSL](https://devblogs.microsoft.com/commandline/connecting-usb-devices-to-wsl/)
