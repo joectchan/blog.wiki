@@ -866,6 +866,7 @@ python3 -m pyidm
 * [UrJTAG](https://sourceforge.net/projects/urjtag/)
 * [Versaloon](https://github.com/zoobab/versaloon)JTAG Versaloon firmware for the STM32 Bluepill board
 * [ThreadX](https://blog.st.com/azure-rtos/) ThreadX is now AzureRTOS
+* [Visual Studio 2022 + AzureRTOS](https://devblogs.microsoft.com/cppblog/visual-studio-embedded-development/)
 * [Unison RTOS](https://blog.st.com/unison-rtos-stm32-rowebots/) Unison RTOS
 
 ## AI links
