@@ -267,6 +267,7 @@ setterm -blank force -powerdown 1 -powersave powerdown
 ## git
 * [git tips](https://opensource.com/article/20/10/advanced-git-tips) Search git for a string. Show file in another branch
 * [Learn Git Branching](https://learngitbranching.js.org)
+* [Read json file from a private github repo](https://gist.github.com/porthunt/b994154c054deeab7ab4073273aa75bc)
 
 ## Data structure and Algorithm
 * [Understanding CRC](http://www.sunshine2k.de/articles/coding/crc/understanding_crc.html)
@@ -436,20 +437,20 @@ public:
     void operator()()
     {
         std::osyncstream synced_out(std::cout);
-        v1 = Vec3{3,4,5};
+        v1_ = Vec3{3,4,5};
         for (int i = 0; i < 5; ++i) {
             synced_out << "Thread foo executing\n";
             ++n;
             std::this_thread::sleep_for(std::chrono::milliseconds(10));
         }
-        synced_out << "Vec3{3,4,5}: " << v1 << " n: " << n << '\n';        
+        synced_out << "Vec3{3,4,5}: " << v1_ << " n: " << n << '\n';        
     }
     
     int n = 10;
     static int count;
     
 private:
-    Vec3 v1;
+    Vec3 v1_;
     
 };
 
@@ -469,7 +470,7 @@ public:
     // Then we can continue to use the syntax
     //      std::thread(baz)
     baz(const baz& org) : n(org.n) { std::cout << "baz(const baz&)" << " count: " << ++count << " n: " << n << '\n'; };
-    baz(baz&& org) : n(std::exchange(org.n, 0)), v2(std::move(org.v2)) { std::cout << "baz(baz&&)" << " count: " << count << " n: " << n << '\n'; };
+    baz(baz&& org) : n(std::exchange(org.n, 0)), v2_(std::move(org.v2_)) { std::cout << "baz(baz&&)" << " count: " << count << " n: " << n << '\n'; };
 #else
     baz(const baz&) = default;
     baz(baz&&) = default;
@@ -478,20 +479,20 @@ public:
     void operator()()
     {
         std::osyncstream synced_out(std::cout);
-        std::unique_ptr<Vec3> v2 = std::make_unique<Vec3>(0,1,2);
+        v2_ = std::make_unique<Vec3>(0,1,2);
         for (int i = 0; i < 5; ++i) {
             synced_out << "Thread baz executing\n";
             ++n;
             std::this_thread::sleep_for(std::chrono::milliseconds(10));
         }
-        synced_out << "make_unique<Vec3>(0,1,2): " << *v2 << " n: " << n << '\n';        
+        synced_out << "make_unique<Vec3>(0,1,2): " << *v2_ << " n: " << n << '\n';        
     }
     
     int n = 20;
     static int count;
     
 private:
-    std::unique_ptr<Vec3> v2 = nullptr;
+    std::unique_ptr<Vec3> v2_ = nullptr;
     
 };
 
