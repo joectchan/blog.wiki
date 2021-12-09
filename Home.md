@@ -363,6 +363,7 @@ ZBar is an open source software suite for reading bar codes from various sources
 
 The flexible, layered implementation facilitates bar code scanning and decoding for any application: use it stand-alone with the included GUI and command line programs, easily integrate a bar code scanning widget into your Qt, GTK+ or PyGTK GUI application, leverage one of the script or programming interfaces (Python, Perl, C++) ...all the way down to a streamlined C library suitable for embedded use.
 ```
+* [Kompex SQLite Wrapper for C++](sqlitewrapper.kompex-online.com)
 * [CBOR](https://cbor.io/)
 * [Embedded Template Library](https://www.etlcpp.com/) Statically allocated containers
 * [Catch2](https://github.com/catchorg/Catch2) C++ unit testing framework
