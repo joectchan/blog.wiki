@@ -327,6 +327,7 @@ with CoreSight and OpenCSD, by Mathieu Poirier
 * [link](https://www.linaro.org/blog/stm-and-its-usage/) 2016 Linaro blog. System Trace Module (STM) and its usage. Has link to a sample dtsi file for Spreadtrum’s SC9836
 * [link](https://elixir.bootlin.com/linux/v5.4.47/source/Documentation/devicetree/bindings/arm/coresight.txt)Linux 5.4.47 Documentation/devicetree/bindings/arm/coresight.txt
 * [link](https://community.arm.com/arm-community-blogs/b/tools-software-ides-blog/posts/do-a-coresight-trace-on-linux-without-ds-5) Trace capture/decode with CoreSight driver and Perf on Linux, using arch/arm64/boot/dts/arm/juno-base.dtsi board
+* [Generate backtrace with abseil-cpp](https://gitlab.cncf.ci/envoyproxy/envoy/blob/fbb7f9ae4171b89a5b622587fec0564820e400ce/source/server/backtrace.h)
 
 ## Performance
 * [Always-on Profiling for Production Systems](https://0x.tools/)
@@ -900,12 +901,14 @@ python3 -m pyidm
 * [a-Shell](https://holzschu.github.io/a-Shell_iOS/)
 
 ## Graphing links
+* [ZenUML](https://app.zenuml.com/) Online UML tool whose language syntax is similar to c++/java
+* [Mermaid](https://mermaid-js.github.io/mermaid/#/n00b-overview) Online UML tool whose language syntax is similar to markdown
 * [Simple intro to graphviz language](https://www.contentful.com/blog/2018/05/04/using-graphviz-to-visualize-structured-content-from-contentful-spaces/)
 * [online graphviz 1](http://graphviz.it/#/) Good gallery
 * [online graphviz 2](http://magjac.com/graphviz-visual-editor/) Export different output format
 * [online graphviz 3](https://dreampuf.github.io/GraphvizOnline) Zoom in/out preview. Undo/redo edit view.
 * [link](https://modeling-languages.com/text-uml-tools-complete-list/) Text to UML tools – Fastest way to create your models
-* [Gaphor](https://gaphor.org/)
+* [Gaphor](https://gaphor.org/) Desktop UML graphical editor
 * [link](https://www.rushis.com/plantuml-with-vscode/) PlantUML with VSCode
 * [link](https://crashedmind.github.io/PlantUMLHitchhikersGuide/) PlantUML Hitchhikers Guide
 * [link](https://github.community/t/support-uml-diagrams-in-markdown-with-plantuml-syntax/626/23) Support UML diagrams in markdown with plantuml syntax
