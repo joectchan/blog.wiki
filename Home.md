@@ -328,6 +328,7 @@ with CoreSight and OpenCSD, by Mathieu Poirier
 * [link](https://elixir.bootlin.com/linux/v5.4.47/source/Documentation/devicetree/bindings/arm/coresight.txt)Linux 5.4.47 Documentation/devicetree/bindings/arm/coresight.txt
 * [link](https://community.arm.com/arm-community-blogs/b/tools-software-ides-blog/posts/do-a-coresight-trace-on-linux-without-ds-5) Trace capture/decode with CoreSight driver and Perf on Linux, using arch/arm64/boot/dts/arm/juno-base.dtsi board
 * [Generate backtrace with abseil-cpp](https://gitlab.cncf.ci/envoyproxy/envoy/blob/fbb7f9ae4171b89a5b622587fec0564820e400ce/source/server/backtrace.h)
+* [backward-cpp](https://github.com/bombela/backward-cpp) C++ header only library to print stacktrace
 
 ## Performance
 * [Always-on Profiling for Production Systems](https://0x.tools/)
