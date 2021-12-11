@@ -158,10 +158,12 @@ ubuntu@ubuntu:~/workspace/zephyrproject$ exit
   <dd>Does *not* work **very** well. Use HTML <em>tags</em>.</dd>
 </dl>
 
+<div style="display: none;">
 <script src="https://cdn.jsdelivr.net/npm/mermaid/dist/mermaid.min.js"></script>
 <script>
     mermaid.initialize({ startOnLoad: true });
 </script>
+</div>
 
 Here is one mermaid diagram:
 <div class="mermaid">
