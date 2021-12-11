@@ -150,6 +150,13 @@ ubuntu@ubuntu:~/workspace/zephyrproject$ /home/ubuntu/zephyr-sdk-0.11.2/aarch64-
 ubuntu@ubuntu:~/workspace/zephyrproject$ exit
 ```
 
+<dl>
+  <dt>Definition list</dt>
+  <dd>Is something people use sometimes.</dd>
+
+  <dt>Markdown in HTML</dt>
+  <dd>Does *not* work **very** well. Use HTML <em>tags</em>.</dd>
+</dl>
 
 <script src="https://cdn.jsdelivr.net/npm/mermaid/dist/mermaid.min.js"></script>
 <script>
