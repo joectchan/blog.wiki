@@ -392,6 +392,9 @@ The flexible, layered implementation facilitates bar code scanning and decoding 
       DoSomething(g_data1, g_data1, g_data2, g_data3);
 ```
 * My own c++ example code showing the result of troubleshooting class member definition of a template class and using std::move() to pass functor into std::thread(). Execute online with [Coliru](https://coliru.stacked-crooked.com/)
+
+<detail><summary>Expand to read my example</summary>
+
 ```
 #include <iostream>
 #include <utility>
@@ -615,6 +618,7 @@ int main()
   return 0;
 }
 ```
+</detail>
 ## Online C++ compiler
 * [Coliru](https://coliru.stacked-crooked.com/)
 * [Compiler Explorer](https://github.com/compiler-explorer/compiler-explorer)
@@ -1019,6 +1023,7 @@ I ignored the entire GETTING STARTED section and plunged into CUSTOMIZATION.
 * Calendar based theme (http://jlord.us/sheetsee-calendar/)
 * Map based theme (http://jlord.us/hack-spots/)
 * [link](https://salifm.hashnode.dev/add-javascript-code-in-md-file-for-github-pages-cke4epwmf001oaks16cjggnyc) Add JavaScript code in .md file for GitHub Pages. However, I was able to embed a mermaid graph in my github page. That involved using `mermaid.min.js` and the code did NOT show. I had to explicitly add another paragraph with a code block to explicitly show the code. May be the link referred to some point in history when github page did not hide script. Saved here just for reference.
+* [HTML Tags You Can Use on GitHub](https://gist.github.com/seanh/13a93686bf4c2cb16e658b3cf96807f2) `<detail> <summary></summary></detail>` is very useful
 
 # Online games
 * [Jitsi](https://meet.jit.si) WebRTC base video conference. Just use browser on computer. No download no account is needed. (Android and iOS needs to download mobile app, however.
