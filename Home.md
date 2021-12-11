@@ -393,7 +393,11 @@ The flexible, layered implementation facilitates bar code scanning and decoding 
 ```
 * My own c++ example code showing the result of troubleshooting class member definition of a template class and using std::move() to pass functor into std::thread(). Execute online with [Coliru](https://coliru.stacked-crooked.com/)
 
-<detail><summary>Expand to read my example</summary>
+
+<detail>
+<summary>
+Expand to read my example
+</summary>
 
 ```
 #include <iostream>
@@ -618,7 +622,9 @@ int main()
   return 0;
 }
 ```
+
 </detail>
+
 ## Online C++ compiler
 * [Coliru](https://coliru.stacked-crooked.com/)
 * [Compiler Explorer](https://github.com/compiler-explorer/compiler-explorer)
