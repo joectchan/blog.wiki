@@ -1018,6 +1018,7 @@ I ignored the entire GETTING STARTED section and plunged into CUSTOMIZATION.
 * Feature rich theme [Feeling Responsive](https://github.com/Phlow/feeling-responsive)
 * Calendar based theme (http://jlord.us/sheetsee-calendar/)
 * Map based theme (http://jlord.us/hack-spots/)
+* [link](https://salifm.hashnode.dev/add-javascript-code-in-md-file-for-github-pages-cke4epwmf001oaks16cjggnyc) Add JavaScript code in .md file for GitHub Pages. However, I was able to embed a mermaid graph in my github page. That involved using `mermaid.min.js` and the code did NOT show. I had to explicitly add another paragraph with a code block to explicitly show the code. May be the link referred to some point in history when github page did not hide script. Saved here just for reference.
 
 # Online games
 * [Jitsi](https://meet.jit.si) WebRTC base video conference. Just use browser on computer. No download no account is needed. (Android and iOS needs to download mobile app, however.
