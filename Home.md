@@ -391,6 +391,7 @@ The flexible, layered implementation facilitates bar code scanning and decoding 
     if (g_flag.load(std::memory_order_acquire)) {
       DoSomething(g_data1, g_data1, g_data2, g_data3);
 ```
+* [Protobuf enum as string](https://stackoverflow.com/questions/32161409/how-to-get-protobuf-enum-as-string)
 * My own c++ example code showing the result of troubleshooting class member definition of a template class and using std::move() to pass functor into std::thread(). 
 
 Execute online with [Coliru](https://coliru.stacked-crooked.com/)
