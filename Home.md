@@ -885,6 +885,8 @@ python3 -m pyidm
 * [2020 Sept GPU buying](https://timdettmers.com/2020/09/07/which-gpu-for-deep-learning/)
 * [multi core ML in Python](https://machinelearningmastery.com/multi-core-machine-learning-in-python/)
 * [BERT](https://searchengineland.com/faq-all-about-the-bert-algorithm-in-google-search-324193) BERT and Google search
+* [GFPGAN](https://github.com/TencentARC/GFPGAN) Face restoration for blurry picture
+* [Gradio app](https://github.com/gradio-app/gradio) Framework to wrtie in Python some web apps to demo your machine learning models
 
 ## Embedded software links
 * [buildroot example](https://habr.com/en/post/500122/) Buildroot adding new package example
