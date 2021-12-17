@@ -377,6 +377,9 @@ The flexible, layered implementation facilitates bar code scanning and decoding 
 * [Guidelines Support Library](https://github.com/microsoft/GSL) 
 * [An Improved Thread with C++20](http://modernescpp.com/index.php/an-improved-thread-with-c-20)
 * [link](https://randomascii.wordpress.com/2020/11/29/arm-and-lock-free-programming/#more-3634) ARM and Lock-Free Programming. 
+<details>
+<summary> C++ code </summary>
+
 ```
     // Producer thread:
     Data_t g_data1, g_data2, g_data3;
@@ -391,8 +394,13 @@ The flexible, layered implementation facilitates bar code scanning and decoding 
     if (g_flag.load(std::memory_order_acquire)) {
       DoSomething(g_data1, g_data1, g_data2, g_data3);
 ```
+
+</details>
+
 * [Protobuf enum as string](https://stackoverflow.com/questions/32161409/how-to-get-protobuf-enum-as-string)
 * My own c++ example code showing the result of troubleshooting class member definition of a template class and using std::move() to pass functor into std::thread(). 
+<details>
+<summary> C++ code </summary>
 
 Execute online with [Coliru](https://coliru.stacked-crooked.com/)
 
@@ -619,6 +627,8 @@ int main()
   return 0;
 }
 ```
+
+</details>
 
 ## Online C++ compiler
 * [Coliru](https://coliru.stacked-crooked.com/)
