@@ -638,6 +638,10 @@ int main()
 ## C++ IDE
 * [Cevelop](https://www.cevelop.com/)
 
+## CMake
+* [CPM.cmake](https://github.com/cpm-cmake/CPM.cmake) Setup-free CMake dependency management
+* [ModernCppStarter](https://github.com/TheLartians/ModernCppStarter)  A boilerplate template to start new modern C++ project.
+
 ## Container
 * [Alternatives to Docker](https://blog.logrocket.com/top-docker-alternatives-2022/) Podman, Buildah, ...
 
