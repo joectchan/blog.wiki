@@ -329,6 +329,7 @@ with CoreSight and OpenCSD, by Mathieu Poirier
 * [link](https://community.arm.com/arm-community-blogs/b/tools-software-ides-blog/posts/do-a-coresight-trace-on-linux-without-ds-5) Trace capture/decode with CoreSight driver and Perf on Linux, using arch/arm64/boot/dts/arm/juno-base.dtsi board
 * [Generate backtrace with abseil-cpp](https://gitlab.cncf.ci/envoyproxy/envoy/blob/fbb7f9ae4171b89a5b622587fec0564820e400ce/source/server/backtrace.h)
 * [backward-cpp](https://github.com/bombela/backward-cpp) C++ header only library to print stacktrace
+* [Icecream-cpp](https://github.com/renatoGarcia/icecream-cpp) header only debugging lib for cpp
 
 ## Performance
 * [Always-on Profiling for Production Systems](https://0x.tools/)
@@ -358,7 +359,7 @@ with CoreSight and OpenCSD, by Mathieu Poirier
 
 ## C/C++ programming
 * [bestofcpp](bestofcpp.com) Directory of cpp libraries
-* [Icecream-cpp](https://github.com/renatoGarcia/icecream-cpp) header only debugging lib for cpp
+
 * [ZBar](http://zbar.sourceforge.net/)
 ```
 ZBar is an open source software suite for reading bar codes from various sources, such as video streams, image files and raw intensity sensors. It supports many popular symbologies (types of bar codes) including EAN-13/UPC-A, UPC-E, EAN-8, Code 128, Code 39, Interleaved 2 of 5 and QR Code.
