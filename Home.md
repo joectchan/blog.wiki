@@ -287,6 +287,7 @@ setterm -blank force -powerdown 1 -powersave powerdown
 * [linker](https://lwn.net/Articles/276782/) 20 part linker essay
 * [kcachegrind](https://kcachegrind.github.io/html/Home.html) Call graph viewer
 * [Remake](http://bashdb.sourceforge.net/remake/remake.html/index.html) Make debugger
+* [Makefile flags explanation](https://earthly.dev/blog/make-flags/)
 * [Cross compile with LLVM/Clang](https://interrupt.memfault.com/blog/arm-cortexm-with-llvm-clang)
 * [Zephyr firmware for the nRF52832 PineTime smartwatch ](https://github.com/endian-albin/pinetime-hypnos)
 * [c macro](http://saadahmad.ca/cc-preprocessor-metaprogramming-macro-basicsrules/) C macro metaprogramming
@@ -331,6 +332,9 @@ with CoreSight and OpenCSD, by Mathieu Poirier
 * [link](https://elixir.bootlin.com/linux/v5.4.47/source/Documentation/devicetree/bindings/arm/coresight.txt)Linux 5.4.47 Documentation/devicetree/bindings/arm/coresight.txt
 * [link](https://community.arm.com/arm-community-blogs/b/tools-software-ides-blog/posts/do-a-coresight-trace-on-linux-without-ds-5) Trace capture/decode with CoreSight driver and Perf on Linux, using arch/arm64/boot/dts/arm/juno-base.dtsi board
 * [Generate backtrace with abseil-cpp](https://gitlab.cncf.ci/envoyproxy/envoy/blob/fbb7f9ae4171b89a5b622587fec0564820e400ce/source/server/backtrace.h)
+* [Print stack trace example](https://eli.thegreenplace.net/2015/programmatic-access-to-the-call-stack-in-c/)
+* [Print stack trace example](https://panthema.net/2008/0901-stacktrace-demangled/)
+* [Print stack trace example](https://blog.bachi.net/?p=7830)
 * [backward-cpp](https://github.com/bombela/backward-cpp) C++ header only library to print stacktrace
 * [Icecream-cpp](https://github.com/renatoGarcia/icecream-cpp) header only debugging lib for cpp
 
@@ -381,6 +385,8 @@ The flexible, layered implementation facilitates bar code scanning and decoding 
 * [C++ Core Guidlines](https://github.com/isocpp/CppCoreGuidelines/blob/master/CppCoreGuidelines.md)
 * [Guidelines Support Library](https://github.com/microsoft/GSL) 
 * [An Improved Thread with C++20](http://modernescpp.com/index.php/an-improved-thread-with-c-20)
+* [c++17 c++20 thread](http://www.modernescpp.com/index.php/category/multithreading-c-17-and-c-20)
+* [c++11 thread](https://eli.thegreenplace.net/2016/the-promises-and-challenges-of-stdasync-task-based-parallelism-in-c11/)
 * [link](https://randomascii.wordpress.com/2020/11/29/arm-and-lock-free-programming/#more-3634) ARM and Lock-Free Programming. 
 <details>
 <summary> C++ code </summary>
