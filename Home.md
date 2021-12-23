@@ -308,6 +308,9 @@ setterm -blank force -powerdown 1 -powersave powerdown
 ## Debug
 * [GNU poke](http://www.jemarch.net/poke) Analyze binary file
 * [pretty print STL in gdb](https://sourceware.org/gdb/wiki/STLSupport)
+* [Recipe of config pretty print STL in gdb on ubuntu](https://gist.github.com/daverigby/99dae6997bced43a8fcdbfcb15e36116)
+* [Add python modules to the python interpreter inside gdb](https://interrupt.memfault.com/blog/using-pypi-packages-with-gdb)
+* [Config VSCode debug with gdb and pretty print STL](https://rtd.xfel.eu/docs/karabo/en/latest/tools/vscode.html#configure-gdb-pretty-printing)
 * [Summary of Debugging Tools for Parallel Applications] (http://pramodkumbhar.com/2018/06/summary-of-debugging-tools/)
 * [Gotcha](https://github.com/LLNL/GOTCHA) is a library that wraps functions. Tools can use gotcha to install hooks into other libraries, for example putting a wrapper function around libc's malloc.
 * [GDB dashboard](https://github.com/cyrus-and/gdb-dashboard) is a standalone .gdbinit file written using the Python API that enables a modular interface showing relevant information about the program being debugged.
@@ -359,7 +362,6 @@ with CoreSight and OpenCSD, by Mathieu Poirier
 
 ## C/C++ programming
 * [bestofcpp](bestofcpp.com) Directory of cpp libraries
-
 * [ZBar](http://zbar.sourceforge.net/)
 ```
 ZBar is an open source software suite for reading bar codes from various sources, such as video streams, image files and raw intensity sensors. It supports many popular symbologies (types of bar codes) including EAN-13/UPC-A, UPC-E, EAN-8, Code 128, Code 39, Interleaved 2 of 5 and QR Code.
