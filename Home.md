@@ -986,8 +986,24 @@ python3 -m pyidm
 * Programmer interview test [link](https://app.codility.com/programmers/)
 * [Levels.fyi](https://www.levels.fyi)
 * [Layoffs.fyi](https://layoffs.fyi/tracker)
+* [Leetcode](https://github.com/illuz/leetcode)
+
+## Logging library
+* [Installing loguru](https://williamlfang.github.io/post/2020-03-23-c++%E6%97%A5%E5%BF%97%E6%A8%A1%E5%9D%97-loguru/#%E5%AE%89%E8%A3%85)
+* [Another blog about loguru](https://www.ilikebigbits.com/2015_11_07_loguru.html)
+* [fmtlog](https://www.gushiciku.cn/pl/gANF/zh-hk)
+* [G3log](https://kjellkod.wordpress.com/2015/06/30/the-worlds-fastest-logger-vs-g3log/)
+* [One of two Nanolog](https://github.com/Iyengar111/NanoLog)
+* [Nanolog, by completely different author](https://github.com/PlatformLab/NanoLog)
+* [binlog](https://github.com/morganstanley/binlog)
+
+## C++ and other lanaguage library
+* [awesomelib](https://awesomelib.com/)
 
 # Other links
+
+## Blog
+* [LESSWRONG](www.lesswrong.com)
 
 ## Financial
 * Credit freeze; Opt out credit increase offer; Annual credit report [Link](https://krebsonsecurity.com/2018/09/credit-freezes-are-free-let-the-ice-age-begin/)
