@@ -366,6 +366,7 @@ with CoreSight and OpenCSD, by Mathieu Poirier
 
 ## C/C++ programming
 * [bestofcpp](bestofcpp.com) Directory of cpp libraries
+* [qLibc](https://github.com/wolkykim/qlibc) c library of containers
 * [ZBar](http://zbar.sourceforge.net/)
 ```
 ZBar is an open source software suite for reading bar codes from various sources, such as video streams, image files and raw intensity sensors. It supports many popular symbologies (types of bar codes) including EAN-13/UPC-A, UPC-E, EAN-8, Code 128, Code 39, Interleaved 2 of 5 and QR Code.
@@ -1003,7 +1004,7 @@ python3 -m pyidm
 # Other links
 
 ## Blog
-* [LESSWRONG](www.lesswrong.com)
+* [LESSWRONG](https://www.lesswrong.com)
 
 ## Financial
 * Credit freeze; Opt out credit increase offer; Annual credit report [Link](https://krebsonsecurity.com/2018/09/credit-freezes-are-free-let-the-ice-age-begin/)
