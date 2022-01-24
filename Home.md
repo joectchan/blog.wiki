@@ -353,6 +353,7 @@ with CoreSight and OpenCSD, by Mathieu Poirier
 * [link](https://community.st.com/s/question/0D50X00009XkZ0G/ethernet-over-usb) Forum post about modify ST CDC USB Class code to make a CDC-ECM
 * [TinyUSB](https://github.com/hathach/tinyusb)
 * [Tiny USB ESP32-S2](https://blog.adafruit.com/2020/04/10/tinyusb-esp32-s2-support-merged-and-a-live-stream-in-4-hours-about-it/)
+* [IntergatedCircuits](https://github.com/IntergatedCircuits)IPoverUSB, USBDevice4Cube, freertos-mcpp, threadx-mcpp
 
 ### I3C
 * [I3C FAQ](https://www.mipi.org/resources/I3C-frequently-asked-questions)
