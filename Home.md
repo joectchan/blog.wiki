@@ -290,6 +290,7 @@ setterm -blank force -powerdown 1 -powersave powerdown
 * [Makefile flags explanation](https://earthly.dev/blog/make-flags/)
 * [Cross compile with LLVM/Clang](https://interrupt.memfault.com/blog/arm-cortexm-with-llvm-clang)
 * [Zephyr firmware for the nRF52832 PineTime smartwatch ](https://github.com/endian-albin/pinetime-hypnos)
+* [preprocessor and macro blog page](https://caiorss.github.io/C-Cpp-Notes/Preprocessor_and_Macros.html)
 * [c macro](http://saadahmad.ca/cc-preprocessor-metaprogramming-macro-basicsrules/) C macro metaprogramming
 * [for each c macro](https://stackoverflow.com/questions/1872220/is-it-possible-to-iterate-over-arguments-in-variadic-macros)
 * [c macro for each](https://codecraft.co/2014/11/25/variadic-macros-tricks/)
@@ -337,6 +338,7 @@ with CoreSight and OpenCSD, by Mathieu Poirier
 * [Print stack trace example](https://blog.bachi.net/?p=7830)
 * [backward-cpp](https://github.com/bombela/backward-cpp) C++ header only library to print stacktrace
 * [Icecream-cpp](https://github.com/renatoGarcia/icecream-cpp) header only debugging lib for cpp
+* [Embedded C trace](https://github.com/rokath/trice) Trace macro. Tool to strip trace text and only transmit binary. Pair with json to reconstruct the message on host.
 
 ## Performance
 * [Always-on Profiling for Production Systems](https://0x.tools/)
@@ -366,6 +368,10 @@ with CoreSight and OpenCSD, by Mathieu Poirier
 [Simplifying Embedded Linux with SystemReady IR](https://community.arm.com/arm-community-blogs/b/architectures-and-processors-blog/posts/simplifying-embedded-linux-with-systemready-ir)
 
 ## C/C++ programming
+* [c++ embedded](https://sii.pl/blog/tag/embedded-competency-center/) Call Stack Logger post, c++17 state machine posts
+* [Evolution of functions in modern cpp](https://mariusbancila.ro/blog/2022/01/01/the-evolution-of-functions-in-modern-cpp/)
+* [enum reflection](https://taylorconor.com/blog/enum-reflection/)
+* [Magic enum](https://github.com/Neargye/magic_enum)
 * [bestofcpp](bestofcpp.com) Directory of cpp libraries
 * [qLibc](https://github.com/wolkykim/qlibc) c library of containers
 * [ZBar](http://zbar.sourceforge.net/)
@@ -902,9 +908,12 @@ python3 -m pyidm
 * [Versaloon](https://github.com/zoobab/versaloon)JTAG Versaloon firmware for the STM32 Bluepill board
 * [ThreadX](https://blog.st.com/azure-rtos/) ThreadX is now AzureRTOS
 * [Visual Studio 2022 + AzureRTOS](https://devblogs.microsoft.com/cppblog/visual-studio-embedded-development/)
+* [Visual Studio Code + AzureRTOS](https://devblogs.microsoft.com/cppblog/vscode-embedded-development/)
+
 * [Unison RTOS](https://blog.st.com/unison-rtos-stm32-rowebots/) Unison RTOS
 
 ## AI links
+* [AI quora post](https://www.quora.com/Why-is-artificial-intelligence-a-hype/answer/Brent-Oster?ch=15&oid=282120758&share=6f359d16&srid=RDRL&target_type=answer)
 * [Practical Deep Learning for Coders](https://course.fast.ai/)
 * [AICamp](https://learn.xnextcon.com/) has some free AI webinars
 * [Kaggle](https://www.kaggle.com/)
@@ -1001,6 +1010,13 @@ python3 -m pyidm
 
 ## C++ and other lanaguage library
 * [awesomelib](https://awesomelib.com/)
+
+## Tech book
+* [Tech Book](https://notes.shichao.io/books/#books)
+
+## Tool to read csv
+* [Visidata](https://www.visidata.org) This is a ncurse type python program. It reads csv, json, ... etc and present a grid of data (a sheet). You can select rows based on some criteria and spawn a new sheet. You can define new columns using Python expression. You can join two sheets.
+* [q - Text as Data](https://harelba.github.io/q/) Run SQL directly on csv files
 
 # Other links
 

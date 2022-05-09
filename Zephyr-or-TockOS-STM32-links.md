@@ -39,6 +39,7 @@ docker stop my_z_ci
 * [Zephyr STM32F4 async ADC driver with DMA transfer](https://github.com/StefJar/zephyr_stm32_adc1_dma_driver#stm32f4-async-adc-driver-with-dma-transfer)
 * [disco_l475_iot1](https://github.com/zephyrproject-rtos/zephyr/tree/master/boards/arm/disco_l475_iot1)
 * [Zephyr firmware for the nRF52832 PineTime smartwatch ](https://github.com/endian-albin/pinetime-hypnos)
+* [Zephyr C++20 Framework](https://github.com/lowlander/zpp)
 
 ## Issue
 * [Add VREF, TEMPSENSOR, VBAT internal channels to the stm32 adc driver](https://github.com/zephyrproject-rtos/zephyr/issues/17375)
