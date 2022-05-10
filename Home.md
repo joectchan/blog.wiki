@@ -309,6 +309,8 @@ setterm -blank force -powerdown 1 -powersave powerdown
 
 ## Debug
 * [GNU poke](http://www.jemarch.net/poke) Analyze binary file
+* [link](https://github.com/GabrielMajeri/separate-symbols)Steps to separate debug symbol out of elf binary
+* [medium link](https://medium.com/@ffugavr/creating-and-using-debug-symbol-tables-with-cmake-and-gdb-7554868d51ea)Creating and using debug symbol tables with CMake and GDB
 * [pretty print STL in gdb](https://sourceware.org/gdb/wiki/STLSupport)
 * [Recipe of config pretty print STL in gdb on ubuntu](https://gist.github.com/daverigby/99dae6997bced43a8fcdbfcb15e36116)
 * [Add python modules to the python interpreter inside gdb](https://interrupt.memfault.com/blog/using-pypi-packages-with-gdb)
@@ -339,6 +341,11 @@ with CoreSight and OpenCSD, by Mathieu Poirier
 * [backward-cpp](https://github.com/bombela/backward-cpp) C++ header only library to print stacktrace
 * [Icecream-cpp](https://github.com/renatoGarcia/icecream-cpp) header only debugging lib for cpp
 * [Embedded C trace](https://github.com/rokath/trice) Trace macro. Tool to strip trace text and only transmit binary. Pair with json to reconstruct the message on host.
+* [Perfetto](https://perfetto.dev/docs/instrumentation/tracing-sdk)The Perfetto Tracing SDK is a C++11 library that allows userspace applications to emit trace events and add more app-specific context to a Perfetto trace.
+* [Eclipse Trace Compass](https://www.eclipse.org/tracecompass/) Visualizing CommonTraceFormat, [gdb trace](http://archive.eclipse.org/tracecompass/doc/stable/org.eclipse.tracecompass.gdbtrace.doc.user/User-Guide.html)
+* [uftrace](https://uftrace.github.io/slide/) Capture function trace of a user space application compiled with -pg. Slide 5 shows a list of libraries to compile uftrace.
+* [Linux Full Stack Tracing](https://www.kdab.com/full-stack-tracing-part-2/)
+Cross-compile ARM linux kernel and install Lttng tools. Use shell scripts to start and stop Lttng capture.
 
 ## Performance
 * [Always-on Profiling for Production Systems](https://0x.tools/)
@@ -363,12 +370,16 @@ with CoreSight and OpenCSD, by Mathieu Poirier
 ### IO-Link
 * [IO-Link](https://www.io-link.com/en/)
 
+### CAN
+* [Free CANopen Stack](https://github.com/embedded-office/canopen-stack)
+
 ## ARM
-[Project Cassini](https://www.arm.com/solutions/infrastructure/edge-computing/project-cassini) standards-based hardware, boot loader, embedded linux
-[Simplifying Embedded Linux with SystemReady IR](https://community.arm.com/arm-community-blogs/b/architectures-and-processors-blog/posts/simplifying-embedded-linux-with-systemready-ir)
+* [Project Cassini](https://www.arm.com/solutions/infrastructure/edge-computing/project-cassini) standards-based hardware, boot loader, embedded linux
+* [Simplifying Embedded Linux with SystemReady IR](https://community.arm.com/arm-community-blogs/b/architectures-and-processors-blog/posts/simplifying-embedded-linux-with-systemready-ir)
 
 ## C/C++ programming
 * [c++ embedded](https://sii.pl/blog/tag/embedded-competency-center/) Call Stack Logger post, c++17 state machine posts
+* [F Prime](https://github.com/nasa/fprime)A C++ framework that provides core capabilities such as message queues and threads
 * [Evolution of functions in modern cpp](https://mariusbancila.ro/blog/2022/01/01/the-evolution-of-functions-in-modern-cpp/)
 * [enum reflection](https://taylorconor.com/blog/enum-reflection/)
 * [Magic enum](https://github.com/Neargye/magic_enum)
@@ -392,6 +403,8 @@ The flexible, layered implementation facilitates bar code scanning and decoding 
 * [emplace_back](https://stackoverflow.com/questions/4303513/push-back-vs-emplace-back)
 * [C++ Core Guidlines](https://github.com/isocpp/CppCoreGuidelines/blob/master/CppCoreGuidelines.md)
 * [Guidelines Support Library](https://github.com/microsoft/GSL) 
+* [More C++ Idioms](https://en.wikibooks.org/wiki/More_C%2B%2B_Idioms)
+* [Nonius](https://nonius.io) c++ header only micro-benchmarking framework
 * [An Improved Thread with C++20](http://modernescpp.com/index.php/an-improved-thread-with-c-20)
 * [c++17 c++20 thread](http://www.modernescpp.com/index.php/category/multithreading-c-17-and-c-20)
 * [c++11 thread](https://eli.thegreenplace.net/2016/the-promises-and-challenges-of-stdasync-task-based-parallelism-in-c11/)
@@ -670,13 +683,15 @@ int main()
 * [TinyGo examples](https://gitlab.com/TitiMoby/tinygo-examples)
 
 ## Rust links
+* [lilos: minimum async RTOS in Rust](https://github.com/cbiffle/lilos)
+* [Run rust firmware on cortex-m](https://github.com/knurling-rs)
 * [Tock OS](https://www.tockos.org)
 * [Visual Embedded Rust Programming with Visual Studio Code](https://blog.usejournal.com/visual-embedded-rust-programming-with-visual-studio-code-1bc1262e398c)
 * [Embedded Rust Book](https://rust-embedded.github.io/book/intro/index.html)
 * [Using C Libraries in Rust](https://medium.com/dwelo-r-d/using-c-libraries-in-rust-13961948c72a)
-*[Paper about Rust applications for Zephyr](https://ntnuopen.ntnu.no/ntnu-xmlui/bitstream/handle/11250/2625662/no.ntnu:inspera:2508114.pdf?sequence=1)
-*[Rust on Zephyr RTOS module](https://github.com/tylerwhall/zephyr-rust)
-*[Simple github project showing a Rust app runing on Zephyr](https://github.com/tomoyuki-nakabayashi/zephyr-rust-integration)
+* [Paper about Rust applications for Zephyr](https://ntnuopen.ntnu.no/ntnu-xmlui/bitstream/handle/11250/2625662/no.ntnu:inspera:2508114.pdf?sequence=1)
+* [Rust on Zephyr RTOS module](https://github.com/tylerwhall/zephyr-rust)
+* [Simple github project showing a Rust app runing on Zephyr](https://github.com/tomoyuki-nakabayashi/zephyr-rust-integration)
 * [ITM](https://blog.japaric.io/itm/) Using ITM in Rust
 * [Rux](https://github.com/sorpaas/rux) Rux is a hobbyist microkernel written in Rust, featuring a capability-based system similar to seL4.
 * [Redox](https://www.redox-os.org/docs/) Redox is a Unix-like Operating System written in Rust
@@ -685,6 +700,8 @@ int main()
 * [Blog post](http://dtrace.org/blogs/bmc/2020/10/11/rust-after-the-honeymoon/) Seem to emphasize on embedded use of rust.
 * [Support new STM32](https://jitter.company/blog/2020/11/23/bootstrapping-support-for-the-stm32wle-with-the-embedded-rust-ecosystem/) Bootstrapping support for the STM32WLE with the Embedded Rust ecosystem
 * [CXX](https://cxx.rs/index.html) This library provides a safe mechanism for calling C++ code from Rust and Rust code from C++
+* [Hubris](hubris.oxide.computer/reference)Hubris is a small operating system intended for deeply-embedded computer systems.
+
 
 ## Python links
 * [Python 3 standard library](https://pymotw.com/3/)
@@ -692,7 +709,7 @@ int main()
 * [prompt_toolkit](https://python-prompt-toolkit.readthedocs.io/en/master/pages/gallery.html) prompt_toolkit is a library for building powerful interactive command line and terminal applications
 * [Modern Python Developer's Toolkit](https://pycon.switowski.com/99-summary/)
 * [pipx and visidata](https://www.visidata.org/install/)
->```
+```
 $python3 -m pip install --user pipx
 Collecting pipx
   Using cached https://files.pythonhosted.org/packages/f6/7c/db71a08fe11bf509bd9fa3b6d89066dc5e8d0623f9280c7c235b4e012103/pipx-0.16.1.0-py3-none-any.whl
@@ -703,7 +720,7 @@ Collecting pipx
   Using cached https://files.pythonhosted.org/packages/f6/7c/db71a08fe11bf509bd9fa3b6d89066dc5e8d0623f9280c7c235b4e012103/pipx-0.16.1.0-py3-none-any.whl
 Installing collected packages: pipx
 Successfully installed pipx-0.16.1.0
->```
+```
 * [microservices with grpc](https://realpython.com/python-microservices-grpc/)
 * [Example of pybind11](https://yyc.solvcon.net/writing/2018/python_in_cpp/)
 * [Example of Boost.Pythoon](https://sixty-north.com/blog/how-to-write-boost-python-type-converters.html)
@@ -884,6 +901,7 @@ python3 -m pyidm
 * [Cmake STM32 project](https://github.com/ObKo/stm32-cmake)
 * [STM32 Build server](https://blog.jumper.io/stm32-build-server/)
 * [Build and Test environment based on ubuntu 14.04](https://github.com/istarc/stm32)
+* [Step-through debugging with no debugger on Cortex-M](https://interrupt.memfault.com/blog/cortex-m-debug-monitor)
 * [STM32F4 – In-circuit Debugging Revisited](https://istarc.wordpress.com/2014/11/03/stm32f4-in-circuit-debugging-revisited/)
 * [STM32F4 – Deploy FreeRTOS Embedded OS in under 10 seconds](https://istarc.wordpress.com/2014/07/10/stm32f4-deploy-freertos-in-under-10-seconds/)
 * [STM32F4 – Template Project with Generic Makefile](https://istarc.wordpress.com/2014/07/02/stm32f4-template-project-with-generic-makefile/)
@@ -909,10 +927,18 @@ python3 -m pyidm
 * [ThreadX](https://blog.st.com/azure-rtos/) ThreadX is now AzureRTOS
 * [Visual Studio 2022 + AzureRTOS](https://devblogs.microsoft.com/cppblog/visual-studio-embedded-development/)
 * [Visual Studio Code + AzureRTOS](https://devblogs.microsoft.com/cppblog/vscode-embedded-development/)
-
+* [stm32-rs](https://github.com/stm32-rs/stm32-rs)STM32 Peripheral Access Crates
 * [Unison RTOS](https://blog.st.com/unison-rtos-stm32-rowebots/) Unison RTOS
 
+## Espressif ESP32
+* [Smooth](https://github.com/PerMalmberg/Smooth)Smooth provides a set of C++ classes that makes life as a developer easier compared to working directly with ESP-IDF & FreeRTOS APIs.
+* [Rust on the ESP32](https://mabez.dev/blog/posts/esp32-rust-svd-pac)
+* [esp-idf-template](https://github.com/esp-rs/esp-idf-template)
+* [esp-who](https://github.com/espressif/esp-who)image processing dev platform
+
+
 ## AI links
+* [List of edge AI links](https://github.com/crespum/edge-ai)
 * [AI quora post](https://www.quora.com/Why-is-artificial-intelligence-a-hype/answer/Brent-Oster?ch=15&oid=282120758&share=6f359d16&srid=RDRL&target_type=answer)
 * [Practical Deep Learning for Coders](https://course.fast.ai/)
 * [AICamp](https://learn.xnextcon.com/) has some free AI webinars
@@ -936,6 +962,7 @@ python3 -m pyidm
 * [Backblaze Hard Drive Stats Q1 2020](https://www.backblaze.com/blog/backblaze-hard-drive-stats-q1-2020/)
 * [Chip Design with Deep Reinforcement Learning](https://ai.googleblog.com/2020/04/chip-design-with-deep-reinforcement.html)
 * [Adaptive FPGA Placement Optimization via Reinforcement Learning](https://www.eecg.utoronto.ca/~kmurray/rl_place/mlcad2019_rlplace.pdf)
+* [SystemRDL compiler](https://systemrdl-compiler.readthedocs.io/en/stable/index.html)
 
 ## Android links
 * [Termux](https://wiki.termux.com/wiki/Main_Page)
@@ -968,6 +995,7 @@ python3 -m pyidm
 ## Windows links
 * [ETW/xperf profiling](https://randomascii.wordpress.com/2015/09/24/etw-central/)
 * [Windows hdd as VM](https://opensource.com/article/21/1/virtualbox-windows-linux) Configured a VirtualBox VM to use a physical Windows drive on my Linux workstation
+
 ### WSL2 links
 * [/etc/wsl.conf](https://github.com/microsoft/WSL/issues/4234) Windows path mixing with linux path caused a lot of troubles for me. Need to disable windows path inside linux. Another [link](https://devblogs.microsoft.com/commandline/automatically-configuring-wsl/) to a description of what wsl.conf contains.
 * [WSL documentation](https://docs.microsoft.com/en-us/windows/wsl/) I used their tutorial to install sqlite3 and DirectML
@@ -1000,6 +1028,7 @@ python3 -m pyidm
 * [Leetcode](https://github.com/illuz/leetcode)
 
 ## Logging library
+[fmtlib](https://github.com/fmtlib/fmt/issues/843)Use fmtlib as header only library
 * [Installing loguru](https://williamlfang.github.io/post/2020-03-23-c++%E6%97%A5%E5%BF%97%E6%A8%A1%E5%9D%97-loguru/#%E5%AE%89%E8%A3%85)
 * [Another blog about loguru](https://www.ilikebigbits.com/2015_11_07_loguru.html)
 * [fmtlog](https://www.gushiciku.cn/pl/gANF/zh-hk)
@@ -1015,13 +1044,14 @@ python3 -m pyidm
 * [Tech Book](https://notes.shichao.io/books/#books)
 
 ## Tool to read csv
-* [Visidata](https://www.visidata.org) This is a ncurse type python program. It reads csv, json, ... etc and present a grid of data (a sheet). You can select rows based on some criteria and spawn a new sheet. You can define new columns using Python expression. You can join two sheets.
+* [Visidata](https://www.visidata.org) This is a ncurse type python program. It reads csv, json, ... etc and present a grid of data (a sheet). You can select rows based on some criteria and spawn a new sheet. You can define new columns using Python expression. You can [join](https://www.visidata.org/docs/join) two sheets.
 * [q - Text as Data](https://harelba.github.io/q/) Run SQL directly on csv files
 
 # Other links
 
 ## Blog
 * [LESSWRONG](https://www.lesswrong.com)
+* [](https://wiki.nikiv.dev)
 
 ## Financial
 * Credit freeze; Opt out credit increase offer; Annual credit report [Link](https://krebsonsecurity.com/2018/09/credit-freezes-are-free-let-the-ice-age-begin/)
