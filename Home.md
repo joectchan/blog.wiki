@@ -283,6 +283,7 @@ setterm -blank force -powerdown 1 -powersave powerdown
 * [Abseil Hash](https://abseil.io/docs/cpp/guides/hash)
 
 ## C links
+* [ControlFlag](https://github.com/IntelLabs/control-flag)ControlFlag: A Self-supervised Idiosyncratic Pattern Detection System for Software Control Structures
 * [ThreadSanitizer](https://static.googleusercontent.com/media/research.google.com/en//pubs/archive/35604.pdf)
 * [linker](https://lwn.net/Articles/276782/) 20 part linker essay
 * [kcachegrind](https://kcachegrind.github.io/html/Home.html) Call graph viewer
@@ -321,6 +322,7 @@ setterm -blank force -powerdown 1 -powersave powerdown
 * Write up about [gdbgui](https://blog.logrocket.com/visual-debugging-using-gdbgui/). It can "monitor the value of certain variables over time on a chart." This is the installation [guide](https://www.gdbgui.com/guides/)
 * [link](https://interrupt.memfault.com/blog/instruction-tracing-mtb-m33) ARM Micro Trace Buffer and gdb python script to interpret buffer data.
 * [link](https://interrupt.memfault.com/blog/cortex-m-fault-debug#registers-prior-to-exception) Debug ARM hard fault
+* [link](https://embeddedartistry.com/blog/2021/01/11/hard-fault-debugging/) Describe fault handler and PyCortexMDebug gdb py script to parse svd file and apply in gdb
 * [pdf](https://tracingsummit.org/ts/2018/files/Tracingsummit2018-coresight-poulose.pdf) Tracing Summit 2018 Evolution of self-hosted Tracing with ARM CoreSight
 * [pdf](https://elinux.org/images/b/b3/Hardware_Assisted_Tracing_on_ARM.pdf) Hardware Assisted Tracing on ARM 
 with CoreSight and OpenCSD, by Mathieu Poirier
@@ -346,6 +348,7 @@ with CoreSight and OpenCSD, by Mathieu Poirier
 * [uftrace](https://uftrace.github.io/slide/) Capture function trace of a user space application compiled with -pg. Slide 5 shows a list of libraries to compile uftrace.
 * [Linux Full Stack Tracing](https://www.kdab.com/full-stack-tracing-part-2/)
 Cross-compile ARM linux kernel and install Lttng tools. Use shell scripts to start and stop Lttng capture.
+* [metal-ci](https://github.com/metal-ci/test) Bare metal uniting testing. Python-gdb script helps to print the values on the target when test failed. Or just serial port unit testing, where serial port message shows a test condition failed without providing the runtime value(s) failing that test.
 
 ## Performance
 * [Always-on Profiling for Production Systems](https://0x.tools/)
@@ -363,6 +366,7 @@ Cross-compile ARM linux kernel and install Lttng tools. Use shell scripts to sta
 * [TinyUSB](https://github.com/hathach/tinyusb)
 * [Tiny USB ESP32-S2](https://blog.adafruit.com/2020/04/10/tinyusb-esp32-s2-support-merged-and-a-live-stream-in-4-hours-about-it/)
 * [IntergatedCircuits](https://github.com/IntergatedCircuits)IPoverUSB, USBDevice4Cube, freertos-mcpp, threadx-mcpp
+* [CherryUSB](https://www.cnx-software.com/2022/05/23/cherryusb-lightweight-usb-device-host-stack-for-embedded-systems/)
 
 ### I3C
 * [I3C FAQ](https://www.mipi.org/resources/I3C-frequently-asked-questions)
@@ -378,6 +382,8 @@ Cross-compile ARM linux kernel and install Lttng tools. Use shell scripts to sta
 * [Simplifying Embedded Linux with SystemReady IR](https://community.arm.com/arm-community-blogs/b/architectures-and-processors-blog/posts/simplifying-embedded-linux-with-systemready-ir)
 
 ## C/C++ programming
+* [lua-c++](https://github.com/ThePhD/sol2)
+* [pikascript](https://www.cnx-software.com/2022/05/18/pikascript-a-lightweight-python-implementation-that-runs-on-stm32-and-other-low-end-mcus/) PikaScript is an ultra-lightweight Python engine
 * [c++ embedded](https://sii.pl/blog/tag/embedded-competency-center/) Call Stack Logger post, c++17 state machine posts
 * [F Prime](https://github.com/nasa/fprime)A C++ framework that provides core capabilities such as message queues and threads
 * [Evolution of functions in modern cpp](https://mariusbancila.ro/blog/2022/01/01/the-evolution-of-functions-in-modern-cpp/)
