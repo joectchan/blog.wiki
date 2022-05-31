@@ -376,6 +376,7 @@ Cross-compile ARM linux kernel and install Lttng tools. Use shell scripts to sta
 
 ### CAN
 * [Free CANopen Stack](https://github.com/embedded-office/canopen-stack)
+* [SocketCAN x Kubernetes](https://www.collabora.com/news-and-blog/news-and-events/socketcan-x-kubernetes.html)
 
 ## ARM
 * [Project Cassini](https://www.arm.com/solutions/infrastructure/edge-computing/project-cassini) standards-based hardware, boot loader, embedded linux
@@ -1121,7 +1122,7 @@ I ignored the entire GETTING STARTED section and plunged into CUSTOMIZATION.
 * Calendar based theme (http://jlord.us/sheetsee-calendar/)
 * Map based theme (http://jlord.us/hack-spots/)
 * [link](https://salifm.hashnode.dev/add-javascript-code-in-md-file-for-github-pages-cke4epwmf001oaks16cjggnyc) Add JavaScript code in .md file for GitHub Pages. However, I was able to embed a mermaid graph in my github page. That involved using `mermaid.min.js` and the code did NOT show. I had to explicitly add another paragraph with a code block to explicitly show the code. May be the link referred to some point in history when github page did not hide script. Saved here just for reference.
-* [HTML Tags You Can Use on GitHub](https://gist.github.com/seanh/13a93686bf4c2cb16e658b3cf96807f2) `<detail> <summary></summary></detail>` is very useful
+* [HTML Tags You Can Use on GitHub](https://gist.github.com/seanh/13a93686bf4c2cb16e658b3cf96807f2) `<details> <summary></summary></details>` is very useful
 
 # Online games
 * [Jitsi](https://meet.jit.si) WebRTC base video conference. Just use browser on computer. No download no account is needed. (Android and iOS needs to download mobile app, however.
