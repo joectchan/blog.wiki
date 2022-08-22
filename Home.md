@@ -250,10 +250,14 @@ setterm -blank force -powerdown 1 -powersave powerdown
 ## Serial port permission
 [Link](https://websistent.com/fix-serial-port-permission-denied-errors-linux/) shows the steps to grant myself access to serial port. It is basically adding myself to the `dialout` group and reboot.
 
+## VPN using sshuttle
+[Link](https://github.com/sshuttle/sshuttle/blob/master/docs/windows.rst)
+
 # Tech links
 ## Periodic
-* Michael Larabel's [Photonix](https://www.phoronix.com/scan.php?page=home)
+* Michael Larabel's [Phoronix](https://www.phoronix.com/scan.php?page=home)
 * Mattias Geniar's [Cron Weekly](https://ma.ttias.be/cronweekly/)
+* [i-programmer](https://www.i-programmer.info/)
 
 ## Tech Articles
 * [Top 14 Things to do After Installing Ubuntu 20.04 LTS](https://www.linuxtechi.com/things-to-do-after-installing-ubuntu-20-04-lts/)
@@ -402,6 +406,7 @@ The flexible, layered implementation facilitates bar code scanning and decoding 
 * [Kompex SQLite Wrapper for C++](sqlitewrapper.kompex-online.com)
 * [CBOR](https://cbor.io/)
 * [Embedded Template Library](https://www.etlcpp.com/) Statically allocated containers
+* [Heaptrack](https://github.com/KDE/heaptrack) heap memory profiler for Linux
 * [Catch2](https://github.com/catchorg/Catch2) C++ unit testing framework
 * [JSON C++](https://github.com/nlohmann/json) C++11 header only library
 * [C++ and Embedded Systems](https://medium.com/@rir_87464/c-and-embedded-systems-part-1-etl-vs-stl-algorithms-3dd761dca6f9)
@@ -691,6 +696,7 @@ int main()
 * [TinyGo examples](https://gitlab.com/TitiMoby/tinygo-examples)
 
 ## Rust links
+* [MS Beginner's Series to Rust. Video and Github](https://www.i-programmer.info/news/150-training-a-education/15574-take-the-beginners-series-to-rust.html)
 * [lilos: minimum async RTOS in Rust](https://github.com/cbiffle/lilos)
 * [Run rust firmware on cortex-m](https://github.com/knurling-rs)
 * [Tock OS](https://www.tockos.org)
@@ -708,8 +714,9 @@ int main()
 * [Blog post](http://dtrace.org/blogs/bmc/2020/10/11/rust-after-the-honeymoon/) Seem to emphasize on embedded use of rust.
 * [Support new STM32](https://jitter.company/blog/2020/11/23/bootstrapping-support-for-the-stm32wle-with-the-embedded-rust-ecosystem/) Bootstrapping support for the STM32WLE with the Embedded Rust ecosystem
 * [CXX](https://cxx.rs/index.html) This library provides a safe mechanism for calling C++ code from Rust and Rust code from C++
-* [Hubris](hubris.oxide.computer/reference)Hubris is a small operating system intended for deeply-embedded computer systems.
-
+* [CXX-Qt](https://www.kdab.com/cxx-qt/)
+* [Hubris](https://hubris.oxide.computer/reference) Hubris is a small operating system intended for deeply-embedded computer systems.
+* [Bytehound github](https://github.com/koute/bytehound) Bytehound, which is a memory profiler written in Rust
 
 ## Python links
 * [Python 3 standard library](https://pymotw.com/3/)
@@ -815,6 +822,7 @@ ps hax -o rss,user | awk '{a[$2]+=$1;}END{for(i in a)print i" "int(a[i]/1024+0.5
 * [link](https://github.com/pageauc/FileBrowser) File browser using bash and whiptail
 * [link](https://github.com/l3laze/sind) Pure bash script for user to build a menu for user to select
 * [link](https://stackoverflow.com/questions/19482123/extract-part-of-a-string-using-bash-cut-split) Bash cut part of a string
+* [link](https://askubuntu.com/questions/662190/write-the-output-of-multiple-sequential-commands-to-a-text-file#:~:text=You%20can%20use%20the%20command%20grouping%20%7B%7D%20feature,run%20the%20commands%20in%20a%20subshell%20%28%29%20%3A) Command grouping with `{cmd1; cmd2 ; cmd3} > single_output.txt` or launch subshell with `(cmd1; cmd2 ; cmd3) > single_output.txt`
 
 ## gRPC links
 * [gRPC-web](https://torq.io/blog/grpc-web-using-grpc-in-your-front-end-application/) A JavaScript implementation of gRPC for browser clients.
@@ -1030,7 +1038,9 @@ python3 -m pyidm
 * [A practical introduction to quantum computing](https://indico.cern.ch/event/970904/)
 
 ## Programmer interview 
-* Programmer interview test [link](https://app.codility.com/programmers/)
+* [Embedded Interview Topics](https://embetronicx.com/embedded-interview-topics/) Many RTOS tutorials too.
+* [Programmer interview test](https://app.codility.com/programmers/)
+* [Interview Handbook](https://www.techinterviewhandbook.org/)
 * [Levels.fyi](https://www.levels.fyi)
 * [Layoffs.fyi](https://layoffs.fyi/tracker)
 * [Leetcode](https://github.com/illuz/leetcode)
@@ -1060,6 +1070,7 @@ python3 -m pyidm
 ## Blog
 * [LESSWRONG](https://www.lesswrong.com)
 * [](https://wiki.nikiv.dev)
+
 
 ## Financial
 * Credit freeze; Opt out credit increase offer; Annual credit report [Link](https://krebsonsecurity.com/2018/09/credit-freezes-are-free-let-the-ice-age-begin/)
